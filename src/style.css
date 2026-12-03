@@ -119,10 +119,19 @@ button:hover {
   border-left: 3px solid transparent;
 }
 .nav > span {
-  width: 18px;
-  font-size: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
   line-height: 1;
-  color: #b6ba93;
+  color: #b6a062;
+}
+.nav > span > svg {
+  display: block;
+  width: 20px;
+  height: 20px;
 }
 .nav b {
   font-weight: 400;
@@ -146,9 +155,6 @@ button:hover {
 }
 .nav.active:hover {
   background: #eee8d4;
-}
-.nav.active > span {
-  color: #90763e;
 }
 .nav.active i {
   color: #64745c;

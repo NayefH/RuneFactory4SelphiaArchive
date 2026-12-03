@@ -2,6 +2,7 @@ import { publicUrl } from "./public-url.js";
 import { t, getLanguage } from "./i18n.js";
 import { displayName } from "./data-localization.js";
 import { sortOptions } from "./sorting.js";
+import { navigationIcon } from "./navigation-icons.js";
 
 export const navigationLabels = {
   get home() {
@@ -60,7 +61,7 @@ export function createLayout(labels = navigationLabels, assetUrl = publicUrl) {
         ${Object.entries(labels)
           .map(
             ([id, label]) =>
-              `<button class="nav ${id === "home" ? "active" : ""}" data-tab="${id}" aria-label="${label}"><span aria-hidden="true">${{ fishing: "⚓", home: "⌂", item: "◇", recipe: "⚒", monster: "♞", saved: "☆", crafting: "⚒", bosses: "♜", map: "⌖", characters: "♡" }[id]}</span><b>${label}</b>${["item", "recipe", "monster", "saved"].includes(id) ? `<i id="count-${id}">—</i>` : ""}</button>`,
+              `<button class="nav ${id === "home" ? "active" : ""}" data-tab="${id}" aria-label="${label}"><span aria-hidden="true">${navigationIcon(id)}</span><b>${label}</b>${["item", "recipe", "monster", "saved"].includes(id) ? `<i id="count-${id}">—</i>` : ""}</button>`,
           )
           .join("")}
       </nav>
