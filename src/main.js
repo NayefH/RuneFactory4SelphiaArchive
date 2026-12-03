@@ -4,6 +4,8 @@ import "./attributes.css";
 import "./home.css";
 import "./categories.css";
 import "./guides.css";
+import "./shipping.css";
+import { createShippingTracker } from "./shipping.js";
 import "./fishing.css";
 import {
   createFishingGuide,
@@ -66,6 +68,7 @@ import {
 const $ = (selector) => document.querySelector(selector);
 let catalog;
 let detailController;
+let shippingTracker;
 let craftingContext, craftingPlan, materialPicker;
 let maxGuideTarget = "ATK";
 let loadFailed = false;
@@ -74,7 +77,14 @@ let mapRegion = "town",
   characterFilter = "all",
   characterQuery = "";
 let fishingFilters = newFishingFilters();
-const guideTabs = ["bosses", "map", "characters", "crafting", "fishing"];
+const guideTabs = [
+  "bosses",
+  "map",
+  "characters",
+  "crafting",
+  "fishing",
+  "shipping",
+];
 let attributeContext = "upgrade",
   attribute = "ATK";
 let data,
@@ -89,6 +99,9 @@ let data,
   saved;
 saved = loadFavorites();
 const titles = {
+  get shipping() {
+    return t("Shipping-Liste", "Shipping checklist");
+  },
   get fishing() {
     return t("Angeln", "Fishing");
   },
@@ -318,20 +331,22 @@ function render() {
   $("#count-saved").textContent = saved.size.toLocaleString(locale());
   if (isGuide) {
     $("#guide").innerHTML =
-      tab === "fishing"
-        ? createFishingGuide(data, fishingFilters)
-        : tab === "bosses"
-          ? createBossGuide(data)
-          : tab === "map"
-            ? createMapGuide(data, mapRegion, mapPlace)
-            : tab === "crafting"
-              ? createCraftingPage(
-                  craftingContext,
-                  craftingPlan,
-                  catalog,
-                  maxGuideTarget,
-                )
-              : createCharacterGuide(data, characterFilter, characterQuery);
+      tab === "shipping"
+        ? shippingTracker.render()
+        : tab === "fishing"
+          ? createFishingGuide(data, fishingFilters)
+          : tab === "bosses"
+            ? createBossGuide(data)
+            : tab === "map"
+              ? createMapGuide(data, mapRegion, mapPlace)
+              : tab === "crafting"
+                ? createCraftingPage(
+                    craftingContext,
+                    craftingPlan,
+                    catalog,
+                    maxGuideTarget,
+                  )
+                : createCharacterGuide(data, characterFilter, characterQuery);
     sync();
     return;
   }
@@ -971,6 +986,9 @@ async function init() {
     if (!response.ok) throw Error();
     data = await response.json();
     catalog = createCatalog(data);
+    shippingTracker = createShippingTracker(data, {
+      storage: craftingStorage(),
+    });
     craftingContext = createCraftingContext(data);
     craftingPlan = loadCraftingPlan(craftingContext, craftingStorage());
     materialPicker = createMaterialPicker({

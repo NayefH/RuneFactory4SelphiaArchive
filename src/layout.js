@@ -20,6 +20,9 @@ export const navigationLabels = {
   get saved() {
     return t("Merkliste", "Favorites");
   },
+  get shipping() {
+    return t("Shipping-Liste", "Shipping checklist");
+  },
   get fishing() {
     return t("Angeln", "Fishing");
   },

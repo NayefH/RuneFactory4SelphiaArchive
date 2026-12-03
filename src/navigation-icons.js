@@ -1,4 +1,6 @@
 const paths = {
+  shipping:
+    '<path d="m3 7 9-4 9 4v13l-9 3-9-3Z"/><path d="m3 7 9 4 9-4M12 11v12M7 5l9 4"/>',
   home: '<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-8H9v8H4a1 1 0 0 1-1-1Z"/>',
   item: '<path d="m12 3 9 9-9 9-9-9Z"/><path d="M3 12h18M12 3l-4 9 4 9 4-9Z"/>',
   recipe:

@@ -1,6 +1,7 @@
 import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
+import { shippingEntries, shippingBackup } from "../src/shipping.js";
 import {
   createCraftingContext,
   newCraftingPlan,
@@ -522,6 +523,129 @@ try {
     "fishing shared filters survive reload",
     "document.querySelector('#fish-version').value==='3ds' && document.querySelector('#fish-sort').value==='frequency' && document.querySelector('#fish-query').value==='Masu' && document.querySelectorAll('.fishing-card').length===1",
   );
+  await evaluate("localStorage.removeItem('rf4-shipping-v1')");
+  await navigate(
+    "?tab=shipping&lang=de",
+    "document.querySelector('#shipping-progress progress')",
+  );
+  await check(
+    "shipping checklist includes all entries and 60 pictured rows per page",
+    "document.querySelector('#shipping-progress progress').max===1078 && document.querySelectorAll('.shipping-row').length===60 && document.querySelectorAll('.shipping-row > img').length===60",
+  );
+  const mushrooms = shippingEntries.filter(
+    (entry) => entry.name === "Mushroom",
+  );
+  const firstShippingCheck = `#check-${mushrooms[0].id}`;
+  const secondShippingCheck = `#check-${mushrooms[1].id}`;
+  const shippingSearch = (query) =>
+    evaluate(
+      `document.querySelector('#shipping-query').value=${JSON.stringify(query)};document.querySelector('#shipping-query').dispatchEvent(new Event('input',{bubbles:true}))`,
+    );
+  await shippingSearch("Mushroom");
+  await click(firstShippingCheck);
+  await click(secondShippingCheck);
+  await check(
+    "shipping mushroom variants are separately checkable and saved",
+    "document.querySelector('#shipping-progress progress').value===2 && document.querySelectorAll('.shipping-row input:checked').length===2 && JSON.parse(localStorage.getItem('rf4-shipping-v1')).checked.length===2",
+  );
+  await click(secondShippingCheck);
+  await language("en");
+  await check(
+    "shipping checks and filters survive language switch",
+    "document.querySelector('#shipping-progress progress').value===1 && document.querySelector('#shipping-query').value==='Mushroom' && document.querySelectorAll('.shipping-row input:checked').length===1",
+  );
+  await navigate(
+    "?tab=shipping&lang=en",
+    "document.querySelector('#shipping-progress progress')?.value===1",
+  );
+  await check(
+    "shipping progress survives a page reload",
+    "document.querySelector('#shipping-progress progress').value===1 && JSON.parse(decodeURIComponent(document.querySelector('#shipping-export').href.split(',').slice(1).join(','))).checked.length===1 && document.querySelector('#shipping-export').download.endsWith('.json')",
+  );
+  const extraShippingId = shippingEntries.find(
+    (entry) => entry.canonicalName === "Broadsword",
+  ).id;
+  const importFile = (contents) =>
+    evaluate(
+      `(()=>{const input=document.querySelector('#shipping-import');const transfer=new DataTransfer();transfer.items.add(new File([${JSON.stringify(contents)}],'shipping-backup.json',{type:'application/json'}));input.files=transfer.files;input.dispatchEvent(new Event('change',{bubbles:true}))})()`,
+    );
+  await importFile(shippingBackup(new Set([extraShippingId])));
+  await wait("document.querySelector('#shipping-progress progress').value===2");
+  await check(
+    "shipping import merges without clearing existing checks",
+    "JSON.parse(localStorage.getItem('rf4-shipping-v1')).checked.length===2 && document.querySelector('#shipping-save-status').textContent.includes('merged')",
+  );
+  await importFile("{}");
+  await wait(
+    "document.querySelector('#shipping-save-status').textContent.includes('not a valid')",
+  );
+  await check(
+    "invalid shipping import preserves saved progress",
+    "document.querySelector('#shipping-progress progress').value===2 && JSON.parse(localStorage.getItem('rf4-shipping-v1')).checked.length===2",
+  );
+  await importFile(shippingBackup(new Set()));
+  await wait(
+    "document.querySelector('#shipping-save-status').textContent.includes('merged')",
+  );
+  for (const selected of ["de", "en"]) {
+    await language(selected);
+    await shippingSearch("");
+    await evaluate(
+      "document.querySelector('#shipping-category').value='fish';document.querySelector('#shipping-category').dispatchEvent(new Event('change',{bubbles:true}))",
+    );
+    await check(
+      `${selected} shipping fish category filter`,
+      "document.querySelectorAll('.shipping-row').length===32",
+    );
+    await evaluate(
+      "document.querySelector('#shipping-category').value='';document.querySelector('#shipping-category').dispatchEvent(new Event('change',{bubbles:true}));document.querySelector('#shipping-status').value='shipped';document.querySelector('#shipping-status').dispatchEvent(new Event('change',{bubbles:true}))",
+    );
+    await check(
+      `${selected} shipping completed filter`,
+      "document.querySelectorAll('.shipping-row').length===2 && document.querySelectorAll('.shipping-row input:checked').length===2",
+    );
+    await evaluate(
+      "document.querySelector('#shipping-status').value='remaining';document.querySelector('#shipping-status').dispatchEvent(new Event('change',{bubbles:true}))",
+    );
+    await check(
+      `${selected} shipping remaining filter`,
+      "document.querySelectorAll('.shipping-row').length===60 && document.querySelectorAll('.shipping-row input:checked').length===0",
+    );
+    await evaluate(
+      "document.querySelector('#shipping-status').value='all';document.querySelector('#shipping-status').dispatchEvent(new Event('change',{bubbles:true}))",
+    );
+    await shippingSearch("Eisen");
+    await check(
+      `${selected} shipping supports German search`,
+      "document.querySelector('#shipping-results').textContent.includes('Iron')",
+    );
+    await shippingSearch("");
+    await check(
+      `${selected} shipping controls have unique accessible identifiers`,
+      "(()=>{const ids=[...document.querySelectorAll('#shipping-guide [id]')].map(e=>e.id);return new Set(ids).size===ids.length})()",
+    );
+    for (const width of [320, 390, 768, 820, 1440]) {
+      await viewport(width);
+      await check(
+        `${selected} shipping responsive at ${width}px`,
+        "document.documentElement.scrollWidth<=innerWidth && [...document.querySelectorAll('.shipping-row,.shipping-controls select')].every(e=>e.getBoundingClientRect().right<=innerWidth)",
+      );
+      if (selected === "de" && [390, 1440].includes(width))
+        await screenshot(`shipping-${width}`);
+    }
+    await click('[data-shipping-page="2"]');
+    await check(
+      `${selected} shipping pagination works`,
+      "document.querySelector('.shipping-pagination span').textContent.includes('2 / 18')",
+    );
+    await click('[data-shipping-page="1"]');
+    await click(".shipping-name button");
+    await check(
+      `${selected} shipping links to item details`,
+      "document.querySelector('#detail').open",
+    );
+    await click(".close");
+  }
   await send("Network.setBlockedURLs", { urls: ["*data.json*"] });
   await navigate(
     "?lang=en",

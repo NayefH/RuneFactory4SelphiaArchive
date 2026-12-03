@@ -1,0 +1,5392 @@
+[
+  {
+    "name": "Shield Seed",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Sword Seed",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Dungeon Seed",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Twinkle Seed",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Grape Tree Seed",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Orange Tree Seed",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Apple Tree Seed",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Hot-Hot Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Pink Melon Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Gold Turnip Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Gold Potato Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Gold Pumpkin Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Gold Cabbage Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Bok Choy Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Leek Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Radish Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Pink Turnip Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "White Crystal Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Red Crystal Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Pom-Pom Grass Sds.",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Autumn Grass Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Noel Grass Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Green Crystal Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Fireflower Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Clover Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Ironleaf Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Emery Flower Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Blue Crystal Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Lamp Grass Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Cherry Grass Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Fodder Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Charm Blue Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Green Pepper Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Spinach Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Yam Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Carrot Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Eggplant Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Pink Cat Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Pineapple Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Pumpkin Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Onion Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Corn Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Tomato Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Toyherb Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Moondrop Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Cabbage Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Strawberry Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Cucumber Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Potato Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Turnip Seeds",
+    "type": "Seed",
+    "table": 0
+  },
+  {
+    "name": "Elli Leaves",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Ayngondaia Lawn",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Big White Crystal",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "White Crystal",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Big Red Crystal",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Red Crystal",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "King Pom-Pom Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Pom-Pom Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Grt. Autumn Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Autumn Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Large Noel Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Noel Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Big Green Crystal",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Green Crystal",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Big Fireflower",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Fireflower",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Great 4-Leaf Clover",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "4-Leaf Clover",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Ultra Ironleaf",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Ironleaf",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Great Emery Flower",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Emery Flower",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Big Blue Crystal",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Blue Crystal",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Kaiser Lamp Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Lamp Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "King Cherry Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Cherry Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Withered Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Weeds",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "White Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Indigo Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Purple Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Green Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Blue Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Yellow Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Red Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Orange Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Black Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Antidote Grass",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Medicinal Herb",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Great Charm Blue",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Charm Blue",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "King Pink Cat",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Pink Cat",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Ultra Moondrop",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Moondrop Flower",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Ultra Toyherb",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Toyherb",
+    "type": "Plant",
+    "table": 0
+  },
+  {
+    "name": "Mealy Apple",
+    "type": "Fruit",
+    "table": 0
+  },
+  {
+    "name": "Orange",
+    "type": "Fruit",
+    "table": 0
+  },
+  {
+    "name": "Apple",
+    "type": "Fruit",
+    "table": 0
+  },
+  {
+    "name": "Grapes",
+    "type": "Fruit",
+    "table": 0
+  },
+  {
+    "name": "King Pineapple",
+    "type": "Fruit",
+    "table": 0
+  },
+  {
+    "name": "Pineapple",
+    "type": "Fruit",
+    "table": 0
+  },
+  {
+    "name": "Sultan Strawberry",
+    "type": "Fruit",
+    "table": 0
+  },
+  {
+    "name": "Strawberry",
+    "type": "Fruit",
+    "table": 0
+  },
+  {
+    "name": "Monarch Mushroom",
+    "type": "Mushroom",
+    "table": 0
+  },
+  {
+    "name": "Mushroom",
+    "type": "Mushroom",
+    "table": 0
+  },
+  {
+    "name": "Mushroom",
+    "type": "Mushroom",
+    "table": 0
+  },
+  {
+    "name": "Mushroom",
+    "type": "Mushroom",
+    "table": 0
+  },
+  {
+    "name": "Mushroom",
+    "type": "Mushroom",
+    "table": 0
+  },
+  {
+    "name": "Mushroom",
+    "type": "Mushroom",
+    "table": 0
+  },
+  {
+    "name": "Mushroom",
+    "type": "Mushroom",
+    "table": 0
+  },
+  {
+    "name": "Golden Tyrant Turnip",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Golden Turnip",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Gold Prince Potato",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Golden Potato",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Gold Doom Pumpkin",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Golden Pumpkin",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "King Gold Cabbage",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Golden Cabbage",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Bamboo Sprout",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Giant Hot-Hot Fruit",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Hot-Hot Fruit",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Boss Bok Choy",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Bok Choy",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Legendary Leek",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Leek",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Noble Radish",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Radish",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Tyrant Turnip",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Turnip",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Sovereign Spinach",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Spinach",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Green Pepper Rex",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Green Pepper",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Royal Carrot",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Carrot",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Princely Potato",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Potato",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Lordly Yam",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Yam",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Emperor Eggplant",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Eggplant",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Titan Tomato",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Tomato",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Gigant Corn",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Corn",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Kaiser Cucumber",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Cucumber",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Doom Pumpkin",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Pumpkin",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Ultra Onion",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Onion",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Conqueror Melon",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Pink Melon",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Colossal Pink",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Pink Turnip",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "King Cabbage",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Cabbage",
+    "type": "Vegetable",
+    "table": 0
+  },
+  {
+    "name": "Minimizer",
+    "type": "Nutrient",
+    "table": 1
+  },
+  {
+    "name": "Giantizer",
+    "type": "Nutrient",
+    "table": 1
+  },
+  {
+    "name": "No Rot β",
+    "type": "Nutrient",
+    "table": 1
+  },
+  {
+    "name": "No Rot α",
+    "type": "Nutrient",
+    "table": 1
+  },
+  {
+    "name": "Formula C",
+    "type": "Nutrient",
+    "table": 1
+  },
+  {
+    "name": "Formula B",
+    "type": "Nutrient",
+    "table": 1
+  },
+  {
+    "name": "Formula A",
+    "type": "Nutrient",
+    "table": 1
+  },
+  {
+    "name": "Greenifier+",
+    "type": "Nutrient",
+    "table": 1
+  },
+  {
+    "name": "Greenifier",
+    "type": "Nutrient",
+    "table": 1
+  },
+  {
+    "name": "Wettable Powder",
+    "type": "Nutrient",
+    "table": 1
+  },
+  {
+    "name": "Object X",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Magical Potion",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Mystery Potion",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Healing Potion",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Recovery Potion",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Leveliser",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Invinciroid",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Love Potion",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Formuade",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Cold Medicine",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Roundoff",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Para-Gone",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Antidote Potion",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Heart Drink",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Vital Gummi",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Intelligencer",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "The Protein",
+    "type": "Medicine",
+    "table": 1
+  },
+  {
+    "name": "Clippers",
+    "type": "Clippers",
+    "table": 2
+  },
+  {
+    "name": "Brush",
+    "type": "Brush",
+    "table": 2
+  },
+  {
+    "name": "Sacred Pole",
+    "type": "Pole",
+    "table": 2
+  },
+  {
+    "name": "Famous Pole",
+    "type": "Pole",
+    "table": 2
+  },
+  {
+    "name": "Skilled Pole",
+    "type": "Pole",
+    "table": 2
+  },
+  {
+    "name": "Beginner's Pole",
+    "type": "Pole",
+    "table": 2
+  },
+  {
+    "name": "Cheap Pole",
+    "type": "Pole",
+    "table": 2
+  },
+  {
+    "name": "Miracle Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Mountain Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Lumber Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Chopping Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Cheap Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Platinum Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Golden Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Silver Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Iron Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Cheap Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Legendary Sickle",
+    "type": "Sickle",
+    "table": 2
+  },
+  {
+    "name": "Super Sickle",
+    "type": "Sickle",
+    "table": 2
+  },
+  {
+    "name": "Quality Sickle",
+    "type": "Sickle",
+    "table": 2
+  },
+  {
+    "name": "Iron Sickle",
+    "type": "Sickle",
+    "table": 2
+  },
+  {
+    "name": "Cheap Sickle",
+    "type": "Sickle",
+    "table": 2
+  },
+  {
+    "name": "Joy Waterpot",
+    "type": "Waterpot",
+    "table": 2
+  },
+  {
+    "name": "Rainbow Waterpot",
+    "type": "Waterpot",
+    "table": 2
+  },
+  {
+    "name": "Lion Waterpot",
+    "type": "Waterpot",
+    "table": 2
+  },
+  {
+    "name": "Tin Waterpot",
+    "type": "Waterpot",
+    "table": 2
+  },
+  {
+    "name": "Cheap Waterpot",
+    "type": "Waterpot",
+    "table": 2
+  },
+  {
+    "name": "Blessed Hoe",
+    "type": "Hoe",
+    "table": 2
+  },
+  {
+    "name": "Shiny Hoe",
+    "type": "Hoe",
+    "table": 2
+  },
+  {
+    "name": "Seasoned Hoe",
+    "type": "Hoe",
+    "table": 2
+  },
+  {
+    "name": "Sturdy Hoe",
+    "type": "Hoe",
+    "table": 2
+  },
+  {
+    "name": "Cheap Hoe",
+    "type": "Hoe",
+    "table": 2
+  },
+  {
+    "name": "Fenrir",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Bazal Katar",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Caestus",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Hand of God",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Golem Punch",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Ironleaf Fists",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Animal Puppets",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Dragon Claws",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Cat Punch",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Gloves",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Fists of Dark",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Fists of Light",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Fists of the Earth",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Fists of Wind",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Fists of Water",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Fists of Fire",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Bear Claws",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Kote",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Brass Knuckles",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Leather Gloves",
+    "type": "Fist",
+    "table": 2
+  },
+  {
+    "name": "Twin Justice",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Twin Leeks",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Acutorimass",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Gorgeous Lx",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Earnest Edge",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Priest Saber",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Double Scratch",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Thief Knife",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Emerald Edge",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Iron Edge",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Rune Edge",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Chaos Edge",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Orcus Sword",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Broken Wall",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Desert Wind",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Heart Fire",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Dragoon Claw",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Force Divide",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Dark Invitation",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Deep Blizzard",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Efreet",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Platinum Edge",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Rampage",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Twin Blade",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Salamander",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Sonic Dagger",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Steel Katana",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Frost Edge",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Wind Edge",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Steel Edge",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Short Dagger",
+    "type": "Dual Blade",
+    "table": 2
+  },
+  {
+    "name": "Syringe",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Elvish Harp",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Sweet Potato Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Golden Turnip Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Algernon",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Hell Curse",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Sorcerer's Wand",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Love-Love Rod",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Friendly Rod",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Diamond Rod",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Aquamarine Rod",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Amethyst Rod",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Sapphire Rod",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Emerald Rod",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Ruby Rod",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Storm Wand",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Cyclone Rod",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Shooting Star Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Gaia Rod",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Bubble Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Crimson Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Hell Branch",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Magic Shot",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Basket",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Magic Broom",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Mage's Staff+",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Rune Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Mage's Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Wizard's Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Earth Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Lightning Wand",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Ice Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Flare Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Silver Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Staff",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Rod",
+    "type": "Staff",
+    "table": 2
+  },
+  {
+    "name": "Devil Finger",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Basilisk Fang",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Battle Scythe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Lollipop",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Crescent Axe+",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Pole Axe+",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Saint Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Double Edge",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Rock Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Tomahawk",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Frost Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Heat Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Executioner",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Crescent Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Demon Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Great Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Alldale",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Pole Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Battle Axe",
+    "type": "Axe",
+    "table": 2
+  },
+  {
+    "name": "Splash Star",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Iron Bat",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Bat",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Kongo",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Strong Stone",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Fatal Crush",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Toy Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Gigant Hammer+",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "War Hammer+",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Crystal Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Bone Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Graviton Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Sky Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Ice Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Flame Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Spiked Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Mjolnir",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Gigant Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Schnabel",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Great Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "War Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Battle Hammer",
+    "type": "Hammer",
+    "table": 2
+  },
+  {
+    "name": "Fivestaff",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Pine Club",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Poison Queen",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Legion",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Safety Lance",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Magical Lance",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Gae Bolg",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Dragon's Fang",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Pitchfork",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Trident",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Corsesca+",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Lance+",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Gungnir",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Bjor",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Belvarose",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Feather Lance",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Brionac",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Overbreak",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Monk Staff",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Metus",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Iceberg",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Heavy Lance",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Flare Lance",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Silent Grave",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Corsesca",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Poison Spear",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Wood Staff",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Blood Lance",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Water Spear",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Halberd",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Needle Spear",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Lance",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Spear",
+    "type": "Spear",
+    "table": 3
+  },
+  {
+    "name": "Orochi",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Caliburn",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Daicone",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Belzebuth",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Braveheart",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Dekash",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Psycho",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Balmung",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Katana",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Big Knife",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Katzbalger",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Flamberge+",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Zweihaender+",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Force Element",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Moon Shadow",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Snow Crown",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Volcanon",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Sea Cutter",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Punisher",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Bio Smasher",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Earth Shade",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Shine Blade",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Flamberge",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Steel Slicer",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Poison Blade",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Blue-Eyed Blade",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Grand Smasher",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Heaven Asunder",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Great Sword",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Dancing Dicer",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Cyclone Blade",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Flame Saber",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Zweihaender",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Claymore",
+    "type": "Long Sword",
+    "table": 3
+  },
+  {
+    "name": "Plant Sword",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Invisiblade",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Veggieblade",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Snakesword",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Rune Legend",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Spoon",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Gorgeous Sword",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Gladius",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Durendal",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Back Scratcher",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Cutlass",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Platinum Sword+",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Steel Sword+",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Rune Blade",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Chaos Blade",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Grantale",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Gaia Sword",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Star Saber",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Sunspot",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Dragon Slayer",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Smash Blade",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Soul Eater",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Icifier",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Raventine",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Platinum Sword",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Luck Blade",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Sakura",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Burning Sword",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Aerial Blade",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Defender",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Aqua Sword",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Wind Sword",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Steel Sword",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Broadsword",
+    "type": "Short Sword",
+    "table": 3
+  },
+  {
+    "name": "Four Dragons' Vest",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Royal Garter",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Rune Vest",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Dragon Cloak",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Power Protector",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Elvish Cloak",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Lamellar Vest",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Platinum Mail",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Sparkling Shirt",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Wind Cloak",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Protector",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Scale Vest",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Chain Mail",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Cotton Cloth",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Mail",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Mercenary's Cloak",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Wooly Shirt",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Vest",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Shirt",
+    "type": "Armor",
+    "table": 4
+  },
+  {
+    "name": "Free Farming Shoes",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Fairy Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Bone Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Gold Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Silver Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Rocket Wing",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Water Shoes",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Fast Step Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Sneaking Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Wet Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Secret Shoes",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Strider Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Iron Geta",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Ghost Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Step-In Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Piyo Sandals",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Ice Skates",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Snow Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Knight Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Leather Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Heavy Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Feather Boots",
+    "type": "Shoes",
+    "table": 4
+  },
+  {
+    "name": "Silk Hat",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Four Seasons",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Crown",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Cat Ears",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Headdress",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Lolita Headdress",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Winter Headdress",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Autumn Headdress",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Summer Headdress",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Spring Headdress",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Pumpkin Headgear",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Turnip Headgear",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "White Ribbon",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Indigo Ribbon",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Purple Ribbon",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Green Ribbon",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Blue Ribbon",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Yellow Ribbon",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Red Ribbon",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Orange Ribbon",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Black Ribbon",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Cute Knitting",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Fireproof Hood",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Straw Hat",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Intelligent Glasses",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Spectacles",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Brand Glasses",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Feathered Hat",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Headband",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Fancy Hat",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Gold Hairpin",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Silver Hairpin",
+    "type": "Headgear",
+    "table": 4
+  },
+  {
+    "name": "Magic Plant Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Umbrella",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Monkey Plush",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Magical Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Kite Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Bone Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Turtle Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Chaos Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Element Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Prism Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Magic Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Rune Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Knight Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Heavy Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Platinum Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Round Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Iron Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Small Shield",
+    "type": "Shield",
+    "table": 4
+  },
+  {
+    "name": "Engagement Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Dolphin Brooch",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Strange Pendant",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Stay-up Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Throwing Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Anette's Necklace",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Magic Earrings",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Witch Earrings",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Earrings",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Art of Magic",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Art of Defense",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Art of Attack",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Fluffy Scarf",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Hand-Knit Scarf",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Proof of Wisdom",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Hero's Proof",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Courage Badge",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Rosary",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Shield Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Magic Charm",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Power Gloves",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Badge",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Work Gloves",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Gloves",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Champ Belt",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Talisman",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Lucky Strike",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Leather Belt",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Charm",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Holy Amulet",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Earth Pendant",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Dew Pendant",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Field Pendant",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Sun Pendant",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Star Pendant",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Heart Pendant",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Silver Pendant",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Ruby Brooch",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Diamond Brooch",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Sapphire Brooch",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Emerald Brooch",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Amethyst Brooch",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Aquamarine Brooch",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Platinum Bracelet",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Gold Bracelet",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Silver Bracelet",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Bronze Bracelet",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Cheap Bracelet",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Magic Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Poison Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Paralysis Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Silent Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Critical Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Platinum Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Gold Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Silver Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Earth Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Water Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Wind Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Fire Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Cursed Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Happy Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Ruby Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Diamond Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Sapphire Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Emerald Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Amethyst Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Aquamarine Ring",
+    "type": "Accessory",
+    "table": 5
+  },
+  {
+    "name": "Rice Flour",
+    "type": "Ingredient",
+    "table": 6
+  },
+  {
+    "name": "Curry Powder",
+    "type": "Ingredient",
+    "table": 6
+  },
+  {
+    "name": "Oil",
+    "type": "Ingredient",
+    "table": 6
+  },
+  {
+    "name": "Flour",
+    "type": "Ingredient",
+    "table": 6
+  },
+  {
+    "name": "Honey",
+    "type": "Dairy",
+    "table": 6
+  },
+  {
+    "name": "Yogurt",
+    "type": "Dairy",
+    "table": 6
+  },
+  {
+    "name": "Cheese",
+    "type": "Dairy",
+    "table": 6
+  },
+  {
+    "name": "Mayonnaise",
+    "type": "Dairy",
+    "table": 6
+  },
+  {
+    "name": "Egg (L)",
+    "type": "Dairy",
+    "table": 6
+  },
+  {
+    "name": "Egg (M)",
+    "type": "Dairy",
+    "table": 6
+  },
+  {
+    "name": "Egg (S)",
+    "type": "Dairy",
+    "table": 6
+  },
+  {
+    "name": "Milk (L)",
+    "type": "Dairy",
+    "table": 6
+  },
+  {
+    "name": "Milk (M)",
+    "type": "Dairy",
+    "table": 6
+  },
+  {
+    "name": "Milk (S)",
+    "type": "Dairy",
+    "table": 6
+  },
+  {
+    "name": "Wine",
+    "type": "Ready-made",
+    "table": 6
+  },
+  {
+    "name": "Chocolate",
+    "type": "Ready-made",
+    "table": 6
+  },
+  {
+    "name": "Rice",
+    "type": "Ready-made",
+    "table": 6
+  },
+  {
+    "name": "Turnip Heaven",
+    "type": "No Tool",
+    "table": 6
+  },
+  {
+    "name": "Pickle Mix",
+    "type": "No Tool",
+    "table": 6
+  },
+  {
+    "name": "Salmon Onigiri",
+    "type": "No Tool",
+    "table": 6
+  },
+  {
+    "name": "Bread",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Onigiri",
+    "type": "No Tool",
+    "table": 6
+  },
+  {
+    "name": "Relax Tea Leaves",
+    "type": "No Tool",
+    "table": 6
+  },
+  {
+    "name": "Ice Cream",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Raisin Bread",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Bamboo Rice",
+    "type": "No Tool",
+    "table": 6
+  },
+  {
+    "name": "Pickles",
+    "type": "No Tool",
+    "table": 6
+  },
+  {
+    "name": "Pickled Turnip",
+    "type": "No Tool",
+    "table": 6
+  },
+  {
+    "name": "Fruit Sandwich",
+    "type": "No Tool",
+    "table": 6
+  },
+  {
+    "name": "Sandwich",
+    "type": "No Tool",
+    "table": 6
+  },
+  {
+    "name": "Salad",
+    "type": "No Tool",
+    "table": 6
+  },
+  {
+    "name": "Dumplings",
+    "type": "Steamed",
+    "table": 6
+  },
+  {
+    "name": "Pumpkin Flan",
+    "type": "Steamed",
+    "table": 6
+  },
+  {
+    "name": "Flan",
+    "type": "Steamed",
+    "table": 6
+  },
+  {
+    "name": "Chocolate Sponge",
+    "type": "Steamed",
+    "table": 6
+  },
+  {
+    "name": "Pound Cake",
+    "type": "Steamed",
+    "table": 6
+  },
+  {
+    "name": "Steamed Gyoza",
+    "type": "Steamed",
+    "table": 6
+  },
+  {
+    "name": "Curry Manju",
+    "type": "Steamed",
+    "table": 6
+  },
+  {
+    "name": "Chinese Manju",
+    "type": "Steamed",
+    "table": 6
+  },
+  {
+    "name": "Meat Dumpling",
+    "type": "Steamed",
+    "table": 6
+  },
+  {
+    "name": "Cheese Bread",
+    "type": "Steamed",
+    "table": 6
+  },
+  {
+    "name": "Steamed Bread",
+    "type": "Steamed",
+    "table": 6
+  },
+  {
+    "name": "Hot Juice",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Prelude to Love",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Gold Juice",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Butter",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Ketchup",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Mixed Smoothie",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Mixed Juice",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Veggie Smoothie",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Vegetable Juice",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Fruit Smoothie",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Fruit Juice",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Strawberry Milk",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Apple Juice",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Orange Juice",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Grape Juice",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Tomato Juice",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Pineapple Juice",
+    "type": "Mixer",
+    "table": 6
+  },
+  {
+    "name": "Apple Pie",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Cheesecake",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Chocolate Cake",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Cake",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Choco Cookie",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Cookie",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Yam of the Ages",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Seafood Gratin",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Gratin",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Seafood Doria",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Doria",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Seafood Pizza",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Pizza",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Butter Roll",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Jam Roll",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Toast",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Sweet Potato",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Baked Onigiri",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Corn on the Cob",
+    "type": "Oven",
+    "table": 6
+  },
+  {
+    "name": "Rockfish Stew",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Union Stew",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Grilled Miso",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Relax Tea",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Royal Curry",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Ultimate Curry",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Curry Rice",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Stew",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Egg Bowl",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Tempura Bowl",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Milk Porridge",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Rice Porridge",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Tempura Udon",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Curry Udon",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Udon",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Cheese Fondue",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Marmalade",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Grape Jam",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Apple Jam",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Strawberry Jam",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Boiled Gyoza",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Glazed Yam",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Boiled Egg",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Boiled Spinach",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Boiled Pumpkin",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Grape \"Liqueur\"",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Hot Chocolate",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Hot Milk",
+    "type": "Pot",
+    "table": 6
+  },
+  {
+    "name": "Grilled S.Flounder",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Shrimp",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Lobster",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Blowfish",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Lamp Squid",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Sunsquid",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Squid",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled F.Flounder",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Turbot",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Flounder",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Salted Pike",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Needlefish",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Dried Sardines",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Tuna Teriyaki",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Salted Pond Smelt",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Yellowtail",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Mackerel",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Skipjack",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled L. Snapper",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled G. Snapper",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Girella",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Snapper",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled Gibelio",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Grilled C. Carp",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Salted Taimen",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Salted Salmon",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Salted Chub",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Salted C. Salmon",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Salted R. Trout",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Salted Char",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Salted Masu Trout",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Dry Curry",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Risotto",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Gyoza",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Pancakes",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Tempura",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Fried Udon",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Donut",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "French Toast",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Curry Bread",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Baked Apple",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Omelet Rice",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Omelet",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Fried Eggs",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Miso Eggplant",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Corn Cereal",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Popcorn",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Croquettes",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "French Fries",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Cabbage Cakes",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Fried Rice",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Fried Veggies",
+    "type": "Frying Pan",
+    "table": 7
+  },
+  {
+    "name": "Shrimp Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Lobster Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Blowfish Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Lamp Squid Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Sunsquid Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Squid Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Fall Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Turbot Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Flounder Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Pike Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Needlefish Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Sardine Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Tuna Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Yellowtail Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Skipjack Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Girella Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Lover Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Glitter Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Snapper Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Taimen Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Cherry Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Salmon Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Rainbow Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Char Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Trout Sashimi",
+    "type": "Knife",
+    "table": 7
+  },
+  {
+    "name": "Disastrous Dish",
+    "type": "Failed Dish",
+    "table": 7
+  },
+  {
+    "name": "Failed Dish",
+    "type": "Failed Dish",
+    "table": 7
+  },
+  {
+    "name": "Mixed Herbs",
+    "type": "Ingredients",
+    "table": 7
+  },
+  {
+    "name": "Sour Drop",
+    "type": "Ingredients",
+    "table": 7
+  },
+  {
+    "name": "Sweet Powder",
+    "type": "Ingredients",
+    "table": 7
+  },
+  {
+    "name": "Heavy Spice",
+    "type": "Ingredients",
+    "table": 7
+  },
+  {
+    "name": "Rockfish",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Sand Flounder",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Pond Smelt",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Lobster",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Lamp Squid",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Cherry Salmon",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Fall Flounder",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Girella",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Tuna",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Crucian Carp",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Yellowtail",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Blowfish",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Flounder",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Psn. Rainbow Trout",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Lover Snapper",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Snapper",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Shrimp",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Sunsquid",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Pike",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Needlefish",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Mackerel",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Salmon",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Gibelio",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Turbot",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Skipjack",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Glitter Snapper",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Chub",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Char",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Sardine",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Taimen",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Squid",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Masu Trout",
+    "type": "Fish",
+    "table": 8
+  },
+  {
+    "name": "Iron Waltz",
+    "type": "Special",
+    "table": 9
+  },
+  {
+    "name": "Striking March",
+    "type": "Special",
+    "table": 9
+  },
+  {
+    "name": "Bonus Concerto",
+    "type": "Special",
+    "table": 9
+  },
+  {
+    "name": "Rapid Move",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Cyclone",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Rush Punch",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Neko Damashi",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Straight Punch",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Double Kick",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Upper Cut",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Giga Swing",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Grand Impact",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Tornado Swing",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Stardust Upper",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Axel Disaster",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Millionstrike",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Reaper Slash",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Hurricane",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Delta Strike",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Steel Heart",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Naive Blade",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Flash Strike",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Wind Slash",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Rail Strike",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Twin Attack",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Blitz",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Storm",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Gust",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Mind Thrust",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Round Break",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Rush Attack",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Dash Slash",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Power Wave",
+    "type": "Rune Ability",
+    "table": 9
+  },
+  {
+    "name": "Greeting Spell",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Mediseal",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Mediparalyze",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Medipoison",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Master Cure",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Cure All",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Cure",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Darkness",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Dark Snake",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Dark Ball",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Prism",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Shine",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Light Barrier",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Penetrate Sonic",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Double Sonic",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Sonic Wind",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Avenger Rock",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Earth Spike",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Screw Rock",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Delta Laser",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Parallel Laser",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Water Laser",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Explosion",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Big Fire",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Fireball",
+    "type": "Magic",
+    "table": 9
+  },
+  {
+    "name": "Material Stone",
+    "type": "Other",
+    "table": 9
+  },
+  {
+    "name": "Lumber",
+    "type": "Other",
+    "table": 9
+  },
+  {
+    "name": "Branch",
+    "type": "Other",
+    "table": 9
+  },
+  {
+    "name": "Rock",
+    "type": "Other",
+    "table": 9
+  },
+  {
+    "name": "Rare Can",
+    "type": "Trash",
+    "table": 9
+  },
+  {
+    "name": "Boot",
+    "type": "Trash",
+    "table": 9
+  },
+  {
+    "name": "Can",
+    "type": "Trash",
+    "table": 9
+  },
+  {
+    "name": "Dragonic Stone",
+    "type": "Minerals",
+    "table": 9
+  },
+  {
+    "name": "Love Scale",
+    "type": "Scales",
+    "table": 9
+  },
+  {
+    "name": "Crimson Scale",
+    "type": "Scales",
+    "table": 9
+  },
+  {
+    "name": "Glitter Scale",
+    "type": "Scales",
+    "table": 9
+  },
+  {
+    "name": "Blue Scale",
+    "type": "Scales",
+    "table": 9
+  },
+  {
+    "name": "Black Scale",
+    "type": "Scales",
+    "table": 9
+  },
+  {
+    "name": "Big Bird's Comb",
+    "type": "",
+    "table": 9
+  },
+  {
+    "name": "Tablet of Truth",
+    "type": "Stones",
+    "table": 9
+  },
+  {
+    "name": "Chimera's Claw",
+    "type": "Claws and Fangs",
+    "table": 9
+  },
+  {
+    "name": "Dangerous Scissors",
+    "type": "Claws and Fangs",
+    "table": 9
+  },
+  {
+    "name": "Poison King",
+    "type": "Liquids",
+    "table": 9
+  },
+  {
+    "name": "Queen's Jaw",
+    "type": "Claws and Fangs",
+    "table": 9
+  },
+  {
+    "name": "Ancient Orc Cloth",
+    "type": "Cloths and Skins",
+    "table": 9
+  },
+  {
+    "name": "Golem Spirit Stone",
+    "type": "Stones",
+    "table": 9
+  },
+  {
+    "name": "Dragon Scale",
+    "type": "Scales",
+    "table": 9
+  },
+  {
+    "name": "Turnip's Miracle",
+    "type": "Powders and Spores",
+    "table": 9
+  },
+  {
+    "name": "Proof of Rank",
+    "type": "",
+    "table": 9
+  },
+  {
+    "name": "Blade Shard",
+    "type": "Shards",
+    "table": 9
+  },
+  {
+    "name": "Pirate's Armor",
+    "type": "Shards",
+    "table": 9
+  },
+  {
+    "name": "Quality Worn Cloth",
+    "type": "Cloths and Skins",
+    "table": 9
+  },
+  {
+    "name": "Yellow Feather",
+    "type": "Feathers",
+    "table": 9
+  },
+  {
+    "name": "Big Giant's Nail",
+    "type": "Claws and Fangs",
+    "table": 9
+  },
+  {
+    "name": "Thunderbird Feather",
+    "type": "Feathers",
+    "table": 9
+  },
+  {
+    "name": "Blk. Tortoise Shell",
+    "type": "Shells and Bones",
+    "table": 9
+  },
+  {
+    "name": "Golem Stone",
+    "type": "Stones",
+    "table": 9
+  },
+  {
+    "name": "Great Hammer Shard",
+    "type": "Shards",
+    "table": 9
+  },
+  {
+    "name": "Fairy Elixir",
+    "type": "Powders and Spores",
+    "table": 9
+  },
+  {
+    "name": "Glistening Blade",
+    "type": "Shards",
+    "table": 9
+  },
+  {
+    "name": "Magic Claw",
+    "type": "Claws and Fangs",
+    "table": 9
+  },
+  {
+    "name": "Thick Stick",
+    "type": "Sticks and Stems",
+    "table": 9
+  },
+  {
+    "name": "Blue Giant's Glove",
+    "type": "Cloths and Skins",
+    "table": 9
+  },
+  {
+    "name": "Gold Wolf Fang",
+    "type": "Claws and Fangs",
+    "table": 9
+  },
+  {
+    "name": "Magic",
+    "type": "Powders and Spores",
+    "table": 9
+  },
+  {
+    "name": "Wet Scale",
+    "type": "Scales",
+    "table": 9
+  },
+  {
+    "name": "Mysterious Powder",
+    "type": "Powders and Spores",
+    "table": 9
+  },
+  {
+    "name": "Insect Horn",
+    "type": "Sticks and Stems",
+    "table": 9
+  },
+  {
+    "name": "Vine",
+    "type": "Strings",
+    "table": 9
+  },
+  {
+    "name": "Black Bird Feather",
+    "type": "Feathers",
+    "table": 9
+  },
+  {
+    "name": "Paralysis Poison",
+    "type": "Liquids",
+    "table": 9
+  },
+  {
+    "name": "Tiny Golem Stone",
+    "type": "Stones",
+    "table": 9
+  },
+  {
+    "name": "Unbroken Ivory Tusk",
+    "type": "Claws and Fangs",
+    "table": 9
+  },
+  {
+    "name": "Ivory Tusk",
+    "type": "Claws and Fangs",
+    "table": 9
+  },
+  {
+    "name": "Penguin Down",
+    "type": "Furs",
+    "table": 9
+  },
+  {
+    "name": "Yellow Down",
+    "type": "Furs",
+    "table": 9
+  },
+  {
+    "name": "Quality Puffy Fur",
+    "type": "Furs",
+    "table": 9
+  },
+  {
+    "name": "Stick",
+    "type": "Sticks and Stems",
+    "table": 9
+  },
+  {
+    "name": "Scrap Metal+",
+    "type": "Minerals",
+    "table": 9
+  },
+  {
+    "name": "Light Ore",
+    "type": "",
+    "table": 9
+  },
+  {
+    "name": "Glitta Augite",
+    "type": "",
+    "table": 9
+  },
+  {
+    "name": "Round Stone",
+    "type": "Stones",
+    "table": 9
+  },
+  {
+    "name": "10-Fold Steel",
+    "type": "",
+    "table": 9
+  },
+  {
+    "name": "Double Steel",
+    "type": "",
+    "table": 9
+  },
+  {
+    "name": "Shade Stone",
+    "type": "",
+    "table": 9
+  },
+  {
+    "name": "Invisible Stone",
+    "type": "",
+    "table": 9
+  },
+  {
+    "name": "White Stone",
+    "type": "",
+    "table": 9
+  },
+  {
+    "name": "Holy Spore",
+    "type": "Powders and Spores",
+    "table": 9
+  },
+  {
+    "name": "Earth Dragon Ash",
+    "type": "Powders and Spores",
+    "table": 9
+  },
+  {
+    "name": "Fire Dragon Ash",
+    "type": "Powders and Spores",
+    "table": 9
+  },
+  {
+    "name": "Water Dragon Ash",
+    "type": "Powders and Spores",
+    "table": 9
+  },
+  {
+    "name": "Blue Core",
+    "type": "Jewels",
+    "table": 9
+  },
+  {
+    "name": "Yellow Core",
+    "type": "Jewels",
+    "table": 9
+  },
+  {
+    "name": "Red Core",
+    "type": "Jewels",
+    "table": 9
+  },
+  {
+    "name": "Green Core",
+    "type": "Jewels",
+    "table": 9
+  },
+  {
+    "name": "Rune Crystal",
+    "type": "Crystals",
+    "table": 9
+  },
+  {
+    "name": "Big Crystal",
+    "type": "Crystals",
+    "table": 9
+  },
+  {
+    "name": "Malm Claw",
+    "type": "Claws and Fangs",
+    "table": 10
+  },
+  {
+    "name": "Palm Claw",
+    "type": "Claws and Fangs",
+    "table": 10
+  },
+  {
+    "name": "Shiny Screw",
+    "type": "Shards",
+    "table": 10
+  },
+  {
+    "name": "Rusty Screw",
+    "type": "Shards",
+    "table": 10
+  },
+  {
+    "name": "Quality Propeller",
+    "type": "Claws and Fangs",
+    "table": 10
+  },
+  {
+    "name": "Cheap Propeller",
+    "type": "Claws and Fangs",
+    "table": 10
+  },
+  {
+    "name": "MTGU Plate",
+    "type": "Shards",
+    "table": 10
+  },
+  {
+    "name": "Rafflesia Petal",
+    "type": "",
+    "table": 10
+  },
+  {
+    "name": "Rune Sphere Shard",
+    "type": "",
+    "table": 10
+  },
+  {
+    "name": "Wind Dragon Tooth",
+    "type": "Claws and Fangs",
+    "table": 10
+  },
+  {
+    "name": "Throne of the Empire",
+    "type": "",
+    "table": 10
+  },
+  {
+    "name": "Crystal Skull",
+    "type": "Jewels",
+    "table": 10
+  },
+  {
+    "name": "Right Rock Shard",
+    "type": "Shards",
+    "table": 10
+  },
+  {
+    "name": "Left Rock Shard",
+    "type": "Shards",
+    "table": 10
+  },
+  {
+    "name": "Puppetry Strings",
+    "type": "Strings",
+    "table": 10
+  },
+  {
+    "name": "Cursed Doll",
+    "type": "",
+    "table": 10
+  },
+  {
+    "name": "Lightning Mane",
+    "type": "Furs",
+    "table": 10
+  },
+  {
+    "name": "Ambrosia's Thorns",
+    "type": "Strings",
+    "table": 10
+  },
+  {
+    "name": "Firewyrm Scale",
+    "type": "Scales",
+    "table": 10
+  },
+  {
+    "name": "Earthwyrm Scale",
+    "type": "Scales",
+    "table": 10
+  },
+  {
+    "name": "Golem Tablet",
+    "type": "Stones",
+    "table": 10
+  },
+  {
+    "name": "Melody Bottle",
+    "type": "Powders and Spores",
+    "table": 10
+  },
+  {
+    "name": "Electro Crystal",
+    "type": "Crystals",
+    "table": 10
+  },
+  {
+    "name": "Moving Branch",
+    "type": "Sticks and Stems",
+    "table": 10
+  },
+  {
+    "name": "Dragon Fin",
+    "type": "Feathers",
+    "table": 10
+  },
+  {
+    "name": "Legendary Scale",
+    "type": "Scales",
+    "table": 10
+  },
+  {
+    "name": "Grimoire Scale",
+    "type": "Scales",
+    "table": 10
+  },
+  {
+    "name": "Chimera Tail",
+    "type": "Strings",
+    "table": 10
+  },
+  {
+    "name": "Chest Hair",
+    "type": "Furs",
+    "table": 10
+  },
+  {
+    "name": "Icy Nose",
+    "type": "",
+    "table": 10
+  },
+  {
+    "name": "Ammonite",
+    "type": "Shells and Bones",
+    "table": 10
+  },
+  {
+    "name": "Broken Ice Wall",
+    "type": "Shards",
+    "table": 10
+  },
+  {
+    "name": "Blue Lion Fur",
+    "type": "Furs",
+    "table": 10
+  },
+  {
+    "name": "Red Lion Fur",
+    "type": "Furs",
+    "table": 10
+  },
+  {
+    "name": "Dragon Bones",
+    "type": "Shells and Bones",
+    "table": 10
+  },
+  {
+    "name": "Raccoon Leaf",
+    "type": "",
+    "table": 10
+  },
+  {
+    "name": "Love Crystal",
+    "type": "Crystals",
+    "table": 10
+  },
+  {
+    "name": "Dark Crystal",
+    "type": "Crystals",
+    "table": 10
+  },
+  {
+    "name": "Light Crystal",
+    "type": "Crystals",
+    "table": 10
+  },
+  {
+    "name": "Wooly Furball",
+    "type": "Furs",
+    "table": 10
+  },
+  {
+    "name": "Small Crystal",
+    "type": "Crystals",
+    "table": 10
+  },
+  {
+    "name": "Fairy Dust",
+    "type": "Powders and Spores",
+    "table": 10
+  },
+  {
+    "name": "Broken Box",
+    "type": "Shards",
+    "table": 10
+  },
+  {
+    "name": "Broken Hilt",
+    "type": "Shards",
+    "table": 10
+  },
+  {
+    "name": "Skull",
+    "type": "Shells and Bones",
+    "table": 10
+  },
+  {
+    "name": "Ghost Hood",
+    "type": "Cloths and Skins",
+    "table": 10
+  },
+  {
+    "name": "Fire Crystal",
+    "type": "Crystals",
+    "table": 10
+  },
+  {
+    "name": "Turtle Shell",
+    "type": "Shells and Bones",
+    "table": 10
+  },
+  {
+    "name": "Water Crystal",
+    "type": "Crystals",
+    "table": 10
+  },
+  {
+    "name": "Fish Fossil",
+    "type": "Shells and Bones",
+    "table": 10
+  },
+  {
+    "name": "Strong Vine",
+    "type": "Strings",
+    "table": 10
+  },
+  {
+    "name": "Plant Stem",
+    "type": "Sticks and Stems",
+    "table": 10
+  },
+  {
+    "name": "Poison Powder",
+    "type": "Powders and Spores",
+    "table": 10
+  },
+  {
+    "name": "Spore",
+    "type": "Powders and Spores",
+    "table": 10
+  },
+  {
+    "name": "Root",
+    "type": "Powders and Spores",
+    "table": 10
+  },
+  {
+    "name": "Fur",
+    "type": "Furs",
+    "table": 10
+  },
+  {
+    "name": "Wind Crystal",
+    "type": "Crystals",
+    "table": 10
+  },
+  {
+    "name": "Bird's Feather",
+    "type": "Feathers",
+    "table": 10
+  },
+  {
+    "name": "Bull's Horn",
+    "type": "Sticks and Stems",
+    "table": 10
+  },
+  {
+    "name": "Quality Fur",
+    "type": "Furs",
+    "table": 10
+  },
+  {
+    "name": "Wolf Fang",
+    "type": "Claws and Fangs",
+    "table": 10
+  },
+  {
+    "name": "Dragon Fang",
+    "type": "Claws and Fangs",
+    "table": 10
+  },
+  {
+    "name": "Panther Claw",
+    "type": "Claws and Fangs",
+    "table": 10
+  },
+  {
+    "name": "Scorpion Pincer",
+    "type": "Claws and Fangs",
+    "table": 10
+  },
+  {
+    "name": "Scorpion Tail",
+    "type": "Strings",
+    "table": 10
+  },
+  {
+    "name": "Rigid Horn",
+    "type": "Sticks and Stems",
+    "table": 10
+  },
+  {
+    "name": "Pretty Carapace",
+    "type": "Cloths and Skins",
+    "table": 10
+  },
+  {
+    "name": "Pretty Thread",
+    "type": "Strings",
+    "table": 10
+  },
+  {
+    "name": "Spider's Thread",
+    "type": "Strings",
+    "table": 10
+  },
+  {
+    "name": "Insect Jaw",
+    "type": "Claws and Fangs",
+    "table": 10
+  },
+  {
+    "name": "Insect Carapace",
+    "type": "Cloths and Skins",
+    "table": 10
+  },
+  {
+    "name": "Hammer Piece",
+    "type": "Shards",
+    "table": 10
+  },
+  {
+    "name": "Giant's Gloves",
+    "type": "Cloths and Skins",
+    "table": 10
+  },
+  {
+    "name": "Giant's Nail",
+    "type": "Claws and Fangs",
+    "table": 10
+  },
+  {
+    "name": "Shoulder Piece",
+    "type": "Shards",
+    "table": 10
+  },
+  {
+    "name": "Magic Crystal",
+    "type": "Crystals",
+    "table": 10
+  },
+  {
+    "name": "Magic Powder",
+    "type": "Powders and Spores",
+    "table": 10
+  },
+  {
+    "name": "Devil Blood",
+    "type": "Liquids",
+    "table": 10
+  },
+  {
+    "name": "Devil Horn",
+    "type": "Sticks and Stems",
+    "table": 10
+  },
+  {
+    "name": "Earth Crystal",
+    "type": "Crystals",
+    "table": 10
+  },
+  {
+    "name": "Gunpowder",
+    "type": "Powders and Spores",
+    "table": 10
+  },
+  {
+    "name": "Old Bandage",
+    "type": "Strings",
+    "table": 10
+  },
+  {
+    "name": "Glue",
+    "type": "Liquids",
+    "table": 10
+  },
+  {
+    "name": "Warrior's Proof",
+    "type": "",
+    "table": 10
+  },
+  {
+    "name": "Arrowhead",
+    "type": "Shards",
+    "table": 10
+  },
+  {
+    "name": "Silk Cloth",
+    "type": "Cloths and Skins",
+    "table": 10
+  },
+  {
+    "name": "Quality Cloth",
+    "type": "Cloths and Skins",
+    "table": 10
+  },
+  {
+    "name": "Cheap Cloth",
+    "type": "Cloths and Skins",
+    "table": 10
+  },
+  {
+    "name": "Aquamarine",
+    "type": "Jewels",
+    "table": 10
+  },
+  {
+    "name": "Amethyst",
+    "type": "Jewels",
+    "table": 10
+  },
+  {
+    "name": "Sapphire",
+    "type": "Jewels",
+    "table": 10
+  },
+  {
+    "name": "Emerald",
+    "type": "Jewels",
+    "table": 10
+  },
+  {
+    "name": "Ruby",
+    "type": "Jewels",
+    "table": 10
+  },
+  {
+    "name": "Diamond",
+    "type": "Jewels",
+    "table": 10
+  },
+  {
+    "name": "Orichalcum",
+    "type": "Minerals",
+    "table": 10
+  },
+  {
+    "name": "Platinum",
+    "type": "Minerals",
+    "table": 10
+  },
+  {
+    "name": "Gold",
+    "type": "Minerals",
+    "table": 10
+  },
+  {
+    "name": "Silver",
+    "type": "Minerals",
+    "table": 10
+  },
+  {
+    "name": "Bronze",
+    "type": "Minerals",
+    "table": 10
+  },
+  {
+    "name": "Iron",
+    "type": "Minerals",
+    "table": 10
+  },
+  {
+    "name": "Scrap Metal",
+    "type": "",
+    "table": 10
+  },
+  {
+    "name": "Yarn",
+    "type": "Strings",
+    "table": 10
+  },
+  {
+    "name": "Fur (L)",
+    "type": "Furs",
+    "table": 10
+  },
+  {
+    "name": "Fur (M)",
+    "type": "Furs",
+    "table": 10
+  },
+  {
+    "name": "Fur (S)",
+    "type": "Furs",
+    "table": 10
+  },
+  {
+    "name": "Fodder",
+    "type": "",
+    "table": 10
+  },
+  {
+    "name": "Magnifying Glass",
+    "type": "Magnifying Glass",
+    "table": 10
+  },
+  {
+    "name": "Farming Bread+",
+    "type": "Recipe Bread",
+    "table": 10
+  },
+  {
+    "name": "Farming Bread",
+    "type": "Recipe Bread",
+    "table": 10
+  },
+  {
+    "name": "Accessory Bread+",
+    "type": "Recipe Bread",
+    "table": 10
+  },
+  {
+    "name": "Accessory Bread",
+    "type": "Recipe Bread",
+    "table": 10
+  },
+  {
+    "name": "Weapon Bread+",
+    "type": "Recipe Bread",
+    "table": 10
+  },
+  {
+    "name": "Weapon Bread",
+    "type": "Recipe Bread",
+    "table": 10
+  },
+  {
+    "name": "Cooking Bread+",
+    "type": "Recipe Bread",
+    "table": 10
+  },
+  {
+    "name": "Cooking Bread",
+    "type": "Recipe Bread",
+    "table": 10
+  },
+  {
+    "name": "Medicine Bread+",
+    "type": "Recipe Bread",
+    "table": 10
+  },
+  {
+    "name": "Medicine Bread",
+    "type": "Recipe Bread",
+    "table": 10
+  }
+]

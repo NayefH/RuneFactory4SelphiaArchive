@@ -1,0 +1,231 @@
+#shipping-guide {
+  max-width: 1500px;
+  margin-inline: auto;
+}
+.shipping-overview {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  justify-content: space-between;
+  padding: 1.3rem;
+  border: 1px solid #c5cbb4;
+  border-radius: 12px;
+  background: #f0f3e7;
+}
+#shipping-progress {
+  flex: 1 1 260px;
+}
+#shipping-progress > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+#shipping-progress strong {
+  font-size: 1.8rem;
+  color: #234637;
+}
+#shipping-progress progress {
+  display: block;
+  width: 100%;
+  height: 16px;
+  accent-color: #3e7354;
+  margin-top: 0.5rem;
+}
+#shipping-progress p {
+  margin: 0.35rem 0 0;
+}
+.shipping-backup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+.shipping-backup a,
+.shipping-import-label {
+  display: block;
+  padding: 0.6rem 1rem;
+  border: 1px solid #aeb99b;
+  border-radius: 8px;
+  background: #fffdf6;
+  font-weight: 700;
+}
+.shipping-import-label {
+  cursor: pointer;
+}
+.shipping-import-label input {
+  display: block;
+  max-width: 230px;
+  font-size: 1rem;
+  margin-top: 0.4rem;
+}
+#shipping-save-status {
+  font-size: 1rem;
+  min-height: 1.6em;
+}
+.shipping-controls {
+  display: grid;
+  grid-template-columns: 2fr 1.4fr 1fr 1fr;
+  gap: 1rem;
+  margin-block: 1.5rem;
+}
+.shipping-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 1rem;
+  font-weight: 700;
+  min-width: 0;
+}
+.shipping-controls input,
+.shipping-controls select {
+  min-width: 0;
+  width: 100%;
+  min-height: 48px;
+  padding: 0.6rem 0.7rem;
+  border: 1px solid #b7c1aa;
+  border-radius: 8px;
+  background: #fffdf6;
+  color: #234637;
+  font: inherit;
+}
+.shipping-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+.shipping-row {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  min-width: 0;
+  padding: 0.85rem;
+  border: 1px solid #d5cfb8;
+  border-radius: 10px;
+  background: #fffdf6;
+}
+.shipping-row.is-shipped {
+  background: #edf4e9;
+  border-color: #a4bb99;
+}
+.shipping-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 44px;
+  min-height: 48px;
+  cursor: pointer;
+}
+.shipping-check input {
+  width: 25px;
+  height: 25px;
+  accent-color: #386947;
+  cursor: pointer;
+}
+.shipping-check .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+.shipping-row > img {
+  width: 66px;
+  height: 66px;
+  object-fit: contain;
+  flex-shrink: 0;
+  image-rendering: pixelated;
+}
+.shipping-name {
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.shipping-name button {
+  padding: 0;
+  background: transparent;
+  text-align: left;
+  font: inherit;
+}
+.shipping-name button:hover {
+  text-decoration: underline;
+}
+.shipping-name strong {
+  font-size: 1.15rem;
+}
+.shipping-name small {
+  display: block;
+  color: #53654b;
+  font-size: 1rem;
+}
+.shipping-state {
+  font-size: 1rem;
+  color: #45633c;
+}
+.shipping-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-block: 1.5rem;
+}
+.shipping-pagination button {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  background: #e8ebdb;
+  min-height: 48px;
+}
+.shipping-notes {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 1px solid #d5cfb8;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+.shipping-notes summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+@media (max-width: 1200px) {
+  .shipping-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .shipping-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 550px) {
+  .shipping-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .shipping-row {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.65rem;
+  }
+  .shipping-row > img {
+    width: 54px;
+    height: 54px;
+  }
+  .shipping-state {
+    display: none;
+  }
+  .shipping-overview {
+    padding: 1rem;
+  }
+  .shipping-backup {
+    width: 100%;
+  }
+  .shipping-backup > * {
+    width: 100%;
+  }
+  .shipping-import-label input {
+    max-width: 100%;
+  }
+}

@@ -20,6 +20,13 @@ beim Sprachwechsel erhalten; die Suche versteht Begriffe aus beiden Sprachen.
 
 ## Was bietet das Archiv?
 
+- **Abhakbare Shipping-Liste:** 1.078 versendbare Einträge mit Bildern, Suche,
+  Kategorien und Filtern für offene oder bereits versendete Items. Häkchen werden
+  automatisch lokal im Browser gespeichert. JSON-Export und -Import ermöglichen
+  Sicherung und Übertragung auf andere Geräte; Import ergänzt vorhandene Häkchen.
+  Pilzvarianten und die beiden unterschiedlichen Gloves-Einträge zählen getrennt.
+  Ein doppelter Wiki-Eintrag wurde bereinigt, eine fehlende Pilzvariante anhand
+  einer vollständigen Spiel-Liste ergänzt. Direktlink: `?tab=shipping`.
 - **Angeln:** 32 Fischarten und sechs weitere Fänge mit Bildern, Itemdetails und
   30 im Wiki gelisteten Angelstellen. Suche und Filter für Angelstelle, Selphias
   Jahreszeit, Fangart und Gewässerprofil. Häufigkeiten aus dem Wiki und getrennte
