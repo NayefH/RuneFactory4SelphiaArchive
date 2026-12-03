@@ -32,6 +32,8 @@ jobs:
         run: npm ci
       - name: Test
         run: node --test tests/*.test.js
+      - name: Check item import rules
+        run: python -m unittest discover -s tests -p 'test_*.py'
       - name: Build for project path
         run: npm run build:pages
       - name: Configure Pages

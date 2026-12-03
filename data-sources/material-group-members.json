@@ -1,0 +1,10 @@
+{
+  "members": {
+    "Curry": ["Curry Rice", "Dry Curry", "Royal Curry", "Ultimate Curry"],
+    "Jam": ["Apple Jam", "Grape Jam", "Strawberry Jam", "Marmalade"]
+  },
+  "sources": {
+    "Curry": ["https://therunefactory.fandom.com/wiki/Curry#Rune_Factory_4", "https://therunefactory.fandom.com/wiki/Cooking_(RF4)"],
+    "Jam": ["https://therunefactory.fandom.com/wiki/Consumables_(RF4)", "https://therunefactory.fandom.com/wiki/Jam_Roll#Rune_Factory_4"]
+  }
+}

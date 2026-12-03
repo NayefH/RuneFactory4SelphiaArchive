@@ -1,0 +1,647 @@
+{
+  "source": "https://therunefactory.fandom.com/wiki/Items_%28RF4%29",
+  "auditedAt": "2026-12-03T11:34:11.745157+00:00",
+  "sourceRetrievedAt": "2026-12-03T11:13:02.212067+00:00",
+  "catalogItems": 1104,
+  "referenceRows": 1064,
+  "matchedRows": 1064,
+  "missingRows": 0,
+  "missingUniqueItems": 0,
+  "missing": [],
+  "uniqueMissing": [],
+  "namingMatches": [
+    {
+      "name": "Heaven's Asunder",
+      "wikiTitle": null,
+      "sourcePage": "Equipment (RF4)",
+      "category": "Long Sword",
+      "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29",
+      "catalogName": "Heaven Asunder",
+      "id": "i68a764735d77f5",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Gae Bolg",
+      "wikiTitle": null,
+      "sourcePage": "Equipment (RF4)",
+      "category": "Spear",
+      "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29",
+      "catalogName": "Gáe Bolg",
+      "id": "i671c0ae6f4ab73",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Lolipop",
+      "wikiTitle": null,
+      "sourcePage": "Equipment (RF4)",
+      "category": "Axe",
+      "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29",
+      "catalogName": "Lollipop",
+      "id": "i5faf360bfd83b9",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Fist of Dark",
+      "wikiTitle": null,
+      "sourcePage": "Equipment (RF4)",
+      "category": "Gloves",
+      "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29",
+      "catalogName": "Fists of Dark",
+      "id": "i0981f2053ef8d2",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Fist of Wind",
+      "wikiTitle": null,
+      "sourcePage": "Equipment (RF4)",
+      "category": "Gloves",
+      "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29",
+      "catalogName": "Fists of Wind",
+      "id": "i25580a41534bea",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Fist of Light",
+      "wikiTitle": null,
+      "sourcePage": "Equipment (RF4)",
+      "category": "Gloves",
+      "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29",
+      "catalogName": "Fists of Light",
+      "id": "if510b359f0c393",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Animals Puppets",
+      "wikiTitle": null,
+      "sourcePage": "Equipment (RF4)",
+      "category": "Gloves",
+      "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29",
+      "catalogName": "Animal Puppets",
+      "id": "ia807081b287666",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "No Rot α",
+      "wikiTitle": "No Rot α",
+      "sourcePage": "Consumables (RF4)",
+      "category": "Medicine",
+      "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29",
+      "catalogName": "No Rot (Alpha)",
+      "id": "ia583eaeba89d7b",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "No Rot β",
+      "wikiTitle": "No Rot β",
+      "sourcePage": "Consumables (RF4)",
+      "category": "Medicine",
+      "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29",
+      "catalogName": "No Rot (Beta)",
+      "id": "i1414f840c0a441",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Golden Doom Pumpkin",
+      "wikiTitle": "Golden Doom Pumpkin",
+      "sourcePage": "Consumables (RF4)",
+      "category": "Giant Crops",
+      "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29",
+      "catalogName": "Gldn. Doom Pumpkin",
+      "id": "id4da3235af043c",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Moondrop",
+      "wikiTitle": "Moondrop",
+      "sourcePage": "Consumables (RF4)",
+      "category": "Regular Flowers",
+      "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29",
+      "catalogName": "Moondrop Flower",
+      "id": "i6bd097db3da990",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Pink Melon (Gold Melon)",
+      "wikiTitle": "Pink Melon",
+      "sourcePage": "Crops (RF4)",
+      "category": "Regular Crops",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Pink Melon",
+      "id": "i3cd9dc201234bb",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Golden Doom Pumpkin",
+      "wikiTitle": "Golden Doom Pumpkin",
+      "sourcePage": "Crops (RF4)",
+      "category": "Giant Crops",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Gldn. Doom Pumpkin",
+      "id": "id4da3235af043c",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Turnip Seed",
+      "wikiTitle": "Turnip Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Turnip Seeds",
+      "id": "i8ca9fed624e61c",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Potato Seed",
+      "wikiTitle": "Potato Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Potato Seeds",
+      "id": "i6e709f2dbc69f0",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Spinach Seed",
+      "wikiTitle": "Spinach Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Spinach Seeds",
+      "id": "ibab99b5923ecf6",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Pumpkin Seed",
+      "wikiTitle": "Pumpkin Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Pumpkin Seeds",
+      "id": "i8a641e77a339ca",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Radish Seed",
+      "wikiTitle": "Radish Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Radish Seeds",
+      "id": "i1d5014193faced",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Strawberry Seed",
+      "wikiTitle": "Strawberry Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Strawberry Seeds",
+      "id": "i0e9c0724c5327d",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Yam Seed",
+      "wikiTitle": "Yam Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Yam Seeds",
+      "id": "i7a9dee4c754a3d",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Pink Turnip Seed",
+      "wikiTitle": "Pink Turnip Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Pink Turnip Seeds",
+      "id": "i620adb59256ee9",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Cucumber Seed",
+      "wikiTitle": "Cucumber Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Cucumber Seeds",
+      "id": "if3ce14e584274c",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Carrot Seed",
+      "wikiTitle": "Carrot Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Carrot Seeds",
+      "id": "i65b5580cf3b874",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Corn Seed",
+      "wikiTitle": "Corn Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Corn Seeds",
+      "id": "i3a98fa7cf49722",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Leek Seed",
+      "wikiTitle": "Leek Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Leek Seeds",
+      "id": "i1e930d53b095cd",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Hot-Hot Seed",
+      "wikiTitle": "Hot-Hot Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Hot-Hot Seeds",
+      "id": "i29d8e8674b4e87",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Green Pepper Seed",
+      "wikiTitle": "Green Pepper Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Green Pepper Seeds",
+      "id": "id20b7d20b10254",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Cabbage Seed",
+      "wikiTitle": "Cabbage Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Cabbage Seeds",
+      "id": "i2d2ad3207cbb10",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Onion Seed",
+      "wikiTitle": "Onion Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Onion Seeds",
+      "id": "i199cb1c488fd75",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Bok Choy Seed",
+      "wikiTitle": "Bok Choy Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Bok Choy Seeds",
+      "id": "id60fa9a97a7f71",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Eggplant Seed",
+      "wikiTitle": "Eggplant Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Eggplant Seeds",
+      "id": "ide4576d3e39b33",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Pineapple Seed",
+      "wikiTitle": "Pineapple Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Pineapple Seeds",
+      "id": "i52cc559dfa1ed2",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Tomato Seed",
+      "wikiTitle": "Tomato Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Tomato Seeds",
+      "id": "i4c8e9dce94b758",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Pink Melon Seed (Golden Melon)",
+      "wikiTitle": "Gold Melon Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Gold Melon Seeds",
+      "id": "i0a16ea1a413971",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Gold Potato Seed",
+      "wikiTitle": "Gold Potato Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Gold Potato Seeds",
+      "id": "ie762e5433c9227",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Gold Cabbage Seed",
+      "wikiTitle": "Gold Cabbage Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Gold Cabbage Seeds",
+      "id": "i4fcaedf09281ce",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Gold Turnip Seed",
+      "wikiTitle": "Gold Turnip Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Gold Turnip Seeds",
+      "id": "ieb007a9ccd8c4e",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Gold Pumpkin Seed",
+      "wikiTitle": "Gold Pumpkin Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Gold Pumpkin Seeds",
+      "id": "i21ceedd8f257ea",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Twinkle Tree (Shining Tree)",
+      "wikiTitle": "Shining Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Other Crops",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Shining Seed",
+      "id": "i89062a7930f592",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Dungeon Flower (Field Dungeon)",
+      "wikiTitle": "Dungeon Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Other Crops",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Dungeon Seed",
+      "id": "i047f4f3c62eacd",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Fodder Seed",
+      "wikiTitle": "Fodder Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Fodder Seeds",
+      "id": "i837ba89701ca37",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Apple Tree Seed",
+      "wikiTitle": "Apple Tree Seeds",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Apple Tree Seeds",
+      "id": "i8fd62fa1abe25e",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Shining Seed (Twinkle Seed)",
+      "wikiTitle": "Shining Seed",
+      "sourcePage": "Crops (RF4)",
+      "category": "Seeds",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Shining Seed",
+      "id": "i89062a7930f592",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Moondrop",
+      "wikiTitle": "Moondrop",
+      "sourcePage": "Crops (RF4)",
+      "category": "Flowers",
+      "source": "https://therunefactory.fandom.com/wiki/Crops_%28RF4%29",
+      "catalogName": "Moondrop Flower",
+      "id": "i6bd097db3da990",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Earring",
+      "wikiTitle": "Earring",
+      "sourcePage": "Category:Accessory (RF4)",
+      "category": "Accessory (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AAccessory_%28RF4%29",
+      "catalogName": "Earrings",
+      "id": "ia532e980ae2f48",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Field Gloves",
+      "wikiTitle": "Field Gloves",
+      "sourcePage": "Category:Accessory (RF4)",
+      "category": "Accessory (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AAccessory_%28RF4%29",
+      "catalogName": "Work Gloves",
+      "id": "ib7546865cdaad9",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Gloves (Accessory)",
+      "wikiTitle": "Gloves (Accessory)",
+      "sourcePage": "Category:Accessory (RF4)",
+      "category": "Accessory (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AAccessory_%28RF4%29",
+      "catalogName": "Gloves",
+      "id": "i5c4a86a81eca11",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Handknit Scarf",
+      "wikiTitle": "Handknit Scarf",
+      "sourcePage": "Category:Accessory (RF4)",
+      "category": "Accessory (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AAccessory_%28RF4%29",
+      "catalogName": "Hand-Knit Scarf",
+      "id": "i6d2bb028fdda07",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Magic Earring",
+      "wikiTitle": "Magic Earring",
+      "sourcePage": "Category:Accessory (RF4)",
+      "category": "Accessory (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AAccessory_%28RF4%29",
+      "catalogName": "Magic Earrings",
+      "id": "icf1b18c514cf23",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Paralyze Ring",
+      "wikiTitle": "Paralyze Ring",
+      "sourcePage": "Category:Accessory (RF4)",
+      "category": "Accessory (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AAccessory_%28RF4%29",
+      "catalogName": "Paralysis Ring",
+      "id": "i9977709e7d0a05",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Pin",
+      "wikiTitle": "Pin",
+      "sourcePage": "Category:Accessory (RF4)",
+      "category": "Accessory (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AAccessory_%28RF4%29",
+      "catalogName": "Badge",
+      "id": "i002474e3682108",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Stay-Up Ring",
+      "wikiTitle": "Stay-Up Ring",
+      "sourcePage": "Category:Accessory (RF4)",
+      "category": "Accessory (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AAccessory_%28RF4%29",
+      "catalogName": "Stay-up Ring",
+      "id": "i14775e15fbc9f5",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Witch Earring",
+      "wikiTitle": "Witch Earring",
+      "sourcePage": "Category:Accessory (RF4)",
+      "category": "Accessory (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AAccessory_%28RF4%29",
+      "catalogName": "Witch Earrings",
+      "id": "i69ed41c65a387a",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Handknit Hat",
+      "wikiTitle": "Handknit Hat",
+      "sourcePage": "Category:Headgear (RF4)",
+      "category": "Headgear (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AHeadgear_%28RF4%29",
+      "catalogName": "Cute Knitting",
+      "id": "i70bb7509878ccf",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Pumpkin Head",
+      "wikiTitle": "Pumpkin Head",
+      "sourcePage": "Category:Headgear (RF4)",
+      "category": "Headgear (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AHeadgear_%28RF4%29",
+      "catalogName": "Pumpkin Headgear",
+      "id": "i6ef45d10dd89f3",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Turnip Head",
+      "wikiTitle": "Turnip Head",
+      "sourcePage": "Category:Headgear (RF4)",
+      "category": "Headgear (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AHeadgear_%28RF4%29",
+      "catalogName": "Turnip Headgear",
+      "id": "i2a1c0910a29770",
+      "match": "alias_or_wiki_title"
+    },
+    {
+      "name": "Skate Boots",
+      "wikiTitle": "Skate Boots",
+      "sourcePage": "Category:Shoes (RF4)",
+      "category": "Shoes (RF4)",
+      "source": "https://therunefactory.fandom.com/wiki/Category%3AShoes_%28RF4%29",
+      "catalogName": "Ice Skates",
+      "id": "id7abf6719039d7",
+      "match": "alias_or_wiki_title"
+    }
+  ],
+  "ambiguous": [],
+  "duplicates": [],
+  "perPageCoverage": {
+    "Equipment (RF4)": {
+      "rows": 263,
+      "matched": 263,
+      "missing": 0,
+      "ambiguous": 0
+    },
+    "Consumables (RF4)": {
+      "rows": 308,
+      "matched": 308,
+      "missing": 0,
+      "ambiguous": 0
+    },
+    "Crops (RF4)": {
+      "rows": 144,
+      "matched": 144,
+      "missing": 0,
+      "ambiguous": 0
+    },
+    "Other Items (RF4)": {
+      "rows": 188,
+      "matched": 188,
+      "missing": 0,
+      "ambiguous": 0
+    },
+    "Category:Accessory (RF4)": {
+      "rows": 70,
+      "matched": 70,
+      "missing": 0,
+      "ambiguous": 0
+    },
+    "Category:Armor (RF4)": {
+      "rows": 19,
+      "matched": 19,
+      "missing": 0,
+      "ambiguous": 0
+    },
+    "Category:Headgear (RF4)": {
+      "rows": 32,
+      "matched": 32,
+      "missing": 0,
+      "ambiguous": 0
+    },
+    "Category:Shield (RF4)": {
+      "rows": 18,
+      "matched": 18,
+      "missing": 0,
+      "ambiguous": 0
+    },
+    "Category:Shoes (RF4)": {
+      "rows": 22,
+      "matched": 22,
+      "missing": 0,
+      "ambiguous": 0
+    }
+  },
+  "outfits": {
+    "rows": 15,
+    "sourceRows": 28,
+    "note": "Wardrobe appearances are reviewed separately; they are not inventory equipment."
+  }
+}

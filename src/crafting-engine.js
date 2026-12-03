@@ -57,6 +57,7 @@ export function createCraftingContext(data) {
   const items = data.records.filter(
     (record) =>
       record.type === "item" &&
+      record.kind !== "wardrobe" &&
       record.category !== "Materialgruppen" &&
       !Object.hasOwn(data.materialGroups, record.name),
   );
@@ -64,6 +65,10 @@ export function createCraftingContext(data) {
   const byName = new Map(items.map((item) => [item.name, item]));
   const recipes = data.recipes;
   const recipesById = new Map(recipes.map((recipe) => [recipe.id, recipe]));
+  for (const [previous, current] of Object.entries(data.idAliases || {})) {
+    if (recipesById.has(current))
+      recipesById.set(previous, recipesById.get(current));
+  }
   const slotsFor = (recipe) =>
     recipe.ingredientSlots ||
     recipe.ingredients.map((name) => ({
@@ -74,7 +79,11 @@ export function createCraftingContext(data) {
     items
       .filter((item) =>
         slot.options
-          .flatMap((name) => ingredientAliases[name] || [name])
+          .flatMap(
+            (name) =>
+              data.materialGroupMembers?.[name] ||
+              ingredientAliases[name] || [name],
+          )
           .some(
             (name) =>
               item.name === name ||

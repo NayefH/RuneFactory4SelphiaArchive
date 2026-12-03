@@ -68,6 +68,11 @@ try {
   await wait(
     "document.querySelector('#home h1') && !document.querySelector('#home').hidden",
   );
+  // The pre-rendered homepage exists before the client has fetched its data.
+  // Only render() sets this state after catalog and event handlers are ready.
+  await wait(
+    "document.querySelector('.nav[data-tab=home]')?.getAttribute('aria-pressed')==='true'",
+  );
   await wait(
     "document.querySelector('.home-banner').complete && document.querySelector('.home-banner').naturalWidth>0",
   );
@@ -107,7 +112,7 @@ try {
   await wait("document.querySelectorAll('.result-row').length===30");
   await check(
     "initial data and German page",
-    "document.documentElement.lang==='de' && document.querySelector('#count-monster').textContent==='178'",
+    "(async()=>{const data=await(await fetch(new URL('data.json',location.href))).json();const counts={item:data.records.filter(r=>r.type==='item').length,monster:data.records.filter(r=>r.type==='monster').length,recipe:data.recipes.length};return document.documentElement.lang==='de' && Object.entries(counts).every(([type,count])=>document.querySelector('#count-'+type).textContent===count.toLocaleString('de-DE'))})()",
   );
   await evaluate(
     "document.querySelector('#search').value='Eisen';document.querySelector('#search').dispatchEvent(new Event('input'))",

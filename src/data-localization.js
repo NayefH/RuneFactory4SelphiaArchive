@@ -8,6 +8,14 @@ const pairs = (text) =>
     .split("\n")
     .map((line) => line.split("|"));
 const terms = pairs(`
+Outfits|Kleidung (Aussehen)
+Fruit|Früchte
+Available from the start.|Zu Spielbeginn verfügbar.
+Marriage.|Heirat.
+Available during the wedding.|Während der Hochzeit verfügbar.
+Clothing House, east of Selphia Castle Gates.|Clothing House, östlich außerhalb der Selphia Castle Gates.
+Open the Clothing House by Order: Respected Prince(ess) rank and 800 Prince/Princess Points. Change clothes at a Wardrobe.|Clothing House per Order öffnen: Titel Respected Prince(ess) und 800 Prince/Princess Points. Wechseln über den Kleiderschrank.
+Rune Factory 4 character portrait showing this outfit.|RF4-Charakterporträt mit dieser Kleidung.
 Collectible|Sammelobjekte
 Plant|Pflanzen
 Recipe Bread|Rezeptbrot

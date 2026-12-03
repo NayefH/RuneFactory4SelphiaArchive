@@ -887,7 +887,9 @@ async function init() {
       },
     });
     $("#home").innerHTML = createHome(data);
-    saved = new Set([...saved].filter((id) => catalog.byId.has(id)));
+    saved = new Set(
+      [...saved].map((id) => catalog.byId.get(id)?.id).filter(Boolean),
+    );
     detailController = createDetailController({
       data,
       catalog,

@@ -29,16 +29,26 @@ const upgrade = (name, level = 1) => ({ itemId: id(name), level });
 const planFor = (name) => newCraftingPlan(context, recipe(name).id);
 
 test("every real recipe has physical ingredient candidates, including aliases and material groups", () => {
-  assert.equal(context.recipes.length, 665);
+  assert.ok(context.recipes.length > 0);
+  assert.equal(context.recipes.length, data.audit.recipes);
+  assert.equal(
+    new Set(context.recipes.map((recipe) => recipe.id)).size,
+    context.recipes.length,
+  );
   assert.ok(!context.byName.has("Minerals"));
+  const missingSlots = [];
   for (const recipe of context.recipes) {
     assert.ok(context.slotsFor(recipe).length <= 6, recipe.name);
-    for (const slot of context.slotsFor(recipe))
-      assert.ok(
-        context.candidates(slot).length,
-        `${recipe.name}: ${slot.label}`,
-      );
+    for (const slot of context.slotsFor(recipe)) {
+      if (!context.candidates(slot).length)
+        missingSlots.push(`${recipe.name}: ${slot.label}`);
+    }
   }
+  assert.deepEqual(
+    missingSlots,
+    [],
+    "Every required ingredient slot needs a physical material candidate",
+  );
   assert.ok(
     context
       .candidates({ options: ["Milk"] })

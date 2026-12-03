@@ -4,6 +4,12 @@ from pathlib import Path
 from urllib.parse import quote
 from collections import Counter
 from recipe_acquisition import enrich_recipe_acquisitions
+from reconcile_item_index import reconcile_item_index
+from item_data_quality import (
+    is_placeholder,
+    normalize_item_data,
+    has_numeric_attributes,
+)
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
@@ -28,7 +34,7 @@ def celltext(row):
     return [c["text"].strip() for c in row]
 
 
-old = {r["name"].casefold(): r for r in base["records"]}
+old = {(r["type"], r["name"].casefold()): r for r in base["records"]}
 records = {}
 recipes = []
 aliases = {}
@@ -47,7 +53,7 @@ def item(name, **props):
         return None
     key = name.casefold()
     if key not in records:
-        prior = old.get(key, {})
+        prior = old.get(("item", key), {})
         records[key] = {
             "name": name,
             "type": "item",
@@ -64,6 +70,8 @@ def item(name, **props):
             "rarity",
             "location",
         ]:
+            if k == "location" and prior.get(k) == old.get(("monster", key), {}).get(k):
+                continue
             if k in prior:
                 records[key][k] = prior[k]
     records[key].update(props)
@@ -213,6 +221,10 @@ for title in ["Crafting (RF4)", "Forging (RF4)", "Cooking (RF4)", "Pharmacy (RF4
             )
             audit["recipeRows"] += 1
 stat_alias = {
+    "PARA ATK": "PAR ATK",
+    "PARA RES": "PAR RES",
+    "SL ATK": "SLP ATK",
+    "SL RES": "SLP RES",
     "M. ATK": "M.ATK",
     "M ATK": "M.ATK",
     "M. DEF": "M.DEF",
@@ -226,8 +238,20 @@ stat_alias = {
 
 def attributes(text):
     out = {}
+    text = re.sub(
+        r"\b(?:Fire|Water|Earth|Wind|Light|Dark|Love)\s+(?=(?:M\.?\s*)?ATK\s*[+-]?\s*\d+(?:\.\d+)?(?![\d.%]))",
+        "",
+        text,
+        flags=re.I,
+    )
+    text = re.sub(
+        r"\[Atr\]\s*(?:Fire|Water|Earth|Wind|Light|Dark|Love|None)\s*,?\s*",
+        "",
+        text,
+        flags=re.I,
+    )
     text = re.sub(r"\[[^]]*\]", " ", text).replace("−", "-")
-    pat = r"(?<![\w.])((?:M\.?\s*)?(?:ATK|DEF)|(?:HP|RP)\s*(?:max)?|STR|VIT|INT|(?:Fire|Water|Earth|Wind|Light|Dark|Love|Psn|Poison|Seal|Par|Paralysis|Slp|Sleep|Ftg|Fatigue|Sick|Illness|Faint|Crit|Crt|Critical|Knock|Stun|Drain|Diz)(?:\s*(?:Res|Resist|Resistance|Atk|Attack))?|Diz\s*Resist|Knock\s*Resist)\s*([+-])\s*(\d+(?:\.\d+)?)\s*(%)?"
+    pat = r"(?<![\w.])((?:M\.?\s*)?(?:ATK|DEF)|(?:HP|RP)\s*(?:max)?|STR|VIT|INT|(?:Fire|Water|Earth|Wind|Light|Dark|Love|Psn|Poison|Seal|Paralysis|Para|Par|Slp|Sleep|Sl|Ftg|Fatigue|Sick|Illness|Faint|Crit|Crt|Critical|Knock|Stun|Drain|Diz)(?:\s*(?:Res|Resist|Resistance|Atk|Attack))?|Diz\s*Resist|Knock\s*Resist)\s*([+-]?)\s*(\d+(?:\.\d+)?)\s*(%)?"
     for m in re.finditer(pat, text, re.I):
         key = re.sub(r"\s+", " ", m[1].upper().strip())
         key = stat_alias.get(key, key)
@@ -281,7 +305,7 @@ for d in details["details"]:
             "attributes": {},
             "attributeText": {},
         }
-        prior = old.get(name.casefold(), {})
+        prior = old.get(("monster", name.casefold()), {})
         for k in [
             "location",
             "drops",
@@ -521,6 +545,7 @@ for r in records.values():
     if r.get("de"):
         r["translationVerified"] = False
 groups = base["materialGroups"]
+groups.update({"Curry": "Curry-Gerichte", "Jam": "Marmeladen", "Stones": "Steine"})
 for name, de in groups.items():
     key = name.casefold()
     if key in records:
@@ -604,7 +629,7 @@ if ranchpath.exists():
                     continue
                 value = v[h.index(key)]
                 value = money(value) if field in ["sell", "buy"] else value
-                if value is None or value in ["—", "-", ""]:
+                if value is None or is_placeholder(value):
                     continue
                 if field not in r or r[field] is None or r[field] in ["-", "N/A"]:
                     r[field] = value
@@ -656,7 +681,7 @@ if ranchpath.exists():
                 if col not in h:
                     continue
                 value = v[h.index(col)]
-                if not value or value in ["—", "-", "STATS"]:
+                if is_placeholder(value):
                     continue
                 parsed = attributes(value)
                 known = r["attributes"].get(context, {})
@@ -726,6 +751,9 @@ english_variants = {
     "Earring": "Earrings",
     "Magic Earring": "Magic Earrings",
     "Handknit Scarf": "Hand-Knit Scarf",
+    "Holy Spores": "Holy Spore",
+    "Blue Giant's Gloves": "Blue Giant's Glove",
+    "Cloth and skin": "Cloths and Skins",
 }
 for old_name, canonical_name in english_variants.items():
     aliases[old_name] = canonical_name
@@ -752,7 +780,16 @@ for recipe in recipes:
     recipe["name"] = english_variants.get(recipe["name"], recipe["name"])
     for slot in recipe["ingredientSlots"]:
         slot["options"] = list(
-            dict.fromkeys(english_variants.get(name, name) for name in slot["options"])
+            dict.fromkeys(
+                option
+                for name in slot["options"]
+                for option in (
+                    {
+                        "Milk": ["Milk (S)", "Milk (M)", "Milk (L)"],
+                        "Egg": ["Egg (S)", "Egg (M)", "Egg (L)"],
+                    }.get(name, [english_variants.get(name, name)])
+                )
+            )
         )
         slot["label"] = " / ".join(slot["options"])
     recipe["ingredients"] = [slot["label"] for slot in recipe["ingredientSlots"]]
@@ -765,6 +802,15 @@ for recipe in recipes:
 for record in records.values():
     if record.get("drops"):
         record["drops"] = [english_variants.get(name, name) for name in record["drops"]]
+
+reference_path = ROOT / "data-sources/item-list-reference.json"
+if reference_path.exists():
+    reference = json.loads(reference_path.read_text(encoding="utf8"))
+    audit["itemList"] = reconcile_item_index(records, reference, attributes)
+    if audit["itemList"]["missing"] or audit["itemList"]["ambiguous"]:
+        raise ValueError(
+            "RF4 item index has unresolved entries; inspect the item-list audit"
+        )
 
 # Exact RF4 filenames supplement images omitted from the item table itself.
 image_list_path = ROOT / "data-sources/ranch-image-index.json"
@@ -887,9 +933,13 @@ if overrides_path.exists():
             )
 
 out = list(records.values())
+audit["itemDataQuality"] = normalize_item_data(out)
 out.sort(key=lambda r: (r["type"], r["name"].casefold()))
 dedup = {r["id"]: r for r in recipes}
 recipes = list(dedup.values())
+mapping_path = ROOT / "data-sources/item-audit-migrations.json"
+if mapping_path.exists():
+    base["idAliases"] = json.loads(mapping_path.read_text(encoding="utf8"))["recipeIds"]
 
 acquisition_path = ROOT / "data-sources/recipe-acquisition.json"
 if acquisition_path.exists():
@@ -898,11 +948,18 @@ if acquisition_path.exists():
     )
 audit.update(
     items=sum(r["type"] == "item" for r in out),
+    inventoryItems=sum(
+        r["type"] == "item" and r.get("kind") != "wardrobe" for r in out
+    ),
+    outfits=sum(r.get("kind") == "wardrobe" for r in out),
     monsters=sum(r["type"] == "monster" for r in out),
     recipes=len(recipes),
     images=sum(bool(r.get("imageSource")) for r in out),
     itemsWithAttributes=sum(
-        bool(r.get("attributes")) for r in out if r["type"] == "item"
+        has_numeric_attributes(r) for r in out if r["type"] == "item"
+    ),
+    itemsWithEffectText=sum(
+        bool(r.get("attributeText")) for r in out if r["type"] == "item"
     ),
     monstersWithStats=sum(bool(r.get("stats")) for r in out if r["type"] == "monster"),
     itemsWithoutIndividualPage=[
@@ -915,15 +972,34 @@ base.update(
     audit=audit,
     coverage="RF4-Tabellen, RF4-Abschnitte der einzelnen Rune-Factory-Wiki-Seiten und die RF4-Itemliste von Ranch Story. Quellenabweichungen und nicht belegbare Angaben sind gekennzeichnet. Deutsche offizielle Namen sind ohne verifizierbare Lokalisierungsquelle noch offen.",
 )
+group_members_path = ROOT / "data-sources/material-group-members.json"
+if group_members_path.exists():
+    memberships = json.loads(group_members_path.read_text(encoding="utf8"))
+    base["materialGroupMembers"] = memberships["members"]
+    base["materialGroupSources"] = memberships["sources"]
 (ROOT / "public/data.json").write_text(
     json.dumps(base, ensure_ascii=False, separators=(",", ":")), encoding="utf8"
 )
 (ROOT / "public/completeness.json").write_text(
     json.dumps(audit, ensure_ascii=False, indent=2), encoding="utf8"
 )
+if "itemList" in audit:
+    (ROOT / "public/item-list-audit.json").write_text(
+        json.dumps(
+            {
+                **audit["itemList"],
+                "sublists": reference["sublists"],
+                "dataQuality": audit["itemDataQuality"],
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf8",
+    )
 print(
     json.dumps(
-        {k: v for k, v in audit.items() if not isinstance(v, list)}, ensure_ascii=False
+        {k: v for k, v in audit.items() if isinstance(v, (str, int, float, bool))},
+        ensure_ascii=False,
     )
 )
 print(

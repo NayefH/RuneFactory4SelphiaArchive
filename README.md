@@ -68,10 +68,36 @@ beim Sprachwechsel erhalten; die Suche versteht Begriffe aus beiden Sprachen.
   vergrößerbarer Ansicht und Bildnachweisen. Für die Nebenfigur Yang Fan gibt es
   kein eigenes Spielporträt; dies ist direkt auf seiner Karte gekennzeichnet.
 
-Der aktuelle Datenstand umfasst **1.089 Items und Materialien, 665 Rezeptvarianten
-und 178 Gegner**. Für **28 Rezepte** sind besondere Fundorte dokumentiert. Diese
+Der aktuelle Datenstand umfasst **1.089 Inventareinträge und Materialien, 15 gesondert
+gekennzeichnete Kleidungsformen, 664 Rezeptvarianten und 178 Gegner**. Für **28 Rezepte** sind besondere Fundorte dokumentiert. Diese
 Zahlen beschreiben den importierten Bestand; Quellenlücken bleiben ausdrücklich
 gekennzeichnet.
+
+## Abgleich mit der RF4-Itemliste
+
+Am **3. Dezember 2026** wurden alle direkt verlinkten Inventar-Unterlisten von
+[Items (RF4)](<https://therunefactory.fandom.com/wiki/Items_(RF4)>) geprüft:
+**1.064 Listeneinträge einschließlich Mehrfachnennungen sind zugeordnet; kein
+Inventargegenstand dieser Referenz fehlt.** Das ist ein Abgleich mit dieser
+Wiki-Referenz und keine Garantie, dass jede Spielinformation im Wiki vorhanden ist.
+
+Sechs zusätzliche Wiki-Schreibweisen sind als Suchnamen hinterlegt. Korrigiert
+wurden unter anderem die Verwechslung von Item und Gegner **Emerald**, 28
+Kategoriezuordnungen und Rezeptzutaten-Verknüpfungen. 49 belegte Preis- oder
+Attributwerte wurden ergänzt; widersprüchliche Quellenwerte bleiben mit beiden
+Angaben und Quellenlink sichtbar. Vorlagenplatzhalter wie `UPSTATS`, `JPNAME` und
+`#` gelten als unbekannt und werden nicht als Spielwerte angezeigt.
+
+Die zusätzlich verlinkten **Outfits** erscheinen als Kleidung zur Änderung des
+Aussehens, mit Preis, Freischaltung und belegten Frey-/Lest-Ansichten. Sie sind
+keine Inventarausrüstung und stehen nicht als Herstellungsmaterial zur Verfügung.
+Nummern bei `Mushroom (1)` bis `Mushroom (6)` kennzeichnen erfasste Wertevarianten;
+der englische Spielname lautet jeweils `Mushroom`.
+
+Der [ausführliche Prüfbericht](https://nayefh.github.io/RuneFactory4SelphiaArchive/item-list-audit.json)
+nennt Quellen, Revisionen, Ergänzungen und offene Quellenwidersprüche. Zum
+erneuten Abgleich dienen `python scripts/audit-item-list.py` (gespeicherte
+Snapshots) bzw. `python scripts/audit-item-list.py --refresh` (aktuelle Wiki-Antworten).
 
 ## So suchst du
 

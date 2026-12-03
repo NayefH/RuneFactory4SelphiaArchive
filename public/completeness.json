@@ -1064,6 +1064,13 @@
   ],
   "dataConflicts": [
     {
+      "item": "Onion",
+      "field": "cook",
+      "primary": "HP +150 Para Res +9.99%",
+      "alternate": "HP +150, Par Res +10%",
+      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
+    },
+    {
       "item": "Kaiser Cucumber",
       "field": "difficulty",
       "primary": "42",
@@ -1187,6 +1194,27 @@
       "field": "cook",
       "primary": "HP +100 RP +35 Psn Res +29.98% Seal Res +29.98% Par Res +29.98%",
       "alternate": "HP +100, RP +35, Psn Res +30%, Seal Res +30%, Par Res +30%",
+      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
+    },
+    {
+      "item": "Grapes",
+      "field": "cook",
+      "primary": "HP +10 RP +5 Psn Res +4.98%",
+      "alternate": "HP +10, RP +5, Psn Res 5%",
+      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
+    },
+    {
+      "item": "Apple",
+      "field": "cook",
+      "primary": "HP +10 RP +5 Seal Res +4.98%",
+      "alternate": "HP +10, RP +5, Seal Res 5%",
+      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
+    },
+    {
+      "item": "Orange",
+      "field": "cook",
+      "primary": "HP +10 RP +5 Par Res +4.98%",
+      "alternate": "HP +10, RP +5, Par Res 5%",
       "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
     },
     {
@@ -1320,181 +1348,6 @@
       "field": "upgrade",
       "primary": "INT +20 Earth Res +4.98%",
       "alternate": "INT +20, Earth Res +5%",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "The Protein",
-      "field": "difficulty",
-      "primary": "72",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Intelligencer",
-      "field": "difficulty",
-      "primary": "72",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Vital Gummi",
-      "field": "difficulty",
-      "primary": "72",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Heart Drink",
-      "field": "difficulty",
-      "primary": "72",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Antidote Potion",
-      "field": "difficulty",
-      "primary": "40",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Para-Gone",
-      "field": "difficulty",
-      "primary": "16",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Roundoff",
-      "field": "difficulty",
-      "primary": "11",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Cold Medicine",
-      "field": "difficulty",
-      "primary": "29",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Formuade",
-      "field": "difficulty",
-      "primary": "35",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Love Potion",
-      "field": "difficulty",
-      "primary": "80",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Invinciroid",
-      "field": "difficulty",
-      "primary": "78",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Leveliser",
-      "field": "difficulty",
-      "primary": "81",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Healing Potion",
-      "field": "difficulty",
-      "primary": "5",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Mystery Potion",
-      "field": "difficulty",
-      "primary": "16",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Magical Potion",
-      "field": "difficulty",
-      "primary": "53",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Object X",
-      "field": "difficulty",
-      "primary": "20",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Wettable Powder",
-      "field": "difficulty",
-      "primary": "3",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Greenifier",
-      "field": "difficulty",
-      "primary": "4",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Greenifier+",
-      "field": "difficulty",
-      "primary": "12",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Formula A",
-      "field": "difficulty",
-      "primary": "1",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Formula B",
-      "field": "difficulty",
-      "primary": "5",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Formula C",
-      "field": "difficulty",
-      "primary": "11",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "No Rot α",
-      "field": "difficulty",
-      "primary": "1",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Giantizer",
-      "field": "difficulty",
-      "primary": "1",
-      "alternate": "#",
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Minimizer",
-      "field": "difficulty",
-      "primary": "1",
-      "alternate": "#",
       "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
     },
     {
@@ -2170,6 +2023,13 @@
       "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
     },
     {
+      "item": "Puppetry Strings",
+      "field": "upgrade",
+      "primary": "ATK +5 M.ATK +8 Seal Atk 15% Par Atk 5%",
+      "alternate": "ATK +5, M. ATK +8, SEAL ATK +7%, PARA ATK +5%",
+      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
+    },
+    {
       "item": "Scorpion Tail",
       "field": "sell",
       "primary": 102,
@@ -2209,13 +2069,6 @@
       "field": "sell",
       "primary": 404,
       "alternate": 311,
-      "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
-    },
-    {
-      "item": "Broken Ice Wall",
-      "field": "difficulty",
-      "primary": "96",
-      "alternate": "#",
       "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
     },
     {
@@ -2436,31 +2289,937 @@
       "source": "https://ranchstory.miraheze.org/wiki/Item_List_(Rune_Factory_4)"
     }
   ],
+  "itemList": {
+    "source": "https://therunefactory.fandom.com/wiki/Items_%28RF4%29",
+    "checkedAt": "2026-12-03T11:13:02.212067+00:00",
+    "indexRevision": 74077,
+    "referenceRows": 1064,
+    "matchedRows": 1064,
+    "matchedInventoryItems": 955,
+    "missing": [],
+    "ambiguous": [],
+    "aliasesAdded": [
+      {
+        "alias": "Heaven's Asunder",
+        "name": "Heaven Asunder"
+      },
+      {
+        "alias": "Lolipop",
+        "name": "Lollipop"
+      },
+      {
+        "alias": "Fist of Dark",
+        "name": "Fists of Dark"
+      },
+      {
+        "alias": "Fist of Light",
+        "name": "Fists of Light"
+      },
+      {
+        "alias": "Animals Puppets",
+        "name": "Animal Puppets"
+      },
+      {
+        "alias": "Moondrop",
+        "name": "Moondrop Flower"
+      }
+    ],
+    "fieldsFilled": [
+      {
+        "name": "Cheap Hoe",
+        "field": "base.ATK",
+        "value": 1.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Sturdy Hoe",
+        "field": "base.ATK",
+        "value": 18.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Sturdy Hoe",
+        "field": "base.M.ATK",
+        "value": 5.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Seasoned Hoe",
+        "field": "base.ATK",
+        "value": 30.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Seasoned Hoe",
+        "field": "base.M.ATK",
+        "value": 10.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Shiny Hoe",
+        "field": "base.ATK",
+        "value": 64.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Shiny Hoe",
+        "field": "base.M.ATK",
+        "value": 15.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Blessed Hoe",
+        "field": "base.ATK",
+        "value": 150.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Blessed Hoe",
+        "field": "base.DEF",
+        "value": 60.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Blessed Hoe",
+        "field": "base.M.ATK",
+        "value": 60.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Blessed Hoe",
+        "field": "base.M.DEF",
+        "value": 20.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Blessed Hoe",
+        "field": "base.STR",
+        "value": 20.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Blessed Hoe",
+        "field": "base.VIT",
+        "value": 20.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Blessed Hoe",
+        "field": "base.DIZ",
+        "value": 5.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Blessed Hoe",
+        "field": "base.CRIT%",
+        "value": 10.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Blessed Hoe",
+        "field": "base.STUN%",
+        "value": 30.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Cheap Waterpot",
+        "field": "base.M.ATK",
+        "value": 1.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Tin Waterpot",
+        "field": "base.M.ATK",
+        "value": 18.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Lion Waterpot",
+        "field": "base.M.ATK",
+        "value": 35.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Rainbow Waterpot",
+        "field": "base.M.ATK",
+        "value": 60.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Joy Waterpot",
+        "field": "base.DEF",
+        "value": 40.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Joy Waterpot",
+        "field": "base.M.ATK",
+        "value": 100.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Joy Waterpot",
+        "field": "base.M.DEF",
+        "value": 80.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Joy Waterpot",
+        "field": "base.INT",
+        "value": 50.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Joy Waterpot",
+        "field": "base.DIZ",
+        "value": 5.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Joy Waterpot",
+        "field": "base.CRIT%",
+        "value": 15.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Joy Waterpot",
+        "field": "base.STUN%",
+        "value": 80.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Super Sickle",
+        "field": "base.ATK",
+        "value": 100.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Super Sickle",
+        "field": "base.M.ATK",
+        "value": 20.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Super Sickle",
+        "field": "base.STR",
+        "value": 20.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Legendary Sickle",
+        "field": "base.ATK",
+        "value": 178.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Legendary Sickle",
+        "field": "base.M.ATK",
+        "value": 80.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Legendary Sickle",
+        "field": "base.STR",
+        "value": 50.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Legendary Sickle",
+        "field": "base.DIZ",
+        "value": 5.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Legendary Sickle",
+        "field": "base.CRIT%",
+        "value": 20.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Legendary Sickle",
+        "field": "base.STUN%",
+        "value": 30.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Cheap Pole",
+        "field": "buy",
+        "value": 1500,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Broadsword",
+        "field": "base.DIZ",
+        "value": 6.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Gaia Sword",
+        "field": "buy",
+        "value": 59200,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Gaia Sword",
+        "field": "sell",
+        "value": 1000,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Grantale",
+        "field": "base.STUN%",
+        "value": 6.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Smash Blade",
+        "field": "base.CRIT%",
+        "value": 15.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Gladius",
+        "field": "sell",
+        "value": 58000,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Magical Lance",
+        "field": "base.DEF",
+        "value": 65.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Devil Finger",
+        "field": "base.STUN%",
+        "value": 10.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Devil Finger",
+        "field": "base.DRAIN%",
+        "value": 10.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Crystal Hammer",
+        "field": "base.STUN%",
+        "value": 10.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Twin Leeks",
+        "field": "base.CRIT",
+        "value": 15.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Caestus",
+        "field": "base.M.DEF",
+        "value": 80.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      }
+    ],
+    "conflicts": [
+      {
+        "name": "Wind Sword",
+        "field": "base.ATK",
+        "primary": 497.0,
+        "alternate": 496.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Aerial Blade",
+        "field": "base.ATK",
+        "primary": 1000.0,
+        "alternate": 1.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Grantale",
+        "field": "base.ATK",
+        "primary": 1352.0,
+        "alternate": 1.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Star Saber",
+        "field": "base.DIZ",
+        "primary": 6.0,
+        "alternate": 8.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Gladius",
+        "field": "base.DIZ",
+        "primary": 6.0,
+        "alternate": 12.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Dancing Dicer",
+        "field": "base.FAINT ATK%",
+        "primary": 15.0,
+        "alternate": 12.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Balmung",
+        "field": "base.ATK",
+        "primary": 8080.0,
+        "alternate": 8800.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Heavy Lance",
+        "field": "buy",
+        "primary": 96800,
+        "alternate": 98600,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Legion",
+        "field": "sell",
+        "primary": 105000,
+        "alternate": 1050000,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Pole Axe",
+        "field": "sell",
+        "primary": 220,
+        "alternate": 200,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Caestus",
+        "field": "base.DEF",
+        "primary": 80.0,
+        "alternate": 220.0,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Amethyst Rod",
+        "field": "buy",
+        "primary": 1880,
+        "alternate": 188,
+        "source": "https://therunefactory.fandom.com/wiki/Equipment_%28RF4%29"
+      },
+      {
+        "name": "Grilled Squid",
+        "field": "sell",
+        "primary": 250,
+        "alternate": 230,
+        "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29"
+      },
+      {
+        "name": "Jam Roll",
+        "field": "buy",
+        "primary": 5000,
+        "alternate": 3000,
+        "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29"
+      },
+      {
+        "name": "Orange",
+        "field": "buy",
+        "primary": 500,
+        "alternate": 80,
+        "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29"
+      },
+      {
+        "name": "Orange",
+        "field": "sell",
+        "primary": 80,
+        "alternate": 500,
+        "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29"
+      },
+      {
+        "name": "Grapes",
+        "field": "buy",
+        "primary": 650,
+        "alternate": 120,
+        "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29"
+      },
+      {
+        "name": "Grapes",
+        "field": "sell",
+        "primary": 120,
+        "alternate": 650,
+        "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29"
+      },
+      {
+        "name": "Apple",
+        "field": "buy",
+        "primary": 850,
+        "alternate": 150,
+        "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29"
+      },
+      {
+        "name": "Apple",
+        "field": "sell",
+        "primary": 150,
+        "alternate": 850,
+        "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29"
+      },
+      {
+        "name": "Elli Leaves",
+        "field": "buy",
+        "primary": 3500,
+        "alternate": 250,
+        "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29"
+      },
+      {
+        "name": "Elli Leaves",
+        "field": "sell",
+        "primary": 250,
+        "alternate": 3500,
+        "source": "https://therunefactory.fandom.com/wiki/Consumables_%28RF4%29"
+      },
+      {
+        "name": "Ruby",
+        "field": "sell",
+        "primary": 440,
+        "alternate": 528,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Big Crystal",
+        "field": "sell",
+        "primary": 1600,
+        "alternate": 1760,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Old Bandage",
+        "field": "sell",
+        "primary": 30,
+        "alternate": 28,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Holy Spore",
+        "field": "buy",
+        "primary": 8000,
+        "alternate": 880,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Water Dragon Ash",
+        "field": "sell",
+        "primary": 2200,
+        "alternate": 2220,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Insect Jaw",
+        "field": "sell",
+        "primary": 16,
+        "alternate": 27,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Panther Claw",
+        "field": "buy",
+        "primary": 90,
+        "alternate": 360,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Panther Claw",
+        "field": "sell",
+        "primary": 360,
+        "alternate": 66,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Wolf Fang",
+        "field": "sell",
+        "primary": 76,
+        "alternate": 136,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Chimera's Claw",
+        "field": "sell",
+        "primary": 1000,
+        "alternate": 1300,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Ivory Tusk",
+        "field": "sell",
+        "primary": 110,
+        "alternate": 154,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Cheap Propeller",
+        "field": "sell",
+        "primary": 165,
+        "alternate": 181,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Magic Claw",
+        "field": "sell",
+        "primary": 224,
+        "alternate": 246,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Malm Claw",
+        "field": "sell",
+        "primary": 360,
+        "alternate": 396,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Scrap Metal",
+        "field": "buy",
+        "primary": 50,
+        "alternate": 52,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Rafflesia Petal",
+        "field": "sell",
+        "primary": 1250,
+        "alternate": 1375,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Cursed Doll",
+        "field": "sell",
+        "primary": 666,
+        "alternate": 732,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Medicinal Herb",
+        "field": "buy",
+        "primary": 80,
+        "alternate": 180,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Antidote Grass",
+        "field": "buy",
+        "primary": 150,
+        "alternate": 120,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      },
+      {
+        "name": "Antidote Grass",
+        "field": "sell",
+        "primary": 6,
+        "alternate": 5,
+        "source": "https://therunefactory.fandom.com/wiki/Other_Items_%28RF4%29"
+      }
+    ],
+    "outfitsAdded": [
+      "Usual",
+      "Wooly Costume",
+      "Fruity Lemon",
+      "Pajamas",
+      "Selphia Soldier",
+      "Green Forest",
+      "Swimsuit",
+      "Sechs Soldier",
+      "Persian Pink",
+      "Formal Clothes",
+      "Red Passion",
+      "Fruity Orange",
+      "Chipsqueek Costume",
+      "Blue Sky",
+      "Midnight Wings"
+    ],
+    "scope": "Direct RF4 item-index branches; categories and content tables. Navigation templates excluded. Wardrobe outfits separated from inventory."
+  },
   "helperImagesMatched": 506,
+  "itemDataQuality": {
+    "categoryCorrections": [
+      {
+        "name": "Mushroom",
+        "from": "Vegetable",
+        "to": "Mushrooms",
+        "source": "https://therunefactory.fandom.com/wiki/Mushroom#Rune_Factory_4"
+      },
+      {
+        "name": "Monarch Mushroom",
+        "from": "Material / Zutat",
+        "to": "Mushrooms",
+        "source": "https://therunefactory.fandom.com/wiki/Monarch_Mushroom#Rune_Factory_4"
+      },
+      {
+        "name": "Strawberry",
+        "from": "Vegetable",
+        "to": "Fruit",
+        "source": "https://therunefactory.fandom.com/wiki/Strawberry#Rune_Factory_4"
+      },
+      {
+        "name": "Sultan Strawberry",
+        "from": "Material / Zutat",
+        "to": "Fruit",
+        "source": "https://therunefactory.fandom.com/wiki/Sultan_Strawberry#Rune_Factory_4"
+      },
+      {
+        "name": "Pineapple",
+        "from": "Vegetable",
+        "to": "Fruit",
+        "source": "https://therunefactory.fandom.com/wiki/Pineapple#Rune_Factory_4"
+      },
+      {
+        "name": "King Pineapple",
+        "from": "Material / Zutat",
+        "to": "Fruit",
+        "source": "https://therunefactory.fandom.com/wiki/King_Pineapple#Rune_Factory_4"
+      },
+      {
+        "name": "Grapes",
+        "from": "Vegetable",
+        "to": "Fruit",
+        "source": "https://therunefactory.fandom.com/wiki/Grapes#Rune_Factory_4"
+      },
+      {
+        "name": "Apple",
+        "from": "Vegetable",
+        "to": "Fruit",
+        "source": "https://therunefactory.fandom.com/wiki/Apple#Rune_Factory_4"
+      },
+      {
+        "name": "Orange",
+        "from": "Vegetable",
+        "to": "Fruit",
+        "source": "https://therunefactory.fandom.com/wiki/Orange#Rune_Factory_4"
+      },
+      {
+        "name": "Mealy Apple",
+        "from": "Material / Zutat",
+        "to": "Fruit",
+        "source": "https://therunefactory.fandom.com/wiki/Mealy_Apple#Rune_Factory_4"
+      },
+      {
+        "name": "Dungeon Seed",
+        "from": "Material / Zutat",
+        "to": "Seed",
+        "source": "https://therunefactory.fandom.com/wiki/Dungeon_Seed#Rune_Factory_4"
+      },
+      {
+        "name": "Plant Sword",
+        "from": "Short Sword",
+        "to": "Kurzschwerter",
+        "source": "https://therunefactory.fandom.com/wiki/Plant_Sword#Rune_Factory_4"
+      },
+      {
+        "name": "Gáe Bolg",
+        "from": "Spear",
+        "to": "Speere",
+        "source": "https://therunefactory.fandom.com/wiki/G%C3%A1e_Bolg#Rune_Factory_4"
+      },
+      {
+        "name": "Magic Plant Shield",
+        "from": "Shield",
+        "to": "Schilde",
+        "source": "https://therunefactory.fandom.com/wiki/Magic_Plant_Shield#Rune_Factory_4"
+      },
+      {
+        "name": "Spring Headdress",
+        "from": "Headgear",
+        "to": "Kopfbedeckungen",
+        "source": "https://therunefactory.fandom.com/wiki/Spring_Headdress#Rune_Factory_4"
+      },
+      {
+        "name": "Summer Headdress",
+        "from": "Headgear",
+        "to": "Kopfbedeckungen",
+        "source": "https://therunefactory.fandom.com/wiki/Summer_Headdress#Rune_Factory_4"
+      },
+      {
+        "name": "Autumn Headdress",
+        "from": "Headgear",
+        "to": "Kopfbedeckungen",
+        "source": "https://therunefactory.fandom.com/wiki/Autumn_Headdress#Rune_Factory_4"
+      },
+      {
+        "name": "Winter Headdress",
+        "from": "Headgear",
+        "to": "Kopfbedeckungen",
+        "source": "https://therunefactory.fandom.com/wiki/Winter_Headdress#Rune_Factory_4"
+      },
+      {
+        "name": "Emerald",
+        "from": "Gegner",
+        "to": "Jewels",
+        "source": "https://therunefactory.fandom.com/wiki/Emerald#Rune_Factory_4"
+      },
+      {
+        "name": "Shining Seed",
+        "from": "Seeds",
+        "to": "Seed",
+        "source": "https://therunefactory.fandom.com/wiki/Shining_Seed#Rune_Factory_4"
+      },
+      {
+        "name": "Giant's Gloves",
+        "from": "Material / Zutat",
+        "to": "Cloths and Skins",
+        "source": "https://therunefactory.fandom.com/wiki/Giant%27s_Gloves#Rune_Factory_4"
+      },
+      {
+        "name": "Venti's Charm",
+        "from": "Accessories",
+        "to": "Accessoires",
+        "source": "https://therunefactory.fandom.com/wiki/Venti%27s_Charm#Rune_Factory_4"
+      },
+      {
+        "name": "Milk (S)",
+        "from": "Material / Zutat",
+        "to": "Dairy",
+        "source": "https://therunefactory.fandom.com/wiki/Small_Milk#Rune_Factory_4"
+      },
+      {
+        "name": "Milk (M)",
+        "from": "Material / Zutat",
+        "to": "Dairy",
+        "source": "https://therunefactory.fandom.com/wiki/Medium_Milk#Rune_Factory_4"
+      },
+      {
+        "name": "Salmon Onigiri",
+        "from": "Material / Zutat",
+        "to": "Kochen",
+        "source": "https://therunefactory.fandom.com/wiki/Salmon_Rice_Ball#Rune_Factory_4"
+      },
+      {
+        "name": "Earrings",
+        "from": "Material / Zutat",
+        "to": "Accessoires",
+        "source": "https://therunefactory.fandom.com/wiki/Earring#Rune_Factory_4"
+      },
+      {
+        "name": "Magic Earrings",
+        "from": "Material / Zutat",
+        "to": "Accessoires",
+        "source": "https://therunefactory.fandom.com/wiki/Magic_Earring#Rune_Factory_4"
+      },
+      {
+        "name": "Hand-Knit Scarf",
+        "from": "Material / Zutat",
+        "to": "Accessoires",
+        "source": "https://therunefactory.fandom.com/wiki/Handknit_Scarf#Rune_Factory_4"
+      }
+    ],
+    "removedPlaceholders": {
+      "rarity": 147,
+      "difficulty": 476,
+      "difficulty_non_numeric": 8
+    }
+  },
   "recipesWithAcquisition": 30,
   "recipeNamesWithAcquisition": 28,
   "recipeAcquisitionSources": 29,
   "unmatchedRecipeAcquisitions": [],
-  "items": 1089,
+  "items": 1104,
+  "inventoryItems": 1089,
+  "outfits": 15,
   "monsters": 178,
-  "recipes": 665,
-  "images": 1264,
-  "itemsWithAttributes": 1070,
+  "recipes": 664,
+  "images": 1279,
+  "itemsWithAttributes": 921,
+  "itemsWithEffectText": 921,
   "monstersWithStats": 173,
   "itemsWithoutIndividualPage": [
+    "Blue Sky",
+    "Chipsqueek Costume",
     "Escape",
+    "Formal Clothes",
+    "Fruity Lemon",
+    "Fruity Orange",
     "Gold Melon Seeds",
     "Gold Potato Seeds",
     "Grape Tree Seed",
+    "Green Forest",
+    "Midnight Wings",
     "Mushroom (1)",
     "Mushroom (2)",
     "Mushroom (3)",
     "Mushroom (4)",
     "Mushroom (5)",
-    "Mushroom (6)"
+    "Mushroom (6)",
+    "Pajamas",
+    "Persian Pink",
+    "Red Passion",
+    "Sechs Soldier",
+    "Selphia Soldier",
+    "Swimsuit",
+    "Usual",
+    "Wooly Costume"
   ],
-  "imagesDownloaded": 1258,
+  "imagesDownloaded": 1260,
   "missingImages": [
+    {
+      "name": "Blue Sky",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Chipsqueek Costume",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Formal Clothes",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Fruity Lemon",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Fruity Orange",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Green Forest",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Midnight Wings",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Persian Pink",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Red Passion",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Sechs Soldier",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Selphia Soldier",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Usual",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
+    {
+      "name": "Wooly Costume",
+      "type": "item",
+      "reason": "Fandom image server returned HTTP 403; original source retained"
+    },
     {
       "name": "???",
       "type": "monster",

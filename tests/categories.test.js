@@ -6,6 +6,7 @@ import {
   categoryGroup,
   categoryGroups,
   categoriesFor,
+  canonicalCategory,
 } from "../src/categories.js";
 
 const data = JSON.parse(
@@ -39,9 +40,14 @@ test("category groups account for every item and recipe exactly once", () => {
   }
 });
 
-test("weapon categories include English aliases and exclude farm tools", () => {
+test("normalized weapon categories include Plant Sword and exclude farm tools", () => {
   const weapons = catalog.select({ ...filters, group: "weapons" }, new Set());
-  assert.ok(weapons.some((record) => record.category === "Short Sword"));
+  assert.ok(
+    weapons.some(
+      (record) =>
+        record.name === "Plant Sword" && record.category === "Kurzschwerter",
+    ),
+  );
   assert.ok(
     weapons.every((record) => categoryGroup(record.category) === "weapons"),
   );
@@ -52,10 +58,47 @@ test("weapon categories include English aliases and exclude farm tools", () => {
   );
   assert.equal(
     swords.length,
-    data.records.filter((record) =>
-      ["Kurzschwerter", "Short Sword"].includes(record.category),
+    data.records.filter(
+      (record) => canonicalCategory(record.category) === "Kurzschwerter",
     ).length,
   );
+});
+
+test("English category aliases remain compatible independently of normalized live records", () => {
+  assert.equal(canonicalCategory("Short Sword"), "Kurzschwerter");
+  assert.equal(categoryGroup("Short Sword"), "weapons");
+  const fixture = createCatalog({
+    records: [
+      {
+        id: "english",
+        name: "English sword",
+        type: "item",
+        category: "Short Sword",
+      },
+      {
+        id: "german",
+        name: "German sword",
+        type: "item",
+        category: "Kurzschwerter",
+      },
+      {
+        id: "tool",
+        name: "Farm axe",
+        type: "item",
+        category: "Äxte (Werkzeug)",
+      },
+    ],
+    recipes: [],
+    materialGroups: {},
+  });
+  const selected = fixture.select(
+    { ...filters, group: "weapons", category: "Kurzschwerter" },
+    new Set(),
+  );
+  assert.deepEqual(selected.map((record) => record.id).sort(), [
+    "english",
+    "german",
+  ]);
 });
 
 test("accessory filter includes all accessories without other equipment", () => {

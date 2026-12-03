@@ -37,6 +37,9 @@ export function createCatalog(dataset) {
     isSharanceExclusiveRecipe(record, getAcquisitions(record));
   const allRecords = [...dataset.records, ...dataset.recipes];
   const byId = new Map(allRecords.map((record) => [record.id, record]));
+  for (const [previous, current] of Object.entries(dataset.idAliases || {})) {
+    if (byId.has(current)) byId.set(previous, byId.get(current));
+  }
   const itemsByName = new Map(
     dataset.records
       .filter((record) => record.type === "item")

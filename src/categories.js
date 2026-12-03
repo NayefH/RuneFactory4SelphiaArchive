@@ -34,6 +34,7 @@ const groups = [
   ],
   ["cooking", "Kochen", "Cooking", ["Kochen"]],
   ["chemistry", "Alchemie", "Chemistry", ["Alchemie", "Medicine"]],
+  ["outfits", "Kleidung (Aussehen)", "Outfits (appearance)", ["Outfits"]],
   [
     "tools",
     "Werkzeuge",

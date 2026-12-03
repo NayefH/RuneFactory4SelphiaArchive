@@ -55,19 +55,26 @@ export const formatBonus = (value, key) =>
       (key.endsWith("%") ? " %" : "");
 export function attributePanel(record, escape) {
   if (!record.attributes) return "";
-  return Object.entries(record.attributeText || {})
-    .map(
-      ([context, text]) =>
-        `<section class="attribute-section"><h3>${contextLabels[context] || escape(context)}</h3><div class="attribute-grid">${Object.entries(
-          record.attributes[context] || {},
+  return [
+    ...new Set([
+      ...Object.keys(record.attributeText || {}),
+      ...Object.keys(record.attributes),
+    ]),
+  ]
+    .map((context) => {
+      const text = record.attributeText?.[context];
+      const values = record.attributes[context] || {};
+      if (!text && !Object.keys(values).length) return "";
+      return `<section class="attribute-section"><h3>${contextLabels[context] || escape(context)}</h3><div class="attribute-grid">${Object.entries(
+        values,
+      )
+        .map(
+          ([key, value]) =>
+            `<div><span>${escape(attributeLabel(key))}</span><strong>${escape(formatBonus(value, key))}</strong><small>${escape(key)}</small></div>`,
         )
-          .map(
-            ([key, value]) =>
-              `<div><span>${escape(attributeLabel(key))}</span><strong>${escape(formatBonus(value, key))}</strong><small>${escape(key)}</small></div>`,
-          )
-          .join(
-            "",
-          )}</div><p class="effect">${escape(localizeText(text))}</p></section>`,
-    )
+        .join(
+          "",
+        )}</div>${text ? `<p class="effect">${escape(localizeText(text))}</p>` : ""}</section>`;
+    })
     .join("");
 }

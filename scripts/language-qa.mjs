@@ -81,7 +81,7 @@ const search = (query) =>
     `document.querySelector('#search').value=${JSON.stringify(query)};document.querySelector('#search').dispatchEvent(new Event('input',{bubbles:true}))`,
   );
 const dataReady =
-  "document.querySelector('#count-item')?.textContent.match(/1[.,]089/) && document.querySelector('#home h1')";
+  "document.querySelector('.nav[data-tab=home]')?.getAttribute('aria-pressed')==='true' && document.querySelector('#home h1')";
 let navigation = 0;
 const navigate = async (query = "", readyExpression = dataReady) => {
   const token = `navigation-${++navigation}`;
@@ -292,6 +292,36 @@ try {
     await check(
       `${selected} source details fit mobile`,
       "document.querySelector('#detail').open && document.querySelector('#detail').getBoundingClientRect().left>=0 && document.querySelector('#detail').getBoundingClientRect().right<=innerWidth && document.querySelector('#detail').scrollWidth<=document.querySelector('#detail').clientWidth",
+    );
+    await click(".close");
+  }
+  for (const selected of ["de", "en"]) {
+    await language(selected);
+    await click('.nav[data-tab="item"]');
+    await click("[data-reset]");
+    await search("Lolipop");
+    await check(
+      `${selected} wiki spelling alias resolves Lollipop`,
+      "document.querySelector('#results').textContent.includes('Lollipop')",
+    );
+    await search("Pajamas");
+    await click(".entry");
+    await check(
+      `${selected} outfit is identified as appearance with documented sources`,
+      "document.querySelector('#detail').textContent.includes('Clothing House') && document.querySelector('#detail a[href*=ranchstory]') && !document.querySelector('#detail .attribute-grid') && (document.querySelector('#detail').textContent.includes('Inventargegenstand') || document.querySelector('#detail').textContent.includes('inventory item'))",
+    );
+    await click(".close");
+    await search("Cheap Hoe");
+    await click(".entry");
+    await check(
+      `${selected} supplementary equipment attributes are visible`,
+      "document.querySelector('#detail .attribute-grid')?.textContent.includes('ATK') && document.querySelector('#detail .attribute-grid')?.textContent.includes('+1')",
+    );
+    await click(".close");
+    await click("footer [data-sources]");
+    await check(
+      `${selected} item-index audit is linked`,
+      "document.querySelector('#detail a[href*=item-list-audit]') && document.querySelector('#detail').textContent.includes('1064')",
     );
     await click(".close");
   }
