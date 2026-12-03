@@ -325,6 +325,77 @@ try {
     );
     await click(".close");
   }
+  await navigate(
+    "?tab=crafting&lang=de#craft-max-guide",
+    "document.querySelector('#craft-max-guide') && document.querySelector('.nav[data-tab=crafting]')?.getAttribute('aria-pressed')==='true'",
+  );
+  await wait(
+    "location.hash==='#craft-max-guide' && document.querySelector('#craft-max-guide').getBoundingClientRect().top<80 && window.scrollY>0",
+  );
+  for (const selected of ["de", "en"]) {
+    await language(selected);
+    await check(
+      `${selected} crafting and forging maximum guides have sources`,
+      "document.querySelector('#max-crafting a[href*=Crafting_]') && document.querySelector('#max-forging a[href*=Forging_]') && document.querySelector('#craft-max-guide').textContent.includes('200 / 225')",
+    );
+    for (const target of [
+      "ATK",
+      "M.ATK",
+      "DEF",
+      "M.DEF",
+      "STR",
+      "VIT",
+      "INT",
+    ]) {
+      await evaluate(
+        `document.querySelector('#max-target').value=${JSON.stringify(target)};document.querySelector('#max-target').dispatchEvent(new Event('change',{bubbles:true}))`,
+      );
+      await check(
+        `${selected} ${target} guide has nine upgrades`,
+        "document.querySelectorAll('.craft-max-sequence tbody tr').length===9 && document.querySelectorAll('.craft-max-material').length>0",
+      );
+    }
+    await click('[data-max-example="armor"]');
+    await check(
+      `${selected} armor example loads into simulator`,
+      "document.querySelector('#craft-rarity-mode').value==='DEF' && document.querySelector('#craft-result .craft-bonus-summary').textContent.includes('150 / 150') && document.querySelectorAll('#craft-simulator .craft-upgrade-grid .craft-slot-filled').length===9",
+    );
+    await evaluate(
+      "document.querySelector('#craft-rarity-mode').value='unknown';document.querySelector('#craft-rarity-mode').dispatchEvent(new Event('change',{bubbles:true}))",
+    );
+    await check(
+      `${selected} rarity destination change persists`,
+      "document.querySelector('#craft-rarity-mode').value==='unknown' && JSON.parse(localStorage.getItem('rf4-crafting-v1')).rarityMode==='unknown'",
+    );
+    await click("[data-max-apply]");
+    await check(
+      `${selected} nine guide upgrades apply without losing ingredients`,
+      "document.querySelectorAll('#craft-simulator .craft-upgrade-grid .craft-slot-filled').length===9 && document.querySelector('#craft-result .craft-bonus-summary').textContent.includes('150 / 150')",
+    );
+    await click(".craft-max-material");
+    await check(
+      `${selected} guide material opens item details`,
+      "document.querySelector('#detail').open && document.querySelector('#detail h2').textContent.length>0",
+    );
+    await click(".close");
+    for (const width of [320, 390, 768, 1440]) {
+      await viewport(width);
+      await evaluate(
+        "document.querySelector('#craft-max-guide').scrollIntoView({block:'start'});document.querySelector('.craft-max-limitations').open=true",
+      );
+      await check(
+        `${selected} maximum guide responsive at ${width}px`,
+        "document.documentElement.scrollWidth<=innerWidth && document.querySelector('#craft-max-guide').getBoundingClientRect().right<=innerWidth && document.querySelector('#max-target').getBoundingClientRect().right<=innerWidth && document.querySelector('#craft-rarity-mode').getBoundingClientRect().right<=innerWidth",
+      );
+      if (selected === "de" && [390, 1440].includes(width))
+        await screenshot(`max-guide-${width}`);
+    }
+    await click('[data-max-example="weapon"]');
+    await check(
+      `${selected} forging example replaces armor plan`,
+      "!document.querySelector('#craft-rarity-mode') && document.querySelector('#craft-result .craft-bonus-summary').textContent.includes('150 / 150') && document.querySelector('#max-target').value==='ATK'",
+    );
+  }
   await send("Network.setBlockedURLs", { urls: ["*data.json*"] });
   await navigate(
     "?lang=en",

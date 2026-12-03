@@ -5,6 +5,11 @@ import "./home.css";
 import "./categories.css";
 import "./guides.css";
 import "./crafting.css";
+import "./crafting-max-guide.css";
+import {
+  createMaxGuidePlan,
+  recommendedUpgradeSequence,
+} from "./crafting-max-plan.js";
 import "./material-picker.css";
 import { createCraftingPage, craftingRecipeOptions } from "./crafting.js";
 import {
@@ -54,6 +59,7 @@ const $ = (selector) => document.querySelector(selector);
 let catalog;
 let detailController;
 let craftingContext, craftingPlan, materialPicker;
+let maxGuideTarget = "ATK";
 let loadFailed = false;
 let mapRegion = "town",
   mapPlace,
@@ -259,7 +265,24 @@ function sync() {
     p.set("context", attributeContext);
     p.set("attribute", attribute);
   }
-  history.replaceState(null, "", location.pathname + (p.size ? "?" + p : ""));
+  const anchor =
+    tab === "crafting" &&
+    [
+      "#craft-max-guide",
+      "#max-crafting",
+      "#max-forging",
+      "#max-upgrades",
+      "#craft-simulator",
+      "#craft-basics",
+      "#craft-result",
+    ].includes(location.hash)
+      ? location.hash
+      : "";
+  history.replaceState(
+    null,
+    "",
+    location.pathname + (p.size ? "?" + p : "") + anchor,
+  );
 }
 function render() {
   if (!data) return;
@@ -281,7 +304,12 @@ function render() {
         : tab === "map"
           ? createMapGuide(data, mapRegion, mapPlace)
           : tab === "crafting"
-            ? createCraftingPage(craftingContext, craftingPlan, catalog)
+            ? createCraftingPage(
+                craftingContext,
+                craftingPlan,
+                catalog,
+                maxGuideTarget,
+              )
             : createCharacterGuide(data, characterFilter, characterQuery);
     sync();
     return;
@@ -471,6 +499,8 @@ function changeCraftingControl(target) {
     craftingPlan = newCraftingPlan(craftingContext, target.value);
     craftingPlan.skill = skill;
   } else if (target.id === "craft-skill") craftingPlan.skill = target.value;
+  else if (target.id === "craft-rarity-mode")
+    craftingPlan.rarityMode = target.value;
   else if (target.id === "craft-batch") craftingPlan.batch = target.value;
   else if (target.dataset.craftKind) {
     const slots =
@@ -547,6 +577,12 @@ document.addEventListener("change", (event) => {
     return;
   }
   if (!data) return;
+  if (id === "max-target") {
+    maxGuideTarget = value;
+    render();
+    $("#max-target")?.focus({ preventScroll: true });
+    return;
+  }
   if (event.target.closest("#craft-simulator")) {
     changeCraftingControl(event.target);
     return;
@@ -578,6 +614,37 @@ document.addEventListener("click", (e) => {
   if (!data) return;
   const target = e.target.closest("button, a[data-tab]");
   if (!target) return;
+  if (target.dataset.maxExample) {
+    const plan = createMaxGuidePlan(craftingContext, target.dataset.maxExample);
+    if (!plan) return;
+    craftingPlan = plan;
+    maxGuideTarget = target.dataset.maxExample === "armor" ? "DEF" : "ATK";
+    refreshCraftingPlan();
+    $("#craft-simulator").scrollIntoView({
+      behavior: "smooth",
+      block: "start",
+    });
+    return;
+  }
+  if (target.hasAttribute("data-max-apply")) {
+    if (
+      !craftingContext.isEquipment(
+        craftingContext.recipesById.get(craftingPlan.recipeId),
+      )
+    )
+      return;
+    const sequence = recommendedUpgradeSequence(
+      craftingContext,
+      maxGuideTarget,
+    );
+    craftingPlan.upgrades = sequence.steps.map(({ item }) => ({
+      itemId: item.id,
+      level: 10,
+    }));
+    refreshCraftingPlan();
+    $("#craft-result").scrollIntoView({ behavior: "smooth", block: "start" });
+    return;
+  }
   if (target.tagName === "A") {
     if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0)
       return;
@@ -929,6 +996,11 @@ async function init() {
         : "";
     restoreControls();
     render();
+    if (location.hash) {
+      const anchor = document.getElementById(location.hash.slice(1));
+      if (anchor && !anchor.closest("[hidden]"))
+        requestAnimationFrame(() => anchor.scrollIntoView({ block: "start" }));
+    }
   } catch {
     data = undefined;
     catalog = undefined;

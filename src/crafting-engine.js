@@ -1,30 +1,13 @@
 import { categoryGroup, canonicalCategory } from "./categories.js";
+import { levelTiers, rarityTiers } from "./crafting-rules.js";
 
 export const craftStats = ["ATK", "M.ATK", "DEF", "M.DEF", "STR", "VIT", "INT"];
 export const craftingStorageKey = "rf4-crafting-v1";
 export const craftingSources = {
-  rules:
-    "https://gamefaqs.gamespot.com/boards/323550-rune-factory-4-special/67717309",
+  rules: "https://gamefaqs.gamespot.com/boards/635388-rune-factory-4/67717309",
   bonuses: "https://therunefactory.fandom.com/wiki/Upgrading_Items_(RF4)",
   tiers: "https://steamcommunity.com/sharedfiles/filedetails/?id=2688288557",
 };
-const levelTiers = [
-  [30, 10, 5, 6, 5],
-  [60, 25, 10, 15, 12],
-  [90, 70, 40, 36, 28],
-  [120, 200, 180, 180, 170],
-  [150, 700, 650, 350, 350],
-];
-const rarityTiers = [
-  [25, 10, 3],
-  [50, 30, 10],
-  [75, 80, 20],
-  [100, 150, 50],
-  [125, 300, 90],
-  [150, 500, 150],
-  [175, 1000, 400],
-  [200, 2000, 800],
-];
 const specialNames = new Set(["Object X", "Double Steel", "10-Fold Steel"]);
 const ingredientAliases = {
   "Holy Spores": ["Holy Spore"],
@@ -33,7 +16,12 @@ const ingredientAliases = {
   Milk: ["Milk (S)", "Milk (M)", "Milk (L)"],
   Egg: ["Egg (S)", "Egg (M)", "Egg (L)"],
 };
-const knownRarity = { "Double Steel": 5, "10-Fold Steel": 10, "Light Ore": 13 };
+const knownRarity = {
+  "Double Steel": 5,
+  "10-Fold Steel": 10,
+  "Light Ore": 13,
+  "Object X": 5,
+};
 export const materialRarity = (item) =>
   Number.isFinite(item?.rarity) ? item.rarity : knownRarity[item?.name];
 export const clampLevel = (value, max = 10) =>
@@ -124,6 +112,7 @@ export function newCraftingPlan(context, recipeId) {
   return {
     recipeId: recipe.id,
     skill: 50,
+    rarityMode: "unknown",
     batch: 1,
     materials: Array.from({ length: 6 }, (_, index) => ({
       itemId:
@@ -147,6 +136,9 @@ export function sanitizeCraftingPlan(context, value) {
   const required = context.slotsFor(recipe);
   const equipment = context.isEquipment(recipe);
   plan.skill = clampLevel(value.skill, 99);
+  plan.rarityMode = ["DEF", "M.DEF"].includes(value.rarityMode)
+    ? value.rarityMode
+    : "unknown";
   plan.batch = equipment ? 1 : clampLevel(value.batch, 99);
   let inherited = 0,
     inheritedRequired = 0;
@@ -322,11 +314,14 @@ export function simulateCrafting(context, value) {
     }
   }
   if (rarityTier) {
-    if (canonicalCategory(recipe.category) === "Stäbe") {
-      if (rarityTier[0] >= 175)
-        rarityBonus["M.ATK"] = rarityTier[0] === 200 ? 1800 : 950;
-      else warnings.add("staff-rarity");
-    } else rarityBonus[weapon ? "ATK" : "DEF"] = rarityTier[weapon ? 1 : 2];
+    if (recipe.station === "Schmiede") {
+      rarityBonus[
+        canonicalCategory(recipe.category) === "Stäbe" ? "M.ATK" : "ATK"
+      ] = rarityTier[canonicalCategory(recipe.category) === "Stäbe" ? 3 : 1];
+    } else if (plan.rarityMode === "DEF") rarityBonus.DEF = rarityTier[2];
+    else if (plan.rarityMode === "M.DEF" && rarityTier[0] === 200)
+      rarityBonus["M.DEF"] = 780;
+    else warnings.add("armor-rarity");
   }
   if (missingRarity && unlocked) warnings.add("rarity-unknown");
   if (plan.skill < recipe.level) warnings.add("skill-low");

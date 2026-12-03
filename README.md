@@ -33,6 +33,22 @@ beim Sprachwechsel erhalten; die Suche versteht Begriffe aus beiden Sprachen.
   verfügbaren Angaben zum Zähmen und zur Produktion.
 - **Boni vergleichen:** nach einzelnen Attributen wie ATK, DEF, STR oder INT
   sortieren; Ausrüstungswerte, Upgrade-Boni, Essens- und Koch-Effekte unterscheiden.
+- **Maximalwerte-Guide für Crafting und Forging:** getrennte Anleitungen für
+  Ausrüstung und Waffen, mit Level-150-Ziel, Seltenheitsschwelle 200, Vererbung,
+  Barrett-Kontrolle und den Grenzen von Light Ore und Spezialeffekten.
+  Ein Zielwertwähler zeigt geeignete Materialien und berechnet neun Upgrades
+  inklusive Double Steel, 10-Fold Steel und Wiederholungsabschlägen. Die Folge
+  lässt sich in den bestehenden Plan übernehmen; zwei Übungsbuilds demonstrieren
+  Waffen-ATK und Schild-DEF mit Stufe-10-Materialien.
+  Die Materialfolge optimiert den direkten gewählten Upgradebonus im erfassten
+  Modell, keine vollständige Schadensformel oder alle Spielwerte zugleich.
+  Fehlende Seltenheit, zufällige Vererbung und nicht modellierte Spezialeffekte
+  bleiben erkennbar. Für Ausrüstung muss das bestätigte Seltenheitsbonus-Ziel
+  gewählt werden; die Wiki-Quellen nennen DEF und M.DEF als mögliche Fälle.
+  Direkteinstieg: **Crafting → Maximalwerte-Guide** (`?tab=crafting#craft-max-guide`).
+  Quellen: [Crafting (RF4)](<https://therunefactory.fandom.com/wiki/Crafting_(RF4)>),
+  [Forging (RF4)](<https://therunefactory.fandom.com/wiki/Forging_(RF4)>) und
+  [Upgrading Items (RF4)](<https://therunefactory.fandom.com/wiki/Upgrading_Items_(RF4)>).
 - **Suche und Filter:** Namen, Zutaten, Beute und Fundorte durchsuchen sowie nach
   Kategorie, Werkbank und maximalem Rezeptlevel filtern.
 - **Sinnvoll sortieren:** Items nach Kategorie, Kauf- und Verkaufspreis oder

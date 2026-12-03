@@ -1,0 +1,67 @@
+{
+  "game": "Rune Factory 4",
+  "reviewedOn": "2026-12-03",
+  "sources": {
+    "crafting": {"title": "Crafting (RF4)", "url": "https://therunefactory.fandom.com/wiki/Crafting_(RF4)", "revision": 111495, "snapshot": "data-sources/max-stats-snapshots/Crafting_RF4.json"},
+    "forging": {"title": "Forging (RF4)", "url": "https://therunefactory.fandom.com/wiki/Forging_(RF4)", "revision": 133305, "snapshot": "data-sources/max-stats-snapshots/Forging_RF4.json"},
+    "upgrading": {"title": "Upgrading Items (RF4)", "url": "https://therunefactory.fandom.com/wiki/Upgrading_Items_(RF4)", "revision": 111500, "snapshot": "data-sources/max-stats-snapshots/Upgrading_Items_RF4.json"},
+    "skillThreshold": {"title": "RF4 Forging/Crafting/Cooking Mechanic Compilation", "url": "https://gamefaqs.gamespot.com/boards/635388-rune-factory-4/67717309", "author": "Kirbye2006", "post": 2, "classification": "Supplementary RF4 research, not a quotation from the three wiki pages"}
+  },
+  "common": {"creationSlots": 6, "upgradeSlots": 9, "finishedItemMaxLevel": 10, "materialLevelMax": 10, "totalLevelMax": 150, "theoreticalTotalRarityMax": 225, "topRarityBonusThreshold": 200, "source": ["crafting", "forging"]},
+  "bonusTables": {
+    "crafting": {
+      "source": "crafting",
+      "levelColumns": ["totalLevel", "DEF", "M.DEF"],
+      "levelRows": [[30,6,5],[60,15,12],[90,36,28],[120,180,170],[150,350,350]],
+      "rarityColumns": ["totalRarity", "DEF"],
+      "rarityRows": [[25,3],[50,10],[70,20],[100,50],[125,90],[150,150],[175,400],[200,800]],
+      "exception": "Some armor/shields receive M.DEF instead; the wiki gives +780 at the top tier without identifying every affected item. Certain accessories use offensive bonuses."
+    },
+    "forging": {
+      "source": "forging",
+      "levelColumns": ["totalLevel", "ATK", "M.ATK"],
+      "levelRows": [[30,10,5],[60,25,10],[90,70,40],[120,200,180],[150,700,650]],
+      "rarityColumns": ["totalRarity", "ATK", "staffM.ATK"],
+      "rarityRows": [[25,10,5],[50,40,15],[70,80,35],[100,150,100],[125,300,160],[150,500,400],[175,1000,950],[200,2000,1800]],
+      "exception": "The wiki labels the magical rarity column as staff-only; weapon appearance/class and overrides require separate handling."
+    }
+  },
+  "upgradingRules": {
+    "source": "upgrading",
+    "inheritedMaterialsMax": 3,
+    "inheritedCopiesUseFullEffect": true,
+    "requiredIngredientsCanEnterRandomInheritanceAboveThree": true,
+    "verifyInheritanceWith": "Barrett",
+    "repeatedUpgradeFactors": [1,0.5,0.25,0.125],
+    "repeatPenaltyAffectsLevelOrRarityTotals": false,
+    "steelExtraCopies": {"Double Steel": 2, "10-Fold Steel": 8},
+    "steelEffectiveUsesPerType": 1,
+    "steelUsesFullMaterialEffectDespiteRepeatPenalty": true,
+    "objectX": "Reverses subsequent upgrade effects.",
+    "mealyAppleOriginal": {"STR": -100, "VIT": -150, "INT": -100, "sixElementalResistancesPercent": -10},
+    "materialRarity": {"ordinaryEquipment": 0, "Light Ore": 13, "Double Steel": 5, "10-Fold Steel": 10, "Object X": 5, "Mealy Apple": 15},
+    "sameWeaponClassOverride": "Creation material transfers its recipe base stats, not accumulated upgrades.",
+    "differentWeaponClassOverride": "Weapon plus Light Ore; requires two open creation slots. Neither must occupy an inherited-material slot.",
+    "armorOverride": "Same armor class only; unavailable for shoes/accessories. Light Ore is weapon-only.",
+    "abilityInheritance": "Shoes/accessories: base ability plus up to three inherited abilities, within the same category; Barrett confirms selection.",
+    "shieldCaveat": "Transferred weapon class can reduce shield effectiveness; a standalone equipment total is not an equipped-character total."
+  },
+  "supplementaryRules": [{"source": "skillThreshold", "relevantSkillThreshold": 50, "note": "The RF4 researcher states the processing bonuses unlock after skill level 50. The archive's existing simulator models skill >=50; the wiki articles omit that prerequisite."}],
+  "derivedPlanningNotes": {
+    "classification": "Arithmetic from cited rarity values, not additional game rules or a universal optimum",
+    "rarityLossBudgetForTopTier": 25,
+    "allOtherSlotsRarity15": [
+      {"specialMaterials": ["Light Ore", "ordinaryEquipment", "10-Fold Steel", "Double Steel"], "bestPossibleRarityTotal": 193},
+      {"specialMaterials": ["Light Ore", "ordinaryEquipment", "10-Fold Steel"], "bestPossibleRarityTotal": 203},
+      {"specialMaterials": ["10-Fold Steel", "Double Steel", "Object X"], "bestPossibleRarityTotal": 200}
+    ],
+    "scope": "Optimize a chosen stat and compare bonus thresholds, inherited effects and upgrade slots. The sources do not establish one universally maximal loadout. Range, resists, staff charges and accessory abilities involve trade-offs."
+  },
+  "sourceCautions": [
+    "The current simulator's 75 rarity threshold conflicts with both wiki tables' 70.",
+    "The current simulator's weapon rarity bonus +30 at 50 conflicts with Forging's +40. Kirbye's later Case Series also acknowledges this older +30 value as mistaken.",
+    "Crafting's M.DEF rarity exception and offensive accessories must not be presented as a universal DEF-only rule.",
+    "Forging prose says first three extras; the more specific Upgrading page describes random inheritance when choices exceed three. Verify with Barrett.",
+    "Object X combined with steel has additional interactions not fully specified by these three wiki pages; avoid claiming an unverified universal order."
+  ]
+}

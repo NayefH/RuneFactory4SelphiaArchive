@@ -135,8 +135,8 @@ test("six level-10 ingredients plus nine upgrades apply the highest level tier a
   assert.equal(result.totalRarity, 57);
   assert.equal(result.levelBonus.ATK, 700);
   assert.equal(result.levelBonus["M.ATK"], 650);
-  assert.equal(result.rarityBonus.ATK, 30);
-  assert.equal(result.totals.ATK, 735);
+  assert.equal(result.rarityBonus.ATK, 40);
+  assert.equal(result.totals.ATK, 745);
   assert.equal(result.totals.DEF, 19);
   assert.equal(
     result.shoppingList.find(({ item }) => item.name === "Bronze").count,
@@ -150,6 +150,7 @@ test("six level-10 ingredients plus nine upgrades apply the highest level tier a
 
 test("armour level and rarity bonuses affect defence instead of attack", () => {
   const plan = planFor("Round Shield");
+  plan.rarityMode = "DEF";
   plan.materials.forEach((slot, index) => {
     slot.itemId = id(index ? "Dragonic Stone" : "Bronze");
     slot.level = 10;
