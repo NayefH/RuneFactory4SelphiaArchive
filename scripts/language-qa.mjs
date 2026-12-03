@@ -390,6 +390,13 @@ try {
       if (selected === "de" && [390, 1440].includes(width))
         await screenshot(`max-guide-${width}`);
     }
+    for (const width of [801, 820, 1024, 1440, 1920]) {
+      await viewport(width);
+      await check(
+        `${selected} desktop navigation stays on one line at ${width}px`,
+        "(()=>{const sidebar=document.querySelector('.sidebar');return sidebar.getBoundingClientRect().width===304 && document.querySelector('.workspace').getBoundingClientRect().left===sidebar.getBoundingClientRect().right && [...document.querySelectorAll('.nav b')].every(label=>{const range=document.createRange();range.selectNodeContents(label);return range.getClientRects().length===1 && label.closest('.nav').scrollWidth<=label.closest('.nav').clientWidth}) && document.documentElement.scrollWidth<=innerWidth})()",
+      );
+    }
     await click('[data-max-example="weapon"]');
     await check(
       `${selected} forging example replaces armor plan`,

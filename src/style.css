@@ -10,7 +10,7 @@
   --gold: #ad8c4b;
   --cream: #f7f3e7;
   --line: #d8d7c5;
-  --sidebar-width: 232px;
+  --sidebar-width: 304px;
 }
 * {
   box-sizing: border-box;
@@ -982,6 +982,16 @@ dialog a:hover {
   .category-cell small {
     display: inline-block;
     margin-left: 8px;
+  }
+}
+@media (min-width: 801px) {
+  .nav b {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .nav > span,
+  .nav i {
+    flex-shrink: 0;
   }
 }
 @media (max-width: 800px) {
