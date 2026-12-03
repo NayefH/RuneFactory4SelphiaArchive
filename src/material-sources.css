@@ -1,0 +1,122 @@
+.supply-panel {
+  margin-block: 1.5rem;
+  min-width: 0;
+}
+.supply-cards {
+  display: grid;
+  gap: 1.2rem;
+}
+.supply-card,
+.supply-requirement {
+  min-width: 0;
+  padding: 1.2rem;
+  border: 1px solid #d5cfb8;
+  border-radius: 12px;
+  background: #fffdf6;
+}
+.supply-requirement {
+  margin-block: 1rem;
+}
+.supply-requirement > .supply-card {
+  padding: 0;
+  border: 0;
+}
+.supply-requirement h4 {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+}
+.supply-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font: inherit;
+  text-align: left;
+  background: transparent;
+  padding: 0;
+  max-width: 100%;
+  min-width: 0;
+}
+.supply-item img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  flex-shrink: 0;
+  image-rendering: pixelated;
+}
+.supply-item span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.supply-item strong {
+  font-size: 1.15rem;
+}
+.supply-item small,
+.supply-drop-rate a {
+  display: block;
+  font-size: 1rem;
+}
+.supply-quantity {
+  color: #355a40;
+}
+.supply-obtaining {
+  margin-block: 1rem;
+}
+.supply-obtaining p {
+  margin: 0.25rem 0;
+  overflow-wrap: anywhere;
+}
+.supply-drop-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  padding: 1rem 0;
+  border-top: 1px solid #dfdac9;
+}
+.supply-drop-row > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.supply-drop-head {
+  font-weight: 700;
+}
+.supply-drop-rate p,
+.supply-note,
+.supply-no-drops {
+  font-size: 1rem;
+}
+.supply-note {
+  color: #56624d;
+  padding: 1rem;
+  border-left: 3px solid #9caa78;
+  background: #f0f3e7;
+}
+.supply-alternative {
+  padding: 0.6rem 0;
+  border-top: 1px solid #dfdac9;
+}
+.supply-alternative summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.supply-mobile-label {
+  display: none;
+}
+@media (max-width: 650px) {
+  .supply-drop-head {
+    display: none;
+  }
+  .supply-drop-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.65rem;
+  }
+  .supply-mobile-label {
+    display: block;
+    font-weight: 700;
+    color: #56624d;
+  }
+  .supply-card,
+  .supply-requirement {
+    padding: 1rem;
+  }
+}

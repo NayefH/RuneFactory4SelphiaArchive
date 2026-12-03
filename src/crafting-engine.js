@@ -1,5 +1,6 @@
 import { categoryGroup, canonicalCategory } from "./categories.js";
 import { levelTiers, rarityTiers } from "./crafting-rules.js";
+import { createMaterialSourceIndex } from "./material-sources.js";
 
 export const craftStats = ["ATK", "M.ATK", "DEF", "M.DEF", "STR", "VIT", "INT"];
 export const craftingStorageKey = "rf4-crafting-v1";
@@ -92,6 +93,7 @@ export function createCraftingContext(data) {
     ["weapons", "equipment", "tools"].includes(categoryGroup(recipe.category));
   return {
     items,
+    sourceIndex: createMaterialSourceIndex(data),
     byId,
     byName,
     recipes,

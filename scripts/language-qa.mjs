@@ -1,6 +1,10 @@
 import { execFileSync } from "node:child_process";
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
+import {
+  createCraftingContext,
+  newCraftingPlan,
+} from "../src/crafting-engine.js";
 
 const base = process.env.RF4_QA_URL || "http://127.0.0.1:5175/";
 const targets = JSON.parse(
@@ -402,6 +406,69 @@ try {
       `${selected} forging example replaces armor plan`,
       "!document.querySelector('#craft-rarity-mode') && document.querySelector('#craft-result .craft-bonus-summary').textContent.includes('150 / 150') && document.querySelector('#max-target').value==='ATK'",
     );
+  }
+  const supplyData = JSON.parse(
+    readFileSync(new URL("../public/data.json", import.meta.url)),
+  );
+  const supplyContext = createCraftingContext(supplyData);
+  const supplyRecipe = supplyContext.recipes.find(
+    (recipe) => recipe.name === "Broadsword",
+  );
+  const supplyPlan = newCraftingPlan(supplyContext, supplyRecipe.id);
+  const supplySlot = (name, level = 1) => ({
+    itemId: supplyContext.byName.get(name).id,
+    level,
+  });
+  supplyPlan.materials[0] = supplySlot("Iron");
+  supplyPlan.materials[1] = supplySlot("Cheap Cloth");
+  supplyPlan.materials[2] = supplySlot("Cheap Cloth", 10);
+  supplyPlan.upgrades[0] = supplySlot("Cheap Cloth");
+  supplyPlan.upgrades[1] = supplySlot("10-Fold Steel", 10);
+  await evaluate(
+    `localStorage.setItem('rf4-crafting-v1',${JSON.stringify(JSON.stringify(supplyPlan))})`,
+  );
+  await navigate(
+    "?tab=crafting&lang=de#craft-supplies",
+    "document.querySelector('#craft-supplies .supply-card')",
+  );
+  for (const selected of ["de", "en"]) {
+    await language(selected);
+    await check(
+      `${selected} supplies include quantities, target levels, locations and drop rates`,
+      "document.querySelectorAll('#craft-supplies .supply-card').length===4 && document.querySelector('#craft-supplies').textContent.includes('12%') && document.querySelector('#craft-supplies').textContent.includes('Leon Karnak') && document.querySelector('#craft-supplies').textContent.includes('Yokmir') && [...document.querySelectorAll('#craft-supplies .supply-quantity')].some(e=>e.textContent.includes('2 ×'))",
+    );
+    for (const width of [320, 390, 768, 1440]) {
+      await viewport(width);
+      await evaluate(
+        "document.querySelector('#craft-supplies').scrollIntoView({block:'start'})",
+      );
+      await check(
+        `${selected} material sources responsive at ${width}px`,
+        "document.documentElement.scrollWidth<=innerWidth && document.querySelector('#craft-supplies').getBoundingClientRect().right<=innerWidth",
+      );
+      if (selected === "de" && [390, 1440].includes(width))
+        await screenshot(`material-sources-${width}`);
+    }
+    await click("#craft-supplies .supply-monsters .supply-item");
+    await check(
+      `${selected} supply monster opens details`,
+      "document.querySelector('#detail').open && document.querySelector('#detail h2') && document.querySelector('#detail a[href*=Hover_Soldier]')",
+    );
+    await click(".close");
+    await viewport(390);
+    await click(".craft-recipe-meta [data-open]");
+    await check(
+      `${selected} recipe has inline sources and group alternatives`,
+      "document.querySelector('#detail .recipe-supplies .supply-alternative') && document.querySelector('#detail .supply-monsters')",
+    );
+    await evaluate(
+      "document.querySelector('#detail .recipe-supplies .supply-alternative').open=true",
+    );
+    await check(
+      `${selected} recipe sources fit mobile`,
+      "document.querySelector('#detail').scrollWidth<=document.querySelector('#detail').clientWidth",
+    );
+    await click(".close");
   }
   for (const selected of ["de", "en"]) {
     await viewport(1440);

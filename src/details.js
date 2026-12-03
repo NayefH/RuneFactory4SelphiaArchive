@@ -10,6 +10,7 @@ import {
 import { bossPanel } from "./boss-recruitment.js";
 import { t, getLanguage, locale } from "./i18n.js";
 import { displayName, localizeText } from "./data-localization.js";
+import { recipeSupplyPanel } from "./material-sources-view.js";
 
 export function createDetailController({
   data,
@@ -17,6 +18,7 @@ export function createDetailController({
   favoriteIds,
   thumbnail,
   icon,
+  craftingContext,
 }) {
   const $ = (selector) => document.querySelector(selector);
   const saved = favoriteIds;
@@ -114,6 +116,17 @@ export function createDetailController({
       body += bossPanel(record, data);
     } else {
       body = `<div class="facts">${fact(t("Kaufpreis", "Buy price"), price(record.buy))}${fact(t("Verkaufspreis", "Sell price"), price(record.sell))}${fact(t("Seltenheit", "Rarity"), record.rarity)}${fact(t("Upgrade-Schwierigkeit", "Upgrade difficulty"), record.difficulty)}</div>${effects}${record.location ? `<h3>${t("Fundort / Erhalt", "Location / obtaining")}</h3><p>${escapeHtml(localizeText(record.location))}</p>` : ""}${made.length ? `<h3>${t("Herstellen", "Crafting")} <span>${made.length}</span></h3>${made.map(related).join("")}` : ""}${drops.length ? `<h3>${t("Beute von", "Dropped by")} <span>${drops.length}</span></h3>${drops.map(related).join("")}` : ""}${used.length ? `<h3>${t("Verwendet für", "Used for")} <span>${used.length}</span></h3>${used.map(related).join("")}` : `<p class="subtle">${t("Keine weitere Verwendung in den importierten Rezepten erfasst.", "No further uses recorded in the imported recipes.")}</p>`}`;
+    }
+    if (record.station && craftingContext) {
+      body += recipeSupplyPanel(craftingContext, record);
+    } else if (
+      craftingContext &&
+      made.length &&
+      ["Schmiede", "Fertigungstisch"].some((station) =>
+        made.some((recipe) => recipe.station === station),
+      )
+    ) {
+      body += `<h3>${t("Herstellung & Materialfundorte", "Crafting & material locations")}</h3>${made.map((recipe, index) => `<details class="supply-alternative" ${index === 0 ? "open" : ""}><summary>${escapeHtml(localizeText(recipe.station))} · ${t("Rezeptlevel", "Recipe level")} ${recipe.level}${made.length > 1 ? ` · ${index + 1}` : ""}</summary>${recipeSupplyPanel(craftingContext, recipe)}</details>`).join("")}`;
     }
     if (record.variantNumber)
       body =

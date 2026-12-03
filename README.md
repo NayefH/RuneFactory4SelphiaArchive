@@ -32,6 +32,13 @@ beim Sprachwechsel erhalten; die Suche versteht Begriffe aus beiden Sprachen.
   der englische Originalname bleibt zum Nachschlagen sichtbar.
 - **Rezepte und Herstellung:** Zutaten, Mengen, Materialgruppen, Werkbänke und
   Rezeptlevel; belegte Rezeptfundorte mit Quellen und Zugangshinweisen.
+  **Materialien & Fundorte** zeigt direkt beim Rezept, bei Ausrüstung und im
+  Crafting-Plan, wo Materialien erhältlich sind, welche Monster sie droppen,
+  wo diese Monster vorkommen und welche Dropraten ihre RF4-Wiki-Artikel nennen.
+  Zusätze und Aufwertungen werden im Plan mitgezählt; unterschiedliche Ziellevel
+  bleiben getrennt. Materialgruppen zeigen wählbare Alternativen. Mehrere
+  Dropwerte werden nicht addiert, fehlende Quoten als unbekannt ausgewiesen.
+  Direkteinstieg: `?tab=crafting#craft-supplies`.
   Rezepte über Level 80 ohne anderen erfassten Rezeptfundort sind in Liste,
   Merkliste und Verknüpfungen golden als **Sharance Maze · Rezeptbrot+** markiert.
   Die Details erklären die aus Level und Fundorten abgeleitete Kennzeichnung

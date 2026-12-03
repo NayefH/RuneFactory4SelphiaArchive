@@ -12,6 +12,7 @@ import {
   readFishingFilters,
 } from "./fishing.js";
 import "./crafting.css";
+import "./material-sources.css";
 import "./crafting-max-guide.css";
 import {
   createMaxGuidePlan,
@@ -292,6 +293,7 @@ function sync() {
       "#craft-simulator",
       "#craft-basics",
       "#craft-result",
+      "#craft-supplies",
     ].includes(location.hash)
       ? location.hash
       : "";
@@ -993,6 +995,7 @@ async function init() {
     detailController = createDetailController({
       data,
       catalog,
+      craftingContext,
       favoriteIds: saved,
       thumbnail,
       icon,
