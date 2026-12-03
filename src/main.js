@@ -4,6 +4,13 @@ import "./attributes.css";
 import "./home.css";
 import "./categories.css";
 import "./guides.css";
+import "./fishing.css";
+import {
+  createFishingGuide,
+  fishingResults,
+  newFishingFilters,
+  readFishingFilters,
+} from "./fishing.js";
 import "./crafting.css";
 import "./crafting-max-guide.css";
 import {
@@ -65,7 +72,8 @@ let mapRegion = "town",
   mapPlace,
   characterFilter = "all",
   characterQuery = "";
-const guideTabs = ["bosses", "map", "characters", "crafting"];
+let fishingFilters = newFishingFilters();
+const guideTabs = ["bosses", "map", "characters", "crafting", "fishing"];
 let attributeContext = "upgrade",
   attribute = "ATK";
 let data,
@@ -80,6 +88,9 @@ let data,
   saved;
 saved = loadFavorites();
 const titles = {
+  get fishing() {
+    return t("Angeln", "Fishing");
+  },
   get home() {
     return t("Das Selphia Archiv", "The Selphia Archive");
   },
@@ -255,6 +266,12 @@ function sync() {
   const p = new URLSearchParams();
   p.set("lang", getLanguage());
   if (tab !== "home") p.set("tab", tab);
+  if (tab === "fishing") {
+    const defaults = newFishingFilters();
+    for (const [key, value] of Object.entries(fishingFilters)) {
+      if (value !== defaults[key]) p.set(`fish-${key}`, value);
+    }
+  }
   if (query) p.set("q", query);
   if (category) p.set("category", category);
   if (group) p.set("group", group);
@@ -299,18 +316,20 @@ function render() {
   $("#count-saved").textContent = saved.size.toLocaleString(locale());
   if (isGuide) {
     $("#guide").innerHTML =
-      tab === "bosses"
-        ? createBossGuide(data)
-        : tab === "map"
-          ? createMapGuide(data, mapRegion, mapPlace)
-          : tab === "crafting"
-            ? createCraftingPage(
-                craftingContext,
-                craftingPlan,
-                catalog,
-                maxGuideTarget,
-              )
-            : createCharacterGuide(data, characterFilter, characterQuery);
+      tab === "fishing"
+        ? createFishingGuide(data, fishingFilters)
+        : tab === "bosses"
+          ? createBossGuide(data)
+          : tab === "map"
+            ? createMapGuide(data, mapRegion, mapPlace)
+            : tab === "crafting"
+              ? createCraftingPage(
+                  craftingContext,
+                  craftingPlan,
+                  catalog,
+                  maxGuideTarget,
+                )
+              : createCharacterGuide(data, characterFilter, characterQuery);
     sync();
     return;
   }
@@ -577,6 +596,12 @@ document.addEventListener("change", (event) => {
     return;
   }
   if (!data) return;
+  if (event.target.dataset.fishingFilter) {
+    fishingFilters[event.target.dataset.fishingFilter] = value;
+    render();
+    document.getElementById(id)?.focus({ preventScroll: true });
+    return;
+  }
   if (id === "max-target") {
     maxGuideTarget = value;
     render();
@@ -854,6 +879,14 @@ document.addEventListener(
   true,
 );
 document.addEventListener("input", (e) => {
+  if (e.target.id === "fish-query" && data) {
+    fishingFilters.query = e.target.value;
+    const result = fishingResults(data, fishingFilters);
+    $("#fishing-results").innerHTML = result.html;
+    $("#fishing-count").textContent = result.count + t(" Fänge", " catches");
+    sync();
+    return;
+  }
   if (e.target.id === "craft-recipe-search" && data) {
     filterCraftingRecipes();
     return;
@@ -966,6 +999,7 @@ async function init() {
     });
     updateCounts();
     const p = new URLSearchParams(location.search);
+    fishingFilters = readFishingFilters(p);
     tab = Object.hasOwn(titles, p.get("tab"))
       ? p.get("tab")
       : p.has("q")

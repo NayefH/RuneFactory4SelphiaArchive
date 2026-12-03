@@ -1,0 +1,1843 @@
+{
+  "wikiRevision": 103489,
+  "catches": [
+    {
+      "name": "Masu Trout",
+      "kind": "fish",
+      "size": "35 - 50",
+      "frequency": [
+        "◎ [↓]",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "〇",
+        "◎",
+        "✕",
+        "✕",
+        "〇",
+        "✕"
+      ]
+    },
+    {
+      "name": "Squid",
+      "kind": "fish",
+      "size": "30 - 50",
+      "frequency": [
+        "〇[↓]",
+        "△",
+        "△",
+        "〇",
+        "✕",
+        "✕",
+        "✕",
+        "△",
+        "〇",
+        "▲",
+        "◎",
+        "〇",
+        "〇"
+      ]
+    },
+    {
+      "name": "Sardine",
+      "kind": "fish",
+      "size": "10 - 30",
+      "frequency": [
+        "△[↑]",
+        "△[↑]",
+        "△[↑]",
+        "〇[↑]",
+        "✕",
+        "✕",
+        "〇",
+        "△",
+        "△",
+        "△",
+        "▲",
+        "〇",
+        "△"
+      ]
+    },
+    {
+      "name": "Char",
+      "kind": "fish",
+      "size": "25 - 60",
+      "frequency": [
+        "△[↑]",
+        "△[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "〇",
+        "〇",
+        "△",
+        "△",
+        "▲",
+        "▲",
+        "〇",
+        "△"
+      ]
+    },
+    {
+      "name": "Chub",
+      "kind": "fish",
+      "size": "30 - 50",
+      "frequency": [
+        "△[↑]",
+        "△[↑]",
+        "△[↑]",
+        "△[↑]",
+        "✕",
+        "〇",
+        "〇",
+        "△",
+        "△",
+        "▲",
+        "▲",
+        "〇",
+        "△"
+      ]
+    },
+    {
+      "name": "Shrimp",
+      "kind": "fish",
+      "size": "15 - 30",
+      "frequency": [
+        "✕",
+        "△[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "△",
+        "✕",
+        "◎",
+        "▲",
+        "〇",
+        "✕"
+      ]
+    },
+    {
+      "name": "Turbot",
+      "kind": "fish",
+      "size": "20 - 50",
+      "frequency": [
+        "△[↑]",
+        "△[↑]",
+        "△[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "〇",
+        "△",
+        "△",
+        "▲",
+        "▲",
+        "〇",
+        "△"
+      ]
+    },
+    {
+      "name": "Gibelio",
+      "kind": "fish",
+      "size": "15 - 30",
+      "frequency": [
+        "△[↑]",
+        "▲[↑]",
+        "△[↑]",
+        "△[↑]",
+        "✕",
+        "〇",
+        "〇",
+        "△",
+        "△",
+        "✕",
+        "✕",
+        "〇",
+        "△"
+      ]
+    },
+    {
+      "name": "Salmon",
+      "kind": "fish",
+      "size": "60 - 100",
+      "frequency": [
+        "✕",
+        "✕",
+        "△[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "△",
+        "✕",
+        "✕",
+        "✕",
+        "〇",
+        "✕"
+      ]
+    },
+    {
+      "name": "Mackerel",
+      "kind": "fish",
+      "size": "30 - 50",
+      "frequency": [
+        "△[↑]",
+        "△[↑]",
+        "〇[↑]",
+        "〇[↑]",
+        "✕",
+        "✕",
+        "〇",
+        "△",
+        "△",
+        "△",
+        "✕",
+        "〇",
+        "△"
+      ]
+    },
+    {
+      "name": "Needlefish",
+      "kind": "fish",
+      "size": "30 - 40",
+      "frequency": [
+        "△[↑]",
+        "✕",
+        "✕",
+        "〇[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "△",
+        "△",
+        "✕",
+        "✕",
+        "〇",
+        "〇"
+      ]
+    },
+    {
+      "name": "Pike",
+      "kind": "fish",
+      "size": "25 - 40",
+      "frequency": [
+        "✕",
+        "◎ [↓]",
+        "◎ [↓]",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "〇",
+        "✕",
+        "✕",
+        "✕",
+        "〇",
+        "✕"
+      ]
+    },
+    {
+      "name": "Sand Flounder",
+      "kind": "fish",
+      "size": "30 - 100",
+      "frequency": [
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "◎",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕"
+      ]
+    },
+    {
+      "name": "Crucian Carp",
+      "kind": "fish",
+      "size": "30 - 60",
+      "frequency": [
+        "△[↑]",
+        "〇[↓]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "〇",
+        "✕",
+        "△",
+        "△",
+        "△",
+        "△",
+        "〇",
+        "✕"
+      ]
+    },
+    {
+      "name": "Girella",
+      "kind": "fish",
+      "size": "30 - 50",
+      "frequency": [
+        "△[↑]",
+        "〇[↓]",
+        "〇[↓]",
+        "〇[↑]",
+        "✕",
+        "✕",
+        "〇",
+        "△",
+        "△",
+        "✕",
+        "✕",
+        "〇",
+        "△"
+      ]
+    },
+    {
+      "name": "Cherry Salmon",
+      "kind": "fish",
+      "size": "30 - 40",
+      "frequency": [
+        "〇[↓]",
+        "✕",
+        "✕",
+        "〇[↓]",
+        "✕",
+        "◎",
+        "✕",
+        "〇",
+        "〇",
+        "✕",
+        "✕",
+        "〇",
+        "〇"
+      ]
+    },
+    {
+      "name": "Pond Smelt",
+      "kind": "fish",
+      "size": "10 - 15",
+      "frequency": [
+        "✕",
+        "✕",
+        "✕",
+        "◎ [↓]",
+        "✕",
+        "✕",
+        "✕",
+        "〇",
+        "✕",
+        "✕",
+        "✕",
+        "〇",
+        "〇"
+      ]
+    },
+    {
+      "name": "Skipjack",
+      "kind": "fish",
+      "size": "40 - 100",
+      "frequency": [
+        "△[↑]",
+        "▲[↑]",
+        "△[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "〇",
+        "△",
+        "△",
+        "✕",
+        "✕",
+        "〇",
+        "△"
+      ]
+    },
+    {
+      "name": "Rainbow Trout",
+      "kind": "fish",
+      "size": "70 - 90",
+      "frequency": [
+        "△[↑]",
+        "△[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "〇",
+        "〇",
+        "△",
+        "△",
+        "✕",
+        "✕",
+        "〇",
+        "△"
+      ]
+    },
+    {
+      "name": "Flounder",
+      "kind": "fish",
+      "size": "30 - 90",
+      "frequency": [
+        "▲[↑]",
+        "✕",
+        "✕",
+        "△[↑]",
+        "✕",
+        "✕",
+        "〇",
+        "△",
+        "▲",
+        "✕",
+        "✕",
+        "〇",
+        "△"
+      ]
+    },
+    {
+      "name": "Lobster",
+      "kind": "fish",
+      "size": "50 - 100",
+      "frequency": [
+        "△[↑]",
+        "△[↑]",
+        "✕",
+        "△[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "△",
+        "△",
+        "✕",
+        "△",
+        "✕"
+      ]
+    },
+    {
+      "name": "Snapper",
+      "kind": "fish",
+      "size": "30 - 70",
+      "frequency": [
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "▲",
+        "▲",
+        "▲",
+        "△",
+        "✕"
+      ]
+    },
+    {
+      "name": "Throbby Snapper",
+      "kind": "fish",
+      "size": "30 - 250",
+      "frequency": [
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "▲",
+        "✕",
+        "✕",
+        "▲",
+        "✕"
+      ]
+    },
+    {
+      "name": "Lamp Squid",
+      "kind": "fish",
+      "size": "30 - 70",
+      "frequency": [
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "▲",
+        "✕",
+        "△",
+        "▲",
+        "✕"
+      ]
+    },
+    {
+      "name": "Blowfish",
+      "kind": "fish",
+      "size": "30 - 40",
+      "frequency": [
+        "✕",
+        "✕",
+        "✕",
+        "▲[↑]",
+        "✕",
+        "▲",
+        "✕",
+        "▲",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "△"
+      ]
+    },
+    {
+      "name": "Yellowtail",
+      "kind": "fish",
+      "size": "80 - 100",
+      "frequency": [
+        "✕",
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "✕"
+      ]
+    },
+    {
+      "name": "Fall Flounder",
+      "kind": "fish",
+      "size": "30 - 100",
+      "frequency": [
+        "✕",
+        "✕",
+        "▲[↑]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "✕"
+      ]
+    },
+    {
+      "name": "Taimen",
+      "kind": "fish",
+      "size": "100 - 200",
+      "frequency": [
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "▲",
+        "✕",
+        "▲",
+        "▲",
+        "✕",
+        "✕",
+        "▲",
+        "△"
+      ]
+    },
+    {
+      "name": "Glitter Snapper",
+      "kind": "fish",
+      "size": "50 - 210",
+      "frequency": [
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "▲",
+        "✕",
+        "✕",
+        "▲",
+        "▲"
+      ]
+    },
+    {
+      "name": "Rockfish",
+      "kind": "fish",
+      "size": "30 - 100",
+      "frequency": [
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "△",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕"
+      ]
+    },
+    {
+      "name": "Sunsquid",
+      "kind": "fish",
+      "size": "30 - 70",
+      "frequency": [
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "▲",
+        "✕",
+        "▲",
+        "▲",
+        "▲"
+      ]
+    },
+    {
+      "name": "Tuna",
+      "kind": "fish",
+      "size": "60 - 300",
+      "frequency": [
+        "✕",
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "▲"
+      ]
+    },
+    {
+      "name": "Can",
+      "kind": "item",
+      "size": "15 - 20",
+      "frequency": [
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "▲",
+        "▲",
+        "▲",
+        "▲",
+        "▲",
+        "▲",
+        "▲",
+        "▲",
+        "▲"
+      ]
+    },
+    {
+      "name": "Boot",
+      "kind": "item",
+      "size": "15 - 32",
+      "frequency": [
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "▲",
+        "▲",
+        "▲",
+        "▲",
+        "▲",
+        "▲",
+        "▲",
+        "▲",
+        "▲"
+      ]
+    },
+    {
+      "name": "Rare Can",
+      "kind": "item",
+      "size": "15 - 45",
+      "frequency": [
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "▲",
+        "✕",
+        "▲",
+        "▲",
+        "▲",
+        "△"
+      ]
+    },
+    {
+      "name": "Dragon Fin",
+      "kind": "item",
+      "size": "-",
+      "frequency": [
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "✕",
+        "✕",
+        "✕",
+        "✕"
+      ]
+    },
+    {
+      "name": "Legendary Scale",
+      "kind": "item",
+      "size": "-",
+      "frequency": [
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "▲[↑]",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "▲",
+        "✕",
+        "✕",
+        "△",
+        "✕"
+      ]
+    },
+    {
+      "name": "Round Stone",
+      "kind": "item",
+      "size": "-",
+      "frequency": [
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "△",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕",
+        "✕"
+      ]
+    }
+  ],
+  "spots": [
+    {
+      "id": "spot-0",
+      "name": "Selphia Castle Gate",
+      "region": "Selphia",
+      "seasons": [
+        [
+          "Char",
+          "Cherry Salmon",
+          "Crucian Carp",
+          "Gibelio",
+          "Girella",
+          "Mackerel",
+          "Needlefish",
+          "Masu Trout",
+          "Rainbow Trout",
+          "Sardine",
+          "Squid"
+        ],
+        [
+          "Char",
+          "Chub",
+          "Crucian Carp",
+          "Girella",
+          "Mackerel",
+          "Pike",
+          "Rainbow Trout",
+          "Sardine",
+          "Shrimp",
+          "Snapper",
+          "Squid",
+          "Turbot",
+          "Glitter Snapper",
+          "Lamp Squid",
+          "Lobster",
+          "Tuna",
+          "Yellowtail",
+          "Dragon Fin"
+        ],
+        [
+          "Squid",
+          "Mackerel",
+          "Pike",
+          "Sardine",
+          "Turbot",
+          "Salmon",
+          "Girella",
+          "Chub"
+        ],
+        [
+          "Cherry Salmon",
+          "Gibelio",
+          "Girella",
+          "Lobster",
+          "Mackerel",
+          "Needlefish",
+          "Pond Smelt",
+          "Sardine",
+          "Snapper",
+          "Squid",
+          "Legendary Scale"
+        ]
+      ],
+      "map": ""
+    },
+    {
+      "id": "spot-1",
+      "name": "Selphia: Dragon Lake",
+      "region": "Selphia",
+      "seasons": [
+        [
+          "Char",
+          "Cherry Salmon",
+          "Crucian Carp",
+          "Gibelio",
+          "Girella",
+          "Lamp Squid",
+          "Lobster",
+          "Mackerel",
+          "Masu Trout",
+          "Needlefish",
+          "Rainbow Trout",
+          "Sardine",
+          "Skipjack",
+          "Snapper",
+          "Squid",
+          "Throbby Snapper",
+          "Turbot",
+          "Legendary Scale"
+        ],
+        [
+          "Char",
+          "Cherry Salmon",
+          "Crucian Carp",
+          "Girella",
+          "Lamp Squid",
+          "Masu Trout",
+          "Needlefish",
+          "Rainbow Trout",
+          "Sardine",
+          "Skipjack",
+          "Snapper",
+          "Squid",
+          "Taimen",
+          "Throbby Snapper",
+          "Turbot",
+          "Pike",
+          "Shrimp"
+        ],
+        [
+          "Char",
+          "Crucian Carp",
+          "Glitter Snapper",
+          "Girella",
+          "Lamp Squid",
+          "Pike",
+          "Rainbow Trout",
+          "Sardine",
+          "Salmon",
+          "Shrimp",
+          "Squid"
+        ],
+        [
+          "Cherry Salmon",
+          "Chub",
+          "Flounder",
+          "Gibelio",
+          "Girella",
+          "Glitter Snapper",
+          "Lamp Squid",
+          "Lobster",
+          "Mackerel",
+          "Needlefish",
+          "Pond Smelt",
+          "Sardine",
+          "Snapper",
+          "Squid",
+          "Throbby Snapper",
+          "Tuna",
+          "Yellowtail"
+        ]
+      ],
+      "map": ""
+    },
+    {
+      "id": "spot-2",
+      "name": "Selphia: Housing Area",
+      "region": "Selphia",
+      "seasons": [
+        [
+          "Char",
+          "Cherry Salmon",
+          "Crucian Carp",
+          "Girella",
+          "Glitter Snapper",
+          "Mackerel",
+          "Masu Trout",
+          "Needlefish",
+          "Rainbow Trout",
+          "Sardine",
+          "Snapper",
+          "Squid",
+          "Throbby Snapper"
+        ],
+        [
+          "Char",
+          "Chub",
+          "Crucian Carp",
+          "Girella",
+          "Lobster",
+          "Mackerel",
+          "Pike",
+          "Rainbow Trout",
+          "Sardine",
+          "Shrimp",
+          "Squid",
+          "Throbby Snapper",
+          "Turbot"
+        ],
+        ["Gibelio", "Girella", "Pike", "Mackerel"],
+        [
+          "Blowfish",
+          "Girella",
+          "Lobster",
+          "Mackerel",
+          "Needlefish",
+          "Pike",
+          "Salmon",
+          "Sardine",
+          "Squid",
+          "Yellowtail"
+        ]
+      ],
+      "map": ""
+    },
+    {
+      "id": "spot-3",
+      "name": "Selphia: Melody Street",
+      "region": "Selphia",
+      "seasons": [
+        [
+          "Char",
+          "Chub",
+          "Cherry Salmon",
+          "Crucian Carp",
+          "Gibelio",
+          "Girella",
+          "Mackerel",
+          "Masu Trout",
+          "Rainbow Trout",
+          "Sardine",
+          "Skipjack",
+          "Squid",
+          "Taimen"
+        ],
+        [
+          "Char",
+          "Chub",
+          "Crucian Carp",
+          "Girella",
+          "Lobster",
+          "Pike",
+          "Sardine",
+          "Shrimp",
+          "Taimen",
+          "Tuna",
+          "Turbot",
+          "Yellowtail"
+        ],
+        ["Chub", "Mackerel", "Pike", "Salmon", "Sardine", "Skipjack"],
+        [
+          "Cherry Salmon",
+          "Chub",
+          "Girella",
+          "Mackerel",
+          "Needlefish",
+          "Pond Smelt",
+          "Squid",
+          "Tuna"
+        ]
+      ],
+      "map": ""
+    },
+    {
+      "id": "spot-4",
+      "name": "Summer Spring",
+      "region": "Selphia Plains",
+      "catches": [
+        "Char",
+        "Chub",
+        "Crucian Carp",
+        "Gibelio",
+        "Girella",
+        "Glitter Snapper",
+        "Lamp Squid",
+        "Lobster",
+        "Mackerel",
+        "Pike",
+        "Rainbow Trout",
+        "Sardine",
+        "Shrimp",
+        "Taimen",
+        "Throbby Snapper",
+        "Tuna",
+        "Turbot",
+        "Yellowtail"
+      ],
+      "map": "F3"
+    },
+    {
+      "id": "spot-5",
+      "name": "Keeno Lake",
+      "region": "Selphia Plains",
+      "catches": [
+        "Char",
+        "Chub",
+        "Crucian Carp",
+        "Girella",
+        "Lamp Squid",
+        "Lobster",
+        "Mackerel",
+        "Pike",
+        "Rainbow Trout",
+        "Salmon",
+        "Sardine",
+        "Shrimp",
+        "Sunsquid",
+        "Taimen",
+        "Throbby Snapper",
+        "Tuna",
+        "Turbot",
+        "Yellowtail",
+        "Dragon Fin"
+      ],
+      "map": "E1"
+    },
+    {
+      "id": "spot-6",
+      "name": "Selphia Plains West (lily pad area)",
+      "region": "Selphia Plains",
+      "catches": [
+        "Crucian Carp",
+        "Gibelio",
+        "Girella",
+        "Mackerel",
+        "Pike",
+        "Rainbow Trout",
+        "Shrimp",
+        "Tuna",
+        "Turbot"
+      ],
+      "map": "F8"
+    },
+    {
+      "id": "spot-7",
+      "name": "Selphia Plains West (lily pad area 2)",
+      "region": "Selphia Plains",
+      "catches": [
+        "Crucian Carp",
+        "Girella",
+        "Mackerel",
+        "Pike",
+        "Rainbow Trout",
+        "Sardine",
+        "Shrimp",
+        "Turbot",
+        "Yellowtail"
+      ],
+      "map": "G12"
+    },
+    {
+      "id": "spot-8",
+      "name": "Yokmir Forest (waterfall)",
+      "region": "Selphia Plains",
+      "catches": [
+        "Blowfish",
+        "Char",
+        "Cherry Salmon",
+        "Chub",
+        "Crucian Carp",
+        "Gibelio",
+        "Mackerel",
+        "Rainbow Trout",
+        "Taimen",
+        "Round Stone"
+      ],
+      "map": "3"
+    },
+    {
+      "id": "spot-9",
+      "name": "Yokmir Forest (lily pad area)",
+      "region": "Selphia Plains",
+      "catches": [
+        "Char",
+        "Chub",
+        "Crucian Carp",
+        "Flounder",
+        "Gibelio",
+        "Girella",
+        "Mackerel",
+        "Rainbow Trout",
+        "Sardine",
+        "Turbot"
+      ],
+      "map": "5"
+    },
+    {
+      "id": "spot-10",
+      "name": "Water Ruins (Right Wing)",
+      "region": "Selphia Plains",
+      "catches": [
+        "Needlefish",
+        "Shrimp",
+        "Squid",
+        "Masu Trout",
+        "Rainbow Trout",
+        "Cherry Salmon",
+        "Char",
+        "Pike"
+      ],
+      "map": "C7"
+    },
+    {
+      "id": "spot-11",
+      "name": "Water Ruins (Left Wing / Chimera Spot)",
+      "region": "Selphia Plains",
+      "catches": [
+        "Snapper",
+        "Throbby Snapper",
+        "Girella",
+        "Pike",
+        "Mackerel",
+        "Cherry Salmon",
+        "Masu Trout",
+        "Crucian Carp",
+        "Pond Smelt"
+      ],
+      "map": "C1"
+    },
+    {
+      "id": "spot-12",
+      "name": "Spring Spring",
+      "region": "Sercerezo Hill",
+      "catches": [
+        "Cherry Salmon",
+        "Crucian Carp",
+        "Fall Flounder",
+        "Gibelio",
+        "Girella",
+        "Lobster",
+        "Masu Trout",
+        "Needlefish",
+        "Rainbow Trout",
+        "Sardine",
+        "Snapper",
+        "Squid",
+        "Sunsquid",
+        "Taimen",
+        "Dragon Fin",
+        "Legendary Scale"
+      ],
+      "map": "A1"
+    },
+    {
+      "id": "spot-13",
+      "name": "Sercerezo Lake",
+      "region": "Sercerezo Hill",
+      "catches": [
+        "Char",
+        "Cherry Salmon",
+        "Crucian Carp",
+        "Girella",
+        "Mackerel",
+        "Masu Trout",
+        "Sardine",
+        "Squid",
+        "Legendary Scale"
+      ],
+      "map": "D1"
+    },
+    {
+      "id": "spot-14",
+      "name": "Sercerezo Hill (lily pad area)",
+      "region": "Sercerezo Hill",
+      "catches": [
+        "Cherry Salmon",
+        "Crucian Carp",
+        "Lamp Squid",
+        "Lobster",
+        "Mackerel",
+        "Masu Trout",
+        "Needlefish",
+        "Skipjack",
+        "Squid",
+        "Dragon Fin"
+      ],
+      "map": "D4"
+    },
+    {
+      "id": "spot-15",
+      "name": "Sercerezo Hill (lily pad area 2)",
+      "region": "Sercerezo Hill",
+      "catches": [
+        "Cherry Salmon",
+        "Crucian Carp",
+        "Gibelio",
+        "Girella",
+        "Mackerel",
+        "Masu Trout",
+        "Rainbow Trout",
+        "Squid"
+      ],
+      "map": "D5"
+    },
+    {
+      "id": "spot-16",
+      "name": "Sercerezo Hill (sand pond)",
+      "region": "Sercerezo Hill",
+      "catches": ["Sand Flounder", "Rockfish"],
+      "map": "B5"
+    },
+    {
+      "id": "spot-17",
+      "name": "Idra Cave (1st floor)",
+      "region": "Sercerezo Hill",
+      "catches": [
+        "Char",
+        "Cherry Salmon",
+        "Chub",
+        "Crucian Carp",
+        "Gibelio",
+        "Girella",
+        "Lamp Squid",
+        "Lobster",
+        "Mackerel",
+        "Masu Trout",
+        "Needlefish",
+        "Rainbow Trout",
+        "Sardine",
+        "Snapper",
+        "Throbby Snapper",
+        "Squid",
+        "Sunsquid",
+        "Taimen",
+        "Turbot",
+        "Legendary Scale"
+      ],
+      "map": "D1"
+    },
+    {
+      "id": "spot-18",
+      "name": "Idra Cave B1",
+      "region": "Sercerezo Hill",
+      "catches": [
+        "Chub",
+        "Crucian Carp",
+        "Lamp Squid",
+        "Lobster",
+        "Mackerel",
+        "Sardine",
+        "Shrimp",
+        "Snapper"
+      ],
+      "map": "A6"
+    },
+    {
+      "id": "spot-19",
+      "name": "Idra Cave B2",
+      "region": "Sercerezo Hill",
+      "catches": [
+        "Char",
+        "Crucian Carp",
+        "Lamp Squid",
+        "Shrimp",
+        "Snapper",
+        "Squid",
+        "Sunsquid",
+        "Taimen"
+      ],
+      "map": "E3"
+    },
+    {
+      "id": "spot-20",
+      "name": "Autumn Spring",
+      "region": "Autumn Road / Silver Arch",
+      "catches": [
+        "Chub",
+        "Crucian Carp",
+        "Fall Flounder",
+        "Gibelio",
+        "Girella",
+        "Glitter Snapper",
+        "Lamp Squid",
+        "Mackerel",
+        "Pike",
+        "Salmon",
+        "Sardine",
+        "Skipjack",
+        "Snapper",
+        "Squid",
+        "Sunsquid",
+        "Taimen",
+        "Throbby Snapper",
+        "Tuna",
+        "Turbot",
+        "Dragon Fin"
+      ],
+      "map": "E4"
+    },
+    {
+      "id": "spot-21",
+      "name": "Autumn River",
+      "region": "Autumn Road / Silver Arch",
+      "catches": [
+        "Chub",
+        "Fall Flounder",
+        "Gibelio",
+        "Girella",
+        "Lamp Squid",
+        "Mackerel",
+        "Pike",
+        "Salmon",
+        "Sardine",
+        "Skipjack",
+        "Snapper",
+        "Squid",
+        "Throbby Snapper",
+        "Turbot"
+      ],
+      "map": "H2"
+    },
+    {
+      "id": "spot-22",
+      "name": "Autumn Road (lily pad area)",
+      "region": "Autumn Road / Silver Arch",
+      "catches": [
+        "Chub",
+        "Crucian Carp",
+        "Mackerel",
+        "Pike",
+        "Skipjack",
+        "Taimen",
+        "Turbot"
+      ],
+      "map": "I4"
+    },
+    {
+      "id": "spot-23",
+      "name": "Autumn Road (lily pad area 2)",
+      "region": "Autumn Road / Silver Arch",
+      "catches": [
+        "Gibelio",
+        "Girella",
+        "Mackerel",
+        "Pike",
+        "Salmon",
+        "Sardine",
+        "Skipjack",
+        "Tuna",
+        "Turbot"
+      ],
+      "map": "J2"
+    },
+    {
+      "id": "spot-24",
+      "name": "Winter Spring",
+      "region": "Autumn Road / Silver Arch",
+      "catches": [
+        "Blowfish",
+        "Cherry Salmon",
+        "Chub",
+        "Fall Flounder",
+        "Flounder",
+        "Gibelio",
+        "Girella",
+        "Lobster",
+        "Mackerel",
+        "Needlefish",
+        "Pond Smelt",
+        "Sardine",
+        "Squid",
+        "Sunsquid",
+        "Yellowtail"
+      ],
+      "map": "F2"
+    },
+    {
+      "id": "spot-25",
+      "name": "Silver Lake",
+      "region": "Autumn Road / Silver Arch",
+      "catches": [
+        "Blowfish",
+        "Cherry Salmon",
+        "Chub",
+        "Fall Flounder",
+        "Gibelio",
+        "Girella",
+        "Lobster",
+        "Mackerel",
+        "Needlefish",
+        "Pond Smelt",
+        "Sardine",
+        "Squid",
+        "Sunsquid",
+        "Yellowtail"
+      ],
+      "map": "H1"
+    },
+    {
+      "id": "spot-26",
+      "name": "Silver Lake (lily pad area)",
+      "region": "Autumn Road / Silver Arch",
+      "catches": [
+        "Cherry Salmon",
+        "Chub",
+        "Fall Flounder",
+        "Flounder",
+        "Girella",
+        "Mackerel",
+        "Pond Smelt",
+        "Sardine",
+        "Squid",
+        "Yellowtail"
+      ],
+      "map": "F1"
+    },
+    {
+      "id": "spot-27",
+      "name": "Silver Lake (lily pad area 2)",
+      "region": "Autumn Road / Silver Arch",
+      "catches": [
+        "Cherry Salmon",
+        "Girella",
+        "Lobster",
+        "Mackerel",
+        "Needlefish",
+        "Pond Smelt",
+        "Sardine",
+        "Snapper",
+        "Squid",
+        "Throbby Snapper"
+      ],
+      "map": "G1"
+    },
+    {
+      "id": "spot-28",
+      "name": "Maya Road",
+      "region": "Autumn Road / Silver Arch",
+      "catches": [
+        "Blowfish",
+        "Char",
+        "Cherry Salmon",
+        "Chub",
+        "Crucian Carp",
+        "Fall Flounder",
+        "Flounder",
+        "Girella",
+        "Lamp Squid",
+        "Lobster",
+        "Mackerel",
+        "Masu Trout",
+        "Needlefish",
+        "Pike",
+        "Pond Smelt",
+        "Rainbow Trout",
+        "Salmon",
+        "Sardine",
+        "Shrimp",
+        "Skipjack",
+        "Snapper",
+        "Squid",
+        "Sunsquid",
+        "Taimen",
+        "Tuna",
+        "Turbot",
+        "Yellowtail",
+        "Throbby Snapper",
+        "Legendary Scale"
+      ],
+      "map": "B7"
+    },
+    {
+      "id": "spot-29",
+      "name": "Sechs Territory",
+      "region": "Autumn Road / Silver Arch",
+      "catches": [
+        "Blowfish",
+        "Char",
+        "Cherry Salmon",
+        "Chub",
+        "Flounder",
+        "Gibelio",
+        "Girella",
+        "Mackerel",
+        "Needlefish",
+        "Pond Smelt",
+        "Rainbow Trout",
+        "Sardine",
+        "Skipjack",
+        "Squid",
+        "Sunsquid",
+        "Taimen",
+        "Tuna",
+        "Turbot"
+      ],
+      "map": "C3"
+    }
+  ],
+  "rates": {
+    "ns": {
+      "Masu Trout": [
+        597.0, 400.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        500.0, 100.0, 0.0
+      ],
+      "Squid": [
+        345.0, 300.0, 100.0, 100.0, 100.0, 100.0, 380.0, 350.0, 0.0, 500.0,
+        10.0, 0.0, 0.0, 300.0, 100.0, 300.0
+      ],
+      "Taimen": [
+        5.0, 8.0, 7.0, 12.0, 5.0, 9.0, 0.0, 0.0, 0.0, 0.0, 0.0, 6.0, 0.0, 4.0,
+        2.0, 30.0
+      ],
+      "Sardine": [
+        70.0, 70.0, 200.0, 200.0, 50.0, 50.0, 190.0, 190.0, 0.0, 10.0, 20.0,
+        0.0, 100.0, 200.0, 100.0, 100.0
+      ],
+      "Char": [
+        60.0, 60.0, 190.0, 190.0, 0.0, 0.0, 0.0, 0.0, 0.0, 10.0, 10.0, 180.0,
+        100.0, 150.0, 100.0, 100.0
+      ],
+      "Chub": [
+        48.0, 48.0, 70.0, 70.0, 165.0, 165.0, 65.0, 65.0, 0.0, 10.0, 10.0,
+        150.0, 100.0, 100.0, 100.0, 100.0
+      ],
+      "Glitter Snapper": [
+        4.0, 6.0, 2.0, 2.0, 4.0, 8.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 4.0,
+        2.0, 1.0
+      ],
+      "Skipjack": [
+        40.0, 40.0, 5.0, 5.0, 50.0, 50.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 100.0,
+        100.0, 100.0, 100.0
+      ],
+      "Turbot": [
+        52.0, 52.0, 80.0, 80.0, 175.0, 175.0, 0.0, 0.0, 0.0, 10.0, 10.0, 0.0,
+        100.0, 100.0, 100.0, 100.0
+      ],
+      "Gibelio": [
+        58.0, 58.0, 20.0, 20.0, 190.0, 190.0, 30.0, 30.0, 0.0, 0.0, 0.0, 180.0,
+        100.0, 150.0, 100.0, 100.0
+      ],
+      "Salmon": [
+        0.0, 0.0, 0.0, 0.0, 210.0, 210.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        200.0, 100.0, 0.0
+      ],
+      "Mackerel": [
+        175.0, 175.0, 200.0, 200.0, 410.0, 400.0, 200.0, 200.0, 0.0, 0.0, 20.0,
+        0.0, 100.0, 200.0, 100.0, 100.0
+      ],
+      "Needlefish": [
+        190.0, 190.0, 0.0, 0.0, 0.0, 0.0, 220.0, 220.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        300.0, 100.0, 220.0
+      ],
+      "Pike": [
+        0.0, 0.0, 560.0, 400.0, 622.0, 400.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        500.0, 100.0, 0.0
+      ],
+      "Sunsquid": [
+        6.0, 10.0, 2.0, 2.0, 1.0, 1.0, 5.0, 10.0, 0.0, 10.0, 0.0, 0.0, 0.0, 4.0,
+        4.0, 1.0
+      ],
+      "Shrimp": [
+        0.0, 0.0, 200.0, 200.0, 0.0, 0.0, 0.0, 0.0, 0.0, 10.0, 999.0, 0.0, 0.0,
+        200.0, 100.0, 0.0
+      ],
+      "Snapper": [
+        25.0, 30.0, 10.0, 10.0, 20.0, 20.0, 5.0, 5.0, 0.0, 10.0, 10.0, 0.0, 0.0,
+        10.0, 30.0, 0.0
+      ],
+      "Throbby Snapper": [
+        20.0, 25.0, 10.0, 10.0, 13.0, 15.0, 5.0, 5.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        10.0, 10.0, 0.0
+      ],
+      "Rainbow Trout": [
+        450.0, 450.0, 600.0, 600.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1500.0,
+        1000.0, 1000.0, 1000.0, 1000.0
+      ],
+      "Flounder": [
+        5.0, 5.0, 0.0, 0.0, 0.0, 0.0, 50.0, 50.0, 0.0, 0.0, 0.0, 0.0, 100.0,
+        100.0, 100.0, 100.0
+      ],
+      "Blowfish": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 160.0, 200.0, 0.0, 0.0, 0.0, 100.0, 0.0,
+        50.0, 100.0, 500.0
+      ],
+      "Yellowtail": [
+        0.0, 0.0, 5.0, 5.0, 5.0, 5.0, 25.0, 30.0, 0.0, 0.0, 0.0, 0.0, 0.0, 5.0,
+        10.0, 0.0
+      ],
+      "Crucian Carp": [
+        185.0, 185.0, 420.0, 350.0, 10.0, 10.0, 0.0, 0.0, 0.0, 30.0, 30.0,
+        200.0, 0.0, 300.0, 100.0, 0.0
+      ],
+      "Tuna": [
+        0.0, 0.0, 10.0, 18.0, 7.0, 10.0, 8.0, 15.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        5.0, 4.0, 1.0
+      ],
+      "Girella": [
+        180.0, 180.0, 360.0, 300.0, 500.0, 400.0, 210.0, 210.0, 0.0, 0.0, 0.0,
+        0.0, 100.0, 300.0, 100.0, 100.0
+      ],
+      "Fall Flounder": [
+        0.0, 0.0, 0.0, 0.0, 15.0, 16.0, 5.0, 5.0, 0.0, 0.0, 0.0, 0.0, 0.0, 10.0,
+        20.0, 0.0
+      ],
+      "Cherry Salmon": [
+        400.0, 350.0, 0.0, 0.0, 0.0, 0.0, 453.0, 400.0, 0.0, 0.0, 0.0, 300.0,
+        0.0, 500.0, 100.0, 300.0
+      ],
+      "Lamp Squid": [
+        200.0, 250.0, 100.0, 100.0, 180.0, 180.0, 50.0, 50.0, 0.0, 500.0, 0.0,
+        0.0, 0.0, 100.0, 200.0, 0.0
+      ],
+      "Lobster": [
+        38.0, 45.0, 40.0, 40.0, 0.0, 0.0, 40.0, 40.0, 0.0, 0.0, 90.0, 0.0, 0.0,
+        10.0, 30.0, 0.0
+      ],
+      "Pond Smelt": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 640.0, 500.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        500.0, 100.0, 400.0
+      ],
+      "Sand Flounder": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1150.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        0.0, 0.0
+      ],
+      "Rockfish": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 59.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        0.0, 0.0
+      ],
+      "Can": [
+        2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0,
+        2.0, 5.0
+      ],
+      "Boot": [
+        2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0,
+        2.0, 5.0
+      ],
+      "Rare Can": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 4.0, 4.0, 0.0, 2.0, 2.0,
+        5.0, 50.0
+      ],
+      "Legendary Scale": [
+        4.0, 8.0, 4.0, 8.0, 4.0, 8.0, 9.0, 9.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        25.0, 0.0
+      ],
+      "Dragon Fin": [
+        1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        0.0, 0.0
+      ],
+      "Round Stone": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 90.0, 0.0, 0.0,
+        0.0, 0.0
+      ]
+    },
+    "3ds": {
+      "Masu Trout": [
+        597.0, 400.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        500.0, 100.0, 0.0
+      ],
+      "Squid": [
+        345.0, 300.0, 100.0, 100.0, 100.0, 100.0, 380.0, 350.0, 0.0, 1020.0,
+        10.0, 0.0, 0.0, 300.0, 100.0, 300.0
+      ],
+      "Taimen": [
+        5.0, 8.0, 7.0, 12.0, 5.0, 9.0, 0.0, 0.0, 0.0, 0.0, 0.0, 6.0, 0.0, 4.0,
+        2.0, 30.0
+      ],
+      "Sardine": [
+        70.0, 70.0, 200.0, 200.0, 50.0, 50.0, 190.0, 190.0, 0.0, 10.0, 20.0,
+        0.0, 100.0, 200.0, 100.0, 100.0
+      ],
+      "Char": [
+        60.0, 60.0, 190.0, 190.0, 0.0, 0.0, 0.0, 0.0, 0.0, 10.0, 10.0, 180.0,
+        100.0, 150.0, 100.0, 100.0
+      ],
+      "Chub": [
+        48.0, 48.0, 70.0, 70.0, 165.0, 165.0, 65.0, 65.0, 0.0, 10.0, 10.0,
+        150.0, 100.0, 100.0, 100.0, 100.0
+      ],
+      "Glitter Snapper": [
+        4.0, 6.0, 2.0, 2.0, 4.0, 8.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 4.0,
+        2.0, 1.0
+      ],
+      "Skipjack": [
+        40.0, 40.0, 5.0, 5.0, 50.0, 50.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 100.0,
+        100.0, 100.0, 100.0
+      ],
+      "Turbot": [
+        52.0, 52.0, 80.0, 80.0, 175.0, 175.0, 0.0, 0.0, 0.0, 10.0, 10.0, 0.0,
+        100.0, 100.0, 100.0, 100.0
+      ],
+      "Gibelio": [
+        58.0, 58.0, 20.0, 20.0, 190.0, 190.0, 30.0, 30.0, 0.0, 0.0, 0.0, 180.0,
+        100.0, 150.0, 100.0, 100.0
+      ],
+      "Salmon": [
+        0.0, 0.0, 0.0, 0.0, 210.0, 210.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        200.0, 100.0, 0.0
+      ],
+      "Mackerel": [
+        175.0, 175.0, 200.0, 200.0, 410.0, 400.0, 200.0, 200.0, 0.0, 0.0, 20.0,
+        0.0, 100.0, 200.0, 100.0, 100.0
+      ],
+      "Needlefish": [
+        190.0, 190.0, 0.0, 0.0, 0.0, 0.0, 220.0, 220.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        300.0, 100.0, 220.0
+      ],
+      "Pike": [
+        0.0, 0.0, 560.0, 400.0, 622.0, 400.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        500.0, 100.0, 0.0
+      ],
+      "Sunsquid": [
+        6.0, 10.0, 2.0, 2.0, 1.0, 1.0, 5.0, 10.0, 0.0, 10.0, 0.0, 0.0, 0.0, 4.0,
+        4.0, 1.0
+      ],
+      "Shrimp": [
+        0.0, 0.0, 200.0, 200.0, 0.0, 0.0, 0.0, 0.0, 0.0, 10.0, 999.0, 0.0, 0.0,
+        200.0, 100.0, 0.0
+      ],
+      "Snapper": [
+        25.0, 30.0, 10.0, 10.0, 20.0, 20.0, 5.0, 5.0, 0.0, 10.0, 10.0, 0.0, 0.0,
+        10.0, 30.0, 0.0
+      ],
+      "Throbby Snapper": [
+        20.0, 25.0, 10.0, 10.0, 13.0, 15.0, 5.0, 5.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        10.0, 10.0, 0.0
+      ],
+      "Rainbow Trout": [
+        45.0, 45.0, 60.0, 60.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 150.0, 100.0,
+        100.0, 100.0, 100.0
+      ],
+      "Flounder": [
+        5.0, 5.0, 0.0, 0.0, 0.0, 0.0, 50.0, 50.0, 0.0, 0.0, 0.0, 0.0, 100.0,
+        100.0, 100.0, 100.0
+      ],
+      "Blowfish": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 16.0, 20.0, 0.0, 0.0, 0.0, 10.0, 0.0, 5.0,
+        10.0, 50.0
+      ],
+      "Yellowtail": [
+        0.0, 0.0, 5.0, 5.0, 5.0, 5.0, 25.0, 30.0, 0.0, 0.0, 0.0, 0.0, 0.0, 5.0,
+        10.0, 0.0
+      ],
+      "Crucian Carp": [
+        185.0, 185.0, 420.0, 350.0, 10.0, 10.0, 0.0, 0.0, 0.0, 30.0, 30.0,
+        200.0, 0.0, 300.0, 100.0, 0.0
+      ],
+      "Tuna": [
+        0.0, 0.0, 10.0, 18.0, 7.0, 10.0, 8.0, 15.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        5.0, 4.0, 1.0
+      ],
+      "Girella": [
+        180.0, 180.0, 360.0, 300.0, 500.0, 400.0, 210.0, 210.0, 0.0, 0.0, 0.0,
+        0.0, 100.0, 300.0, 100.0, 100.0
+      ],
+      "Fall Flounder": [
+        0.0, 0.0, 0.0, 0.0, 15.0, 16.0, 5.0, 5.0, 0.0, 0.0, 0.0, 0.0, 0.0, 10.0,
+        20.0, 0.0
+      ],
+      "Cherry Salmon": [
+        400.0, 350.0, 0.0, 0.0, 0.0, 0.0, 453.0, 400.0, 0.0, 0.0, 0.0, 300.0,
+        0.0, 500.0, 100.0, 300.0
+      ],
+      "Lamp Squid": [
+        20.0, 25.0, 10.0, 10.0, 18.0, 18.0, 5.0, 5.0, 0.0, 69.0, 0.0, 0.0, 0.0,
+        10.0, 20.0, 0.0
+      ],
+      "Lobster": [
+        38.0, 45.0, 40.0, 40.0, 0.0, 0.0, 40.0, 40.0, 0.0, 0.0, 90.0, 0.0, 0.0,
+        10.0, 30.0, 0.0
+      ],
+      "Pond Smelt": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 640.0, 500.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        500.0, 100.0, 400.0
+      ],
+      "Sand Flounder": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1150.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        0.0, 0.0
+      ],
+      "Rockfish": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 59.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        0.0, 0.0
+      ],
+      "Can": [
+        2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0,
+        2.0, 5.0
+      ],
+      "Boot": [
+        2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0,
+        2.0, 5.0
+      ],
+      "Rare Can": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 4.0, 4.0, 0.0, 2.0, 2.0,
+        5.0, 50.0
+      ],
+      "Legendary Scale": [
+        4.0, 8.0, 4.0, 8.0, 4.0, 8.0, 9.0, 9.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        25.0, 0.0
+      ],
+      "Dragon Fin": [
+        1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        0.0, 0.0
+      ],
+      "Round Stone": [
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 90.0, 0.0, 0.0,
+        0.0, 0.0
+      ]
+    }
+  }
+}

@@ -403,6 +403,58 @@ try {
       "!document.querySelector('#craft-rarity-mode') && document.querySelector('#craft-result .craft-bonus-summary').textContent.includes('150 / 150') && document.querySelector('#max-target').value==='ATK'",
     );
   }
+  for (const selected of ["de", "en"]) {
+    await viewport(1440);
+    await language(selected);
+    await click('.nav[data-tab="fishing"]');
+    await evaluate(
+      "document.querySelector('#fish-profile').value='all';document.querySelector('#fish-profile').dispatchEvent(new Event('change',{bubbles:true}))",
+    );
+    await check(
+      `${selected} fishing lists 38 pictured catches`,
+      "document.querySelectorAll('.fishing-card').length===38 && document.querySelectorAll('.fishing-item img').length===38 && !document.querySelector('#guide').textContent.includes('undefined')",
+    );
+    await evaluate(
+      "document.querySelector('#fish-profile').value='11';document.querySelector('#fish-profile').dispatchEvent(new Event('change',{bubbles:true}))",
+    );
+    await check(
+      `${selected} fishing profile displays model shares`,
+      "document.querySelector('.fishing-rate').textContent.includes('%') && location.search.includes('fish-profile=11')",
+    );
+    await evaluate(
+      "document.querySelector('#fish-query').focus();document.querySelector('#fish-query').value='Round Stone';document.querySelector('#fish-query').dispatchEvent(new Event('input',{bubbles:true}))",
+    );
+    await check(
+      `${selected} fishing search retains focus and finds waterfall stone`,
+      "document.querySelectorAll('.fishing-card').length===1 && document.activeElement.id==='fish-query' && document.querySelector('.fishing-spots').textContent.includes('Yokmir')",
+    );
+    await click(".fishing-item");
+    await check(
+      `${selected} fishing item opens existing details`,
+      "document.querySelector('#detail').open",
+    );
+    await click(".close");
+    await evaluate(
+      "document.querySelector('#fish-query').value='';document.querySelector('#fish-query').dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('.fishing-spots').open=true",
+    );
+    for (const width of [320, 390, 768, 820, 1440]) {
+      await viewport(width);
+      await check(
+        `${selected} fishing responsive at ${width}px`,
+        "document.documentElement.scrollWidth<=innerWidth && [...document.querySelectorAll('.fishing-controls select, .fishing-card')].every(e=>e.getBoundingClientRect().right<=innerWidth)",
+      );
+      if (selected === "de" && [390, 1440].includes(width))
+        await screenshot(`fishing-${width}`);
+    }
+  }
+  await navigate(
+    "?tab=fishing&lang=de&fish-profile=16&fish-version=3ds&fish-sort=frequency&fish-query=Masu",
+    "document.querySelector('#fish-profile')?.value==='16'",
+  );
+  await check(
+    "fishing shared filters survive reload",
+    "document.querySelector('#fish-version').value==='3ds' && document.querySelector('#fish-sort').value==='frequency' && document.querySelector('#fish-query').value==='Masu' && document.querySelectorAll('.fishing-card').length===1",
+  );
   await send("Network.setBlockedURLs", { urls: ["*data.json*"] });
   await navigate(
     "?lang=en",

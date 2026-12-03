@@ -20,6 +20,13 @@ beim Sprachwechsel erhalten; die Suche versteht Begriffe aus beiden Sprachen.
 
 ## Was bietet das Archiv?
 
+- **Angeln:** 32 Fischarten und sechs weitere Fänge mit Bildern, Itemdetails und
+  30 im Wiki gelisteten Angelstellen. Suche und Filter für Angelstelle, Selphias
+  Jahreszeit, Fangart und Gewässerprofil. Häufigkeiten aus dem Wiki und getrennte
+  Spieldaten für 3DS und Switch; berechnete Tabellenanteile sind ausdrücklich keine
+  garantierten Fangprozente. Filter lassen sich als Link teilen: `?tab=fishing`.
+  Quellen: [Fishing (RF4)](<https://therunefactory.fandom.com/wiki/Fishing_(RF4)>)
+  und [Omnigamers RF4-Spieldaten](https://docs.google.com/spreadsheets/d/1UPdNZGUyHLMOTYWqz5KJYCnR0ZnsMENifPi4UAVZeV8/edit).
 - **Item-Datenbank:** deutsche oder englische Namen, Bilder, Preise, Attribute und
   Verwendung in Rezepten. Deutsche Fanübersetzungen sind mit **DE*** gekennzeichnet;
   der englische Originalname bleibt zum Nachschlagen sichtbar.
