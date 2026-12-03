@@ -221,6 +221,26 @@ export function simulateCrafting(context, value) {
   )
     warnings.add("missing-base");
   const selected = plan.materials.filter((slot) => slot.itemId);
+  if (
+    equipment &&
+    recipe.station === "Schmiede" &&
+    selected.some((slot) => context.byId.get(slot.itemId)?.name === "Light Ore")
+  )
+    warnings.add("weapon-override");
+  if (
+    equipment &&
+    canonicalCategory(recipe.category) === "Stäbe" &&
+    plan.upgrades.some((slot) => slot.itemId)
+  )
+    warnings.add("staff-charges");
+  if (
+    equipment &&
+    recipe.station === "Schmiede" &&
+    plan.upgrades.some(
+      (slot) => context.byId.get(slot.itemId)?.name === "Scrap Metal+",
+    )
+  )
+    warnings.add("one-damage");
   if (plan.materials.slice(0, requiredCount).some((slot) => !slot.itemId))
     warnings.add("missing-materials");
   if (equipment && (selected.length - requiredCount > 3 || requiredCount >= 4))

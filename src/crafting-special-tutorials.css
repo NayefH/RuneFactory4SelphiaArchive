@@ -1,0 +1,140 @@
+.special-tutorials {
+  margin-block: 2rem;
+  min-width: 0;
+}
+.special-scope,
+.special-caution {
+  padding: 1rem;
+  border-left: 3px solid #aa9658;
+  background: #f3f0e2;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+.special-jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-block: 1.25rem;
+}
+.special-jumps a {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #c7cbb4;
+  border-radius: 8px;
+  background: #f0f3e7;
+  font-size: 1rem;
+}
+.special-tutorial-list {
+  display: grid;
+  gap: 1rem;
+}
+.special-tutorial {
+  min-width: 0;
+  border: 1px solid #ccc9b2;
+  border-radius: 12px;
+  background: #fffdf6;
+  scroll-margin-top: 1rem;
+}
+.special-tutorial > summary {
+  cursor: pointer;
+  padding: 1.1rem 1.25rem;
+  color: #234637;
+}
+.special-tutorial > summary strong {
+  font-size: 1.3rem;
+}
+.special-phase {
+  display: block;
+  margin: 0 0 0.3rem 1rem;
+  color: #637154;
+  font-size: 1rem;
+}
+.special-content {
+  padding: 0 1.25rem 1.25rem;
+  min-width: 0;
+}
+.special-content > p:first-child {
+  margin-top: 0;
+}
+.special-content ol {
+  padding-left: 1.5rem;
+}
+.special-content li {
+  padding-left: 0.3rem;
+  margin-block: 0.8rem;
+}
+.special-materials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+.special-material {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d5cfb8;
+  border-radius: 9px;
+  background: #f2f4e9;
+  text-align: left;
+  font: inherit;
+}
+.special-material img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  flex-shrink: 0;
+  image-rendering: pixelated;
+}
+.special-material span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.special-material small {
+  display: block;
+  font-size: 1rem;
+}
+.special-load {
+  padding: 0.7rem 1rem;
+  min-height: 48px;
+  border-radius: 8px;
+  background: #315940;
+  color: #fffdf6;
+  font: inherit;
+}
+.special-load:hover {
+  background: #244431;
+}
+.special-source-details {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #d5cfb8;
+}
+.special-source-details > summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.special-source-body {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+  min-width: 0;
+}
+.special-references {
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 550px) {
+  .special-tutorial > summary {
+    padding: 1rem;
+  }
+  .special-content {
+    padding: 0 1rem 1rem;
+  }
+  .special-material {
+    width: 100%;
+  }
+  .special-source-card {
+    padding: 0.8rem;
+  }
+}

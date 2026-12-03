@@ -3,6 +3,7 @@ import { displayName, localizeText } from "./data-localization.js";
 import { escapeHtml as esc } from "./html.js";
 import { publicUrl } from "./public-url.js";
 import { recipeRequirements, planRequirements } from "./material-sources.js";
+import { acquisitionPanel } from "./recipe-acquisition.js";
 
 function itemButton(item, image = true) {
   const name = displayName(item);
@@ -31,4 +32,51 @@ export function planSupplyPanel(context, result) {
   };
   const requirements = planRequirements(context, result);
   return `<section id="craft-supplies" class="supply-panel" aria-labelledby="craft-supplies-title"><h2 id="craft-supplies-title">${t("Deine Materialien & Fundorte", "Your materials & locations")}</h2><p>${t("Alles für den aktuellen Plan auf einer Seite: Pflichtzutaten, gewählte Zusätze und Aufwertungen. Gleiche Items mit gleichem Ziellevel werden zusammengezählt.", "Everything for the current plan on one page: required ingredients, selected extras and upgrades. Identical items at the same target level are counted together.")}</p><div class="supply-cards">${requirements.map(({ item, count, level, uses: roles }) => `<article class="supply-card">${itemButton(item)}<p class="supply-quantity"><strong>${count.toLocaleString(locale())} ×</strong> · ${t("Ziel-Itemlevel", "Target item level")} ${level} · ${[...roles].map((role) => uses[role]).join(" / ")}</p>${sourcesForItem(context, item)}</article>`).join("")}</div>${result.warnings.includes("missing-materials") ? `<p class="supply-missing">${t("Noch nicht alle Pflichtzutaten sind gewählt. Vervollständige zuerst die Materialplätze oben.", "Some required ingredients are not selected yet. Complete the ingredient slots above.")}</p>` : ""}${sourceNote()}</section>`;
+}
+
+/** Expanded on demand by the special tutorials, including recipes for crafted materials. */
+export function tutorialMaterialSources(context, names) {
+  const extraLocations = {
+    "Glitta Augite": [
+      t("Beim Fällen von Shining Trees.", "From chopping Shining Trees."),
+      "Glitta_Augite",
+    ],
+    "Light Ore": [
+      t(
+        "Laut Itemartikel an Erzen bei hohem Mining-Level; keine feste Fundquote angegeben.",
+        "According to the item article, from ores at high mining skill; no fixed rate is specified.",
+      ),
+      "Light_Ore",
+    ],
+    "Object X": [
+      t(
+        "Fehlgeschlagene Medizinmischung am Chemie-Set.",
+        "Failed medicine mixing at the chemistry set.",
+      ),
+      "Object_X",
+    ],
+    "Scrap Metal+": [
+      t(
+        "Seltener Ausgang fehlgeschlagenen Schmiedens oder Craftings.",
+        "A rare result of failed forging or crafting.",
+      ),
+      "Scrap_Metal%2B",
+    ],
+    "Rare Can": [
+      t(
+        "Beim Angeln. Angelstellen und versionierte Gewässerprofile stehen im Bereich Angeln.",
+        "From fishing. Fishing spots and versioned water profiles are listed in the Fishing section.",
+      ),
+      "Fishing_(RF4)",
+    ],
+  };
+  return [...new Set(names)]
+    .map((name) => {
+      const item = context.byName.get(name);
+      if (!item) return "";
+      const recipes = context.recipes.filter((recipe) => recipe.name === name);
+      const extra = extraLocations[name];
+      return `<article class="supply-card special-source-card">${itemButton(item)}${extra ? `<p><a href="https://therunefactory.fandom.com/wiki/${extra[1]}#Rune_Factory_4" target="_blank" rel="noreferrer">${t("RF4-Quelle", "RF4 source")}</a></p>` : ""}${sourcesForItem(context, { ...item, location: item.location || extra?.[0] })}${recipes.map((recipe) => `<details class="supply-alternative"><summary>${t("Herstellen", "Craft")}: ${esc(localizeText(recipe.station))} · ${t("Rezeptlevel", "Recipe level")} ${recipe.level}</summary>${acquisitionPanel(recipe.acquisition || [], esc)}${recipeSupplyPanel(context, recipe)}</details>`).join("")}</article>`;
+    })
+    .join("");
 }

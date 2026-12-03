@@ -14,6 +14,12 @@ import {
   readFishingFilters,
 } from "./fishing.js";
 import "./crafting.css";
+import "./crafting-special-tutorials.css";
+import {
+  createSpecialTutorialPlan,
+  specialTutorialSources,
+  specialTutorialPlans,
+} from "./crafting-special-tutorials.js";
 import "./material-sources.css";
 import "./crafting-max-guide.css";
 import {
@@ -307,6 +313,8 @@ function sync() {
       "#craft-basics",
       "#craft-result",
       "#craft-supplies",
+      "#craft-specials",
+      ...specialTutorialPlans.map((tutorial) => `#special-${tutorial.id}`),
     ].includes(location.hash)
       ? location.hash
       : "";
@@ -656,6 +664,20 @@ document.addEventListener("click", (e) => {
   if (!data) return;
   const target = e.target.closest("button, a[data-tab]");
   if (!target) return;
+  if (target.dataset.specialPlan) {
+    const plan = createSpecialTutorialPlan(
+      craftingContext,
+      target.dataset.specialPlan,
+    );
+    if (!plan) return;
+    craftingPlan = plan;
+    refreshCraftingPlan();
+    const supplies = $("#craft-supplies");
+    supplies.setAttribute("tabindex", "-1");
+    supplies.focus({ preventScroll: true });
+    supplies.scrollIntoView({ behavior: "smooth", block: "start" });
+    return;
+  }
   if (target.dataset.maxExample) {
     const plan = createMaxGuidePlan(craftingContext, target.dataset.maxExample);
     if (!plan) return;
@@ -895,6 +917,35 @@ document.addEventListener(
   },
   true,
 );
+document.addEventListener(
+  "toggle",
+  (event) => {
+    const details = event.target;
+    if (!craftingContext || !details.open || !details.dataset.specialSources)
+      return;
+    const body = details.querySelector(".special-source-body");
+    if (body && !body.childElementCount)
+      body.innerHTML = specialTutorialSources(
+        craftingContext,
+        details.dataset.specialSources,
+      );
+  },
+  true,
+);
+document.addEventListener("click", (event) => {
+  const link = event.target.closest(".special-jumps a");
+  if (
+    !link ||
+    event.ctrlKey ||
+    event.metaKey ||
+    event.shiftKey ||
+    event.altKey ||
+    event.button !== 0
+  )
+    return;
+  const details = document.getElementById(link.hash.slice(1));
+  if (details) details.open = true;
+});
 document.addEventListener("input", (e) => {
   if (e.target.id === "fish-query" && data) {
     fishingFilters.query = e.target.value;
@@ -1053,6 +1104,7 @@ async function init() {
     render();
     if (location.hash) {
       const anchor = document.getElementById(location.hash.slice(1));
+      if (anchor?.tagName === "DETAILS") anchor.open = true;
       if (anchor && !anchor.closest("[hidden]"))
         requestAnimationFrame(() => anchor.scrollIntoView({ block: "start" }));
     }

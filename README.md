@@ -54,6 +54,12 @@ beim Sprachwechsel erhalten; die Suche versteht Begriffe aus beiden Sprachen.
   verfügbaren Angaben zum Zähmen und zur Produktion.
 - **Boni vergleichen:** nach einzelnen Attributen wie ATK, DEF, STR oder INT
   sortieren; Ausrüstungswerte, Upgrade-Boni, Essens- und Koch-Effekte unterscheiden.
+- **Spezial-Tutorials:** acht Beispiele für kombinierte Accessoire-Fähigkeiten,
+  Reichweiten-Upgrades, Object X + Mealy Apple, Scrap Metal+, Light Ore,
+  Fiersomes Stabzauber und Loot-Farming. Mit Schritten, Materialplan-Übernahme
+  und aufklappbaren Fundorten, Dropraten und Rezepten. Herstellung, Vererbung
+  und Aufwertungen werden unterschieden; nicht berechnete Spezialeffekte sind
+  gekennzeichnet. Direktlink: `?tab=crafting#craft-specials`.
 - **Maximalwerte-Guide für Crafting und Forging:** getrennte Anleitungen für
   Ausrüstung und Waffen, mit Level-150-Ziel, Seltenheitsschwelle 200, Vererbung,
   Barrett-Kontrolle und den Grenzen von Light Ore und Spezialeffekten.

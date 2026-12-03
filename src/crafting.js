@@ -12,6 +12,7 @@ import {
 import { sharanceRecipeBadge } from "./recipe-acquisition.js";
 import { createMaxStatsGuide } from "./crafting-max-guide.js";
 import { planSupplyPanel } from "./material-sources-view.js";
+import { createSpecialCraftingTutorials } from "./crafting-special-tutorials.js";
 import {
   materialArtwork,
   materialBonusChips,
@@ -34,6 +35,18 @@ const itemImage = (item) =>
     ? `<img src="${esc(publicUrl(item.image))}" alt="" loading="lazy">`
     : `<span aria-hidden="true">⚒</span>`;
 const warningTexts = () => ({
+  "weapon-override": t(
+    "Light Ore ist als Herstellungszutat gewählt. Die Übertragung der Spenderwaffen-Grundwerte wird nicht berechnet; die angezeigten Werte sind kein Endergebnis des Overrides.",
+    "Light Ore is selected as a creation ingredient. Donor weapon base-stat transfer is not calculated; these values are not the override's final result.",
+  ),
+  "staff-charges": t(
+    "Stab-Aufladeangriffe und Aufladezeiten können sich durch Materialien ändern. Diese Zauber werden nicht berechnet; prüfe die Stufen im Spiel.",
+    "Materials may change staff charge attacks and charge times. These spells are not calculated; test the tiers in-game.",
+  ),
+  "one-damage": t(
+    "Scrap Metal+ begrenzt den tatsächlichen Waffenschaden im Kampf auf 1. Dieser Spezialeffekt ist nicht in der ATK-Anzeige berechnet.",
+    "Scrap Metal+ limits actual weapon damage in combat to 1. This special effect is not calculated in the ATK display.",
+  ),
   "armor-rarity": t(
     "Der Seltenheitsbonus dieses Ausrüstungstyps ist nicht bestätigt und wird nicht eingerechnet. Wähle DEF oder M.DEF nur nach Prüfung im Spiel. Für M.DEF ist hier nur die oberste Stufe +780 belegt.",
     "The rarity-bonus destination for this equipment is unconfirmed and is excluded. Select DEF or M.DEF only after checking in-game. Only the top M.DEF tier (+780) is documented here.",
@@ -153,6 +166,9 @@ export function craftingResult(result, catalog) {
       "missing-base",
       "missing-materials",
       "creation-special",
+      "weapon-override",
+      "staff-charges",
+      "one-damage",
       "staff-rarity",
       "armor-rarity",
     ].includes(key),
@@ -187,9 +203,10 @@ export function createCraftingPage(
     return `<h1>${t("Keine Rezepte verfügbar", "No recipes available")}</h1>`;
   const { recipe, equipment } = result;
   const required = context.slotsFor(recipe);
-  return `<div class="guide-heading"><span class="craft-kicker">RUNE FACTORY 4 · ${t("WERKSTATT", "WORKSHOP")}</span><h1>${t("Crafting verstehen & ausprobieren", "Understand crafting & try it out")}</h1><p>${t("Plane Zutaten für jede Werkbank. Bei Waffen und Ausrüstung siehst du zusätzlich, wie Materialien, Vererbung und Aufwertungen deine Werte verändern.", "Plan ingredients for every workstation. For weapons and equipment, see how materials, inheritance and upgrades change your stats.")}</p><div class="craft-anchor-links"><a href="#craft-simulator">${t("Zum Simulator", "Go to simulator")} ↓</a><a href="#craft-max-guide">${t("Maximalwerte-Guide", "Maximum-stats guide")} ?</a><a href="#craft-basics">${t("Crafting erklärt", "Crafting explained")} ↓</a></div></div>
+  return `<div class="guide-heading"><span class="craft-kicker">RUNE FACTORY 4 · ${t("WERKSTATT", "WORKSHOP")}</span><h1>${t("Crafting verstehen & ausprobieren", "Understand crafting & try it out")}</h1><p>${t("Plane Zutaten für jede Werkbank. Bei Waffen und Ausrüstung siehst du zusätzlich, wie Materialien, Vererbung und Aufwertungen deine Werte verändern.", "Plan ingredients for every workstation. For weapons and equipment, see how materials, inheritance and upgrades change your stats.")}</p><div class="craft-anchor-links"><a href="#craft-simulator">${t("Zum Simulator", "Go to simulator")} ↓</a><a href="#craft-specials">${t("Besondere Waffen & Accessoires", "Special weapons & accessories")}</a><a href="#craft-max-guide">${t("Maximalwerte-Guide", "Maximum-stats guide")} ?</a><a href="#craft-basics">${t("Crafting erklärt", "Crafting explained")} ↓</a></div></div>
   <section id="craft-simulator" aria-labelledby="craft-simulator-title"><div class="craft-section-heading"><h2 id="craft-simulator-title">${t("Deine Crafting-Werkstatt", "Your crafting workshop")}</h2><div class="craft-actions"><a href="#craft-supplies">${t("Materialien & Fundorte", "Materials & locations")}</a><a href="#craft-result">${t("Zum Ergebnis", "View result")} ↓</a><button type="button" data-craft-example>${t("Beispiel laden", "Load example")}</button><button type="button" data-craft-reset>${t("Plan zurücksetzen", "Reset plan")}</button></div></div><div class="craft-layout"><div class="craft-editor"><section class="guide-box craft-recipe-box"><h3>1 · ${t("Rezept auswählen", "Choose a recipe")}</h3><div class="craft-recipe-filters"><label for="craft-station">${t("Werkbank", "Workstation")}<select id="craft-station"><option value="">${t("Alle Werkbänke", "All workstations")}</option>${[...new Set(context.recipes.map((r) => r.station))].map((station) => `<option value="${esc(station)}">${esc(localizeText(station))}</option>`).join("")}</select></label><label for="craft-recipe-search">${t("Rezept suchen", "Find a recipe")}<input id="craft-recipe-search" type="search" placeholder="${t("Deutscher oder englischer Name …", "German or English name …")}"></label></div><label for="craft-recipe">${t("Rezept / Variante", "Recipe / variant")}<select id="craft-recipe">${craftingRecipeOptions(context, recipe.id)}</select></label><p class="craft-recipe-meta">${esc(localizeText(recipe.category))} · ${t("Rezeptlevel", "Recipe level")} ${recipe.level} <button class="guide-link" data-open="${recipe.id}">${t("Rezeptdetails", "Recipe details")} ↗</button></p><div class="craft-recipe-filters"><label for="craft-skill">${t("Dein Fertigkeitslevel", "Your skill level")}<input id="craft-skill" type="number" min="1" max="99" value="${result.plan.skill}"></label>${!equipment ? `<label for="craft-batch">${t("Anzahl herstellen", "Crafting quantity")}<input id="craft-batch" type="number" min="1" max="99" value="${result.plan.batch}"></label>` : ""}</div></section><section class="guide-box"><h3>2 · ${t("Zutaten festlegen", "Choose ingredients")}</h3><p class="craft-help">${equipment ? t("Sechs Herstellungsplätze. Pflichtzutaten erfüllen das Rezept; freie Zusätze können ihre Upgrade-Boni vererben. Höchstens drei Zutaten als Vererbung auswählen.", "Six crafting slots. Required ingredients fulfil the recipe; optional extras can pass on their upgrade bonuses. Select at most three ingredients for inheritance.") : t("Wähle für Materialgruppen und Alternativen eine passende Zutat. Wiederholte Zutaten werden im Materialbedarf zusammengezählt.", "Choose a suitable ingredient for each material group or alternative. Repeated ingredients are combined in the materials list.")}</p><div class="craft-material-grid">${Array.from({ length: equipment ? 6 : required.length }, (_, index) => materialSlot(context, result, index)).join("")}</div></section>${equipment ? `<section class="guide-box"><h3>3 · ${t("Aufwertungsfolge planen", "Plan upgrade order")}</h3><p class="craft-help">${t("Neun Aufwertungen führen von Ausrüstungslevel 1 bis 10. Die Reihenfolge zählt: wiederholte Materialien wirken schwächer. Die Zahl links zeigt das erreichte Ausrüstungslevel.", "Nine upgrades take equipment from level 1 to 10. Order matters: repeated materials have weaker effects. The number on the left shows the resulting equipment level.")}</p><div class="craft-upgrade-grid">${Array.from({ length: 9 }, (_, index) => materialSlot(context, result, index, true)).join("")}</div></section>` : ""}</div><aside class="guide-box craft-result" id="craft-result" aria-label="${t("Simulationsergebnis", "Simulation result")}" aria-live="polite" aria-atomic="true">${craftingResult(result, catalog)}</aside></div><p class="craft-save-note" id="craft-save-status" role="status"></p></section>
   ${planSupplyPanel(context, result)}
+  ${createSpecialCraftingTutorials(context)}
   ${createMaxStatsGuide(context, guideTarget, plan)}${craftingExplanation()}`;
 }
 

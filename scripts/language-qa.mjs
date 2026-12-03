@@ -471,6 +471,96 @@ try {
     );
     await click(".close");
   }
+  await navigate(
+    "?tab=crafting&lang=de#special-staff",
+    "document.querySelector('#special-staff')?.open",
+  );
+  await check(
+    "special tutorial deep link opens and preserves the selected tutorial",
+    "location.hash==='#special-staff' && document.querySelector('#special-staff').open",
+  );
+  for (const selected of ["de", "en"]) {
+    await language(selected);
+    await check(
+      `${selected} eight special tutorials have material-plan buttons`,
+      "document.querySelectorAll('.special-tutorial').length===8 && document.querySelectorAll('[data-special-plan]').length===8",
+    );
+    await click('.special-jumps a[href="#special-apple"]');
+    await check(
+      `${selected} tutorial shortcut opens its steps`,
+      "document.querySelector('#special-apple').open && document.querySelector('#special-apple .special-source-body').childElementCount===0",
+    );
+    await evaluate(
+      "document.querySelector('#special-apple [data-special-sources]').open=true",
+    );
+    await wait(
+      "document.querySelector('#special-apple .special-source-body').childElementCount>0",
+    );
+    await check(
+      `${selected} tutorial material locations and recipes expand inline`,
+      "document.querySelector('#special-apple .special-source-body').textContent.includes('Typhoon') && document.querySelector('#special-apple .recipe-supplies') && document.querySelector('#special-apple a[href*=Object_X]')",
+    );
+    await click("#special-apple .special-material");
+    await check(
+      `${selected} tutorial material links open item details`,
+      "document.querySelector('#detail').open",
+    );
+    await click(".close");
+    for (const width of [320, 390, 768, 820, 1440]) {
+      await viewport(width);
+      await evaluate(
+        "document.querySelector('#special-apple').scrollIntoView({block:'start'})",
+      );
+      await check(
+        `${selected} special tutorials and inline sources fit ${width}px`,
+        "document.documentElement.scrollWidth<=innerWidth && document.querySelector('#special-apple').getBoundingClientRect().right<=innerWidth",
+      );
+      if (selected === "de" && [390, 1440].includes(width))
+        await screenshot(`craft-specials-${width}`);
+    }
+    for (const id of [
+      "travel",
+      "battle",
+      "reach",
+      "apple",
+      "squeek",
+      "light",
+      "staff",
+      "loot",
+    ]) {
+      await evaluate(`document.querySelector('#special-${id}').open=true`);
+      await click(`[data-special-plan="${id}"]`);
+      await check(
+        `${selected} ${id} material plan loads and persists`,
+        "JSON.parse(localStorage.getItem('rf4-crafting-v1')).recipeId===document.querySelector('#craft-recipe').value && document.querySelector('#craft-supplies .supply-card') && document.querySelector('#craft-save-status').textContent.length>0",
+      );
+      if (id === "travel")
+        await check(
+          `${selected} accessory plan has three creation inheritances`,
+          "JSON.parse(localStorage.getItem('rf4-crafting-v1')).materials.filter(slot=>slot.inherit).length===3 && document.querySelectorAll('.craft-upgrade-grid .craft-slot-filled').length===0",
+        );
+      if (id === "apple")
+        await check(
+          `${selected} Object X apple contributes positive STR`,
+          "document.querySelector('[data-craft-stat=STR]').textContent==='100'",
+        );
+      if (id === "light")
+        await check(
+          `${selected} Light Ore override is explicitly partial`,
+          "document.querySelector('#craft-result .craft-warnings').textContent.includes('Light Ore') && /Teilberechnung|Partial calculation/.test(document.querySelector('#craft-result .craft-kicker').textContent)",
+        );
+      if (id === "squeek")
+        await check(
+          `${selected} one-damage effect is explained with the result`,
+          "document.querySelector('#craft-result .craft-warnings').textContent.includes('Scrap Metal+')",
+        );
+      if (id === "staff")
+        await check(
+          `${selected} staff charges are excluded from numerical result`,
+          "/Stab-Aufladeangriffe|staff charge attacks/.test(document.querySelector('#craft-result .craft-warnings').textContent)",
+        );
+    }
+  }
   for (const selected of ["de", "en"]) {
     await viewport(1440);
     await language(selected);
