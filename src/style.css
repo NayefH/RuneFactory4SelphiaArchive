@@ -934,15 +934,12 @@ dialog a:hover {
   background: #35443b;
   border-radius: 2px;
   opacity: 0;
-  transform: translate(-50%, 12px);
-  transition:
-    opacity 0.2s,
-    transform 0.2s;
+  transform: translateX(-50%);
+  transition: opacity 0.2s;
   pointer-events: none;
 }
 .toast.visible {
   opacity: 1;
-  transform: translate(-50%, 0);
 }
 
 @media (max-width: 1200px) {

@@ -41,8 +41,8 @@ beim Sprachwechsel erhalten; die Suche versteht Begriffe aus beiden Sprachen.
   Quellen: [Fishing (RF4)](<https://therunefactory.fandom.com/wiki/Fishing_(RF4)>)
   und [Omnigamers RF4-Spieldaten](https://docs.google.com/spreadsheets/d/1UPdNZGUyHLMOTYWqz5KJYCnR0ZnsMENifPi4UAVZeV8/edit).
 - **Animationen:** Anime.js 5 mit 60-fps-Zielrate für Seitenwechsel, sichtbare
-  Karten, Dialoge, aufklappbare Inhalte und Schaltflächen. Transform/Opacity,
-  begrenzte gleichzeitige Animationen und pausierte Hintergrund-Tabs vermeiden
+  Karten, Dialoge und aufklappbare Inhalte blenden ohne Bewegungs- oder
+  Skalierungseffekte ein. Begrenzte gleichzeitige Animationen und pausierte Hintergrund-Tabs vermeiden
   unnötige Arbeit. `prefers-reduced-motion` wird berücksichtigt; Inhalte bleiben
   auch ohne Bewegung sichtbar und bedienbar. Die tatsächliche Bildrate hängt von
   Gerät, Display und Browser ab. Das Animationsmodul wird separat geladen.

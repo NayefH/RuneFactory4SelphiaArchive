@@ -789,6 +789,10 @@ try {
     "Anime.js uses a 60-fps target with bounded concurrent transitions",
     "document.querySelector('#app').dataset.motionFps==='60' && document.querySelectorAll('#app [style*=will-change]').length<=16",
   );
+  await check(
+    "transitions fade without moving or scaling content",
+    "[...document.querySelectorAll('#app [style*=will-change]')].every(element => element.style.willChange==='opacity' && !element.style.transform)",
+  );
   await wait(
     "document.querySelectorAll('#app [style*=will-change]').length===0",
   );

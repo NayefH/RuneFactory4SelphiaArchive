@@ -4,7 +4,7 @@ import { engine } from "animejs/engine";
 const cards =
   ".result-row,.fishing-card,.shipping-row,.boss-card,.character-card,.guide-box,.special-tutorial,.supply-card,.home-shortcut,.category-chip,.fishing-photo-card";
 
-/** Short transform/opacity transitions; content stays usable without animation. */
+/** Fade content without changing its position or size. */
 export function installSiteMotion(root) {
   engine.fps = 60;
   engine.defaults.frameRate = 60;
@@ -20,10 +20,9 @@ export function installSiteMotion(root) {
     if (preference.matches || !element?.isConnected || active.size >= 16)
       return;
     active.get(element)?.revert();
-    element.style.willChange = "transform, opacity";
+    element.style.willChange = "opacity";
     const animation = animate(element, {
       opacity: [0.65, 1],
-      y: [8, 0],
       duration: 280,
       ease: "outCubic",
       frameRate: 60,
@@ -72,7 +71,7 @@ export function installSiteMotion(root) {
       const pane = [...root.querySelectorAll("#home,#directory,#guide")].find(
         (element) => !element.hidden,
       );
-      play(pane, { opacity: [0.8, 1], y: [5, 0], duration: 220 });
+      play(pane, { opacity: [0.8, 1], duration: 220 });
     }
     for (const element of root.querySelectorAll(cards)) {
       if (seen.has(element) || element.closest("[hidden],details:not([open])"))
@@ -92,25 +91,18 @@ export function installSiteMotion(root) {
     attributes: true,
     attributeFilter: ["hidden", "open"],
   });
-  document.addEventListener("pointerdown", (event) => {
-    const button = event.target.closest(
-      "button:not(:disabled),a.primary,summary",
-    );
-    if (button && !button.closest(".shipping-check"))
-      play(button, { opacity: 1, y: 0, scale: [0.97, 1], duration: 180 });
-  });
   document.addEventListener(
     "toggle",
     (event) => {
       const target = event.target;
       if (!target.open) return;
       if (target.tagName === "DIALOG")
-        play(target, { y: [10, 0], duration: 230 });
+        play(target, { duration: 230 });
       if (target.tagName === "DETAILS") {
         for (const child of [...target.children]
           .filter((child) => child.tagName !== "SUMMARY")
           .slice(0, 3))
-          play(child, { y: [5, 0], duration: 220 });
+          play(child, { duration: 220 });
         schedule();
       }
     },
