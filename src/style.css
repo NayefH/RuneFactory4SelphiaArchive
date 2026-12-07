@@ -935,7 +935,6 @@ dialog a:hover {
   border-radius: 2px;
   opacity: 0;
   transform: translateX(-50%);
-  transition: opacity 0.2s;
   pointer-events: none;
 }
 .toast.visible {

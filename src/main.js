@@ -144,9 +144,6 @@ const labels = navigationLabels;
 if (!$("#home") || getLanguage() !== "de")
   $("#app").innerHTML = createLayout(labels);
 updateDocumentLanguage();
-import("./site-motion.js")
-  .then(({ installSiteMotion }) => installSiteMotion($("#app")))
-  .catch((error) => console.warn("Seitenanimationen nicht verfügbar", error));
 installFishingImageViewer();
 const cat = (n) => localizeText(n);
 const itemByName = (name) => catalog.getItem(name);
@@ -707,7 +704,7 @@ document.addEventListener("click", (e) => {
     const supplies = $("#craft-supplies");
     supplies.setAttribute("tabindex", "-1");
     supplies.focus({ preventScroll: true });
-    supplies.scrollIntoView({ behavior: "smooth", block: "start" });
+    supplies.scrollIntoView({ behavior: "instant", block: "start" });
     return;
   }
   if (target.dataset.maxExample) {
@@ -717,7 +714,7 @@ document.addEventListener("click", (e) => {
     maxGuideTarget = target.dataset.maxExample === "armor" ? "DEF" : "ATK";
     refreshCraftingPlan();
     $("#craft-simulator").scrollIntoView({
-      behavior: "smooth",
+      behavior: "instant",
       block: "start",
     });
     return;
@@ -738,7 +735,7 @@ document.addEventListener("click", (e) => {
       level: 10,
     }));
     refreshCraftingPlan();
-    $("#craft-result").scrollIntoView({ behavior: "smooth", block: "start" });
+    $("#craft-result").scrollIntoView({ behavior: "instant", block: "start" });
     return;
   }
   if (target.tagName === "A") {
@@ -818,7 +815,7 @@ document.addEventListener("click", (e) => {
     if (target.dataset.anchor)
       document
         .getElementById(target.dataset.anchor)
-        ?.scrollIntoView({ behavior: "smooth", block: "start" });
+        ?.scrollIntoView({ behavior: "instant", block: "start" });
     if (
       target.hasAttribute("data-group") ||
       target.hasAttribute("data-category")
@@ -828,7 +825,7 @@ document.addEventListener("click", (e) => {
       options();
       render();
       $("#section-title").scrollIntoView({
-        behavior: "smooth",
+        behavior: "instant",
         block: "start",
       });
     }
@@ -863,7 +860,7 @@ document.addEventListener("click", (e) => {
     query = target.dataset.locationSearch;
     $("#search").value = query;
     render();
-    $("#directory").scrollIntoView({ behavior: "smooth" });
+    $("#directory").scrollIntoView({ behavior: "instant" });
   }
   if (
     target.hasAttribute("data-filter-group") ||
@@ -904,7 +901,7 @@ document.addEventListener("click", (e) => {
   if (target.dataset.page) {
     page = +target.dataset.page;
     render();
-    $(".directory").scrollIntoView({ behavior: "smooth" });
+    $(".directory").scrollIntoView({ behavior: "instant" });
   }
   if (target.dataset.search) {
     if ($("#detail").open) $("#detail").close();
@@ -920,7 +917,7 @@ document.addEventListener("click", (e) => {
     $("#station").value = "";
     options();
     render();
-    $(".directory").scrollIntoView({ behavior: "smooth" });
+    $(".directory").scrollIntoView({ behavior: "instant" });
   }
 });
 document.addEventListener("submit", (event) => {

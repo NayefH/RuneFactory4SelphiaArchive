@@ -12,8 +12,5 @@
   "devDependencies": {
     "prettier": "^3.9.10",
     "vite": "^8.3.5"
-  },
-  "dependencies": {
-    "animejs": "^5.0.0"
   }
 }
