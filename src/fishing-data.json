@@ -19,7 +19,8 @@
         "✕",
         "〇",
         "✕"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Squid",
@@ -39,7 +40,8 @@
         "◎",
         "〇",
         "〇"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Sardine",
@@ -59,7 +61,8 @@
         "▲",
         "〇",
         "△"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Char",
@@ -79,7 +82,8 @@
         "▲",
         "〇",
         "△"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Chub",
@@ -99,7 +103,8 @@
         "▲",
         "〇",
         "△"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Shrimp",
@@ -119,7 +124,8 @@
         "▲",
         "〇",
         "✕"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Turbot",
@@ -139,7 +145,8 @@
         "▲",
         "〇",
         "△"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Gibelio",
@@ -159,7 +166,8 @@
         "✕",
         "〇",
         "△"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Salmon",
@@ -179,7 +187,8 @@
         "✕",
         "〇",
         "✕"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Mackerel",
@@ -199,7 +208,8 @@
         "✕",
         "〇",
         "△"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Needlefish",
@@ -219,7 +229,8 @@
         "✕",
         "〇",
         "〇"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Pike",
@@ -239,7 +250,8 @@
         "✕",
         "〇",
         "✕"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Sand Flounder",
@@ -259,7 +271,8 @@
         "✕",
         "✕",
         "✕"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Crucian Carp",
@@ -279,7 +292,8 @@
         "△",
         "〇",
         "✕"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Girella",
@@ -299,7 +313,8 @@
         "✕",
         "〇",
         "△"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Cherry Salmon",
@@ -319,7 +334,8 @@
         "✕",
         "〇",
         "〇"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Pond Smelt",
@@ -339,7 +355,8 @@
         "✕",
         "〇",
         "〇"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Skipjack",
@@ -359,7 +376,8 @@
         "✕",
         "〇",
         "△"
-      ]
+      ],
+      "shadow": ""
     },
     {
       "name": "Rainbow Trout",
@@ -379,7 +397,8 @@
         "✕",
         "〇",
         "△"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Flounder",
@@ -399,7 +418,8 @@
         "✕",
         "〇",
         "△"
-      ]
+      ],
+      "shadow": ""
     },
     {
       "name": "Lobster",
@@ -419,7 +439,8 @@
         "✕",
         "△",
         "✕"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Snapper",
@@ -439,7 +460,8 @@
         "▲",
         "△",
         "✕"
-      ]
+      ],
+      "shadow": ""
     },
     {
       "name": "Throbby Snapper",
@@ -459,7 +481,8 @@
         "✕",
         "▲",
         "✕"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Lamp Squid",
@@ -479,7 +502,8 @@
         "△",
         "▲",
         "✕"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Blowfish",
@@ -499,7 +523,8 @@
         "✕",
         "▲",
         "△"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Yellowtail",
@@ -519,7 +544,8 @@
         "✕",
         "▲",
         "✕"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Fall Flounder",
@@ -539,7 +565,8 @@
         "✕",
         "▲",
         "✕"
-      ]
+      ],
+      "shadow": ""
     },
     {
       "name": "Taimen",
@@ -559,7 +586,8 @@
         "✕",
         "▲",
         "△"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Glitter Snapper",
@@ -579,7 +607,8 @@
         "✕",
         "▲",
         "▲"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Rockfish",
@@ -599,7 +628,8 @@
         "✕",
         "✕",
         "✕"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Sunsquid",
@@ -619,7 +649,8 @@
         "▲",
         "▲",
         "▲"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Tuna",
@@ -639,7 +670,8 @@
         "✕",
         "▲",
         "▲"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Can",
@@ -659,7 +691,8 @@
         "▲",
         "▲",
         "▲"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Boot",
@@ -679,7 +712,8 @@
         "▲",
         "▲",
         "▲"
-      ]
+      ],
+      "shadow": "normal"
     },
     {
       "name": "Rare Can",
@@ -699,7 +733,8 @@
         "▲",
         "▲",
         "△"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Dragon Fin",
@@ -719,7 +754,8 @@
         "✕",
         "✕",
         "✕"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Legendary Scale",
@@ -739,7 +775,8 @@
         "✕",
         "△",
         "✕"
-      ]
+      ],
+      "shadow": "faint"
     },
     {
       "name": "Round Stone",
@@ -759,7 +796,8 @@
         "✕",
         "✕",
         "✕"
-      ]
+      ],
+      "shadow": "faint"
     }
   ],
   "spots": [

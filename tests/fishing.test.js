@@ -11,6 +11,11 @@ import {
   tableShare,
 } from "../src/fishing.js";
 import { setLanguage } from "../src/i18n.js";
+import {
+  fishingMedia,
+  locationMedia,
+  fishShadow,
+} from "../src/fishing-visuals.js";
 
 const data = JSON.parse(
   readFileSync(new URL("../public/data.json", import.meta.url)),
@@ -102,9 +107,13 @@ test("Bilingual search, frequency sorting, and shared filter validation work", (
   );
   const sorted = fishingEntries(data, {
     ...newFishingFilters(),
+    view: "rates",
     profile: "11",
     sort: "frequency",
   });
+  assert.ok(
+    sorted.every((entry) => entry.share !== null && entry.weight !== null),
+  );
   assert.ok(sorted.every((e, i) => !i || sorted[i - 1].share >= e.share));
   const filters = readFishingFilters(
     new URLSearchParams(
@@ -142,4 +151,82 @@ test("Bilingual search, frequency sorting, and shared filter validation work", (
     assert.ok(html.includes('id="fishing-count"'));
   }
   setLanguage("de");
+});
+
+test("Location and profile views cannot combine unrelated waters or seasons", () => {
+  const rates = { ...newFishingFilters(), view: "rates", profile: "11" };
+  const unfiltered = fishingEntries(data, rates);
+  const withHiddenLocation = fishingEntries(data, {
+    ...rates,
+    spot: "spot-16",
+    season: "3",
+  });
+  assert.deepEqual(
+    withHiddenLocation.map((entry) => entry.name),
+    unfiltered.map((entry) => entry.name),
+  );
+  assert.ok(withHiddenLocation.some((entry) => entry.name === "Round Stone"));
+  assert.ok(!createFishingGuide(data, rates).includes('id="fish-spot"'));
+  assert.ok(
+    !createFishingGuide(data, newFishingFilters()).includes(
+      'id="fish-profile"',
+    ),
+  );
+  assert.equal(
+    readFishingFilters(new URLSearchParams("fish-profile=16")).view,
+    "rates",
+  );
+  assert.equal(
+    readFishingFilters(
+      new URLSearchParams("fish-view=locations&fish-profile=16"),
+    ).profile,
+    "all",
+  );
+  assert.equal(
+    readFishingFilters(new URLSearchParams("fish-view=rates")).profile,
+    "0",
+  );
+});
+
+test("Contradictory seasonal reports and general bycatch are explicit, not guaranteed spawns", () => {
+  const filters = {
+    ...newFishingFilters(),
+    spot: "spot-1",
+    season: "1",
+    query: "Cherry Salmon",
+  };
+  const cherry = fishingEntries(data, filters);
+  assert.equal(cherry.length, 1);
+  assert.equal(cherry[0].seasonConflict, true);
+  assert.deepEqual(cherry[0].spots[0].disputedSeasons, [1]);
+  assert.ok(createFishingGuide(data, filters).includes("fishing-conflict"));
+  const bycatch = fishingEntries(data, {
+    ...newFishingFilters(),
+    query: "Rare Can",
+  })[0];
+  assert.equal(bycatch.generalBycatch, true);
+  assert.ok(bycatch.spots.every((spot) => spot.generalBycatch));
+  assert.equal(
+    fishingEntries(data, { ...newFishingFilters(), query: "Round Stone" })[0]
+      .shadow,
+    "faint",
+  );
+});
+
+test("Fishing photos and region maps are local, correctly scoped, and shadows are labelled schematic", () => {
+  for (const media of Object.values(fishingMedia))
+    assert.ok(
+      existsSync(new URL(`../public/${media.file}`, import.meta.url)),
+      media.file,
+    );
+  assert.deepEqual(locationMedia("spot-5"), ["keeno", "east"]);
+  assert.deepEqual(locationMedia("spot-1"), ["dragon", "town"]);
+  assert.deepEqual(locationMedia("spot-4"), ["east"]);
+  for (const spot of fishing.spots)
+    assert.ok(locationMedia(spot.id).every((id) => fishingMedia[id]));
+  assert.ok(fishShadow("faint").includes("is-faint"));
+  assert.equal(fishShadow("unknown"), "");
+  const html = createFishingGuide(data, newFishingFilters());
+  assert.ok(html.includes('data-fishing-photo="dragon"'));
+  assert.ok(html.includes("fishing-shadow-guide"));
 });

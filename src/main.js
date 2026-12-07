@@ -1,4 +1,5 @@
 import "./style.css";
+import { installFishingImageViewer } from "./fishing-visuals.js";
 import { createDetailController } from "./details.js";
 import "./attributes.css";
 import "./home.css";
@@ -143,6 +144,10 @@ const labels = navigationLabels;
 if (!$("#home") || getLanguage() !== "de")
   $("#app").innerHTML = createLayout(labels);
 updateDocumentLanguage();
+import("./site-motion.js")
+  .then(({ installSiteMotion }) => installSiteMotion($("#app")))
+  .catch((error) => console.warn("Seitenanimationen nicht verfügbar", error));
+installFishingImageViewer();
 const cat = (n) => localizeText(n);
 const itemByName = (name) => catalog.getItem(name);
 const thumbnail = (r) => {
@@ -664,6 +669,33 @@ document.addEventListener("click", (e) => {
   if (!data) return;
   const target = e.target.closest("button, a[data-tab]");
   if (!target) return;
+  if (target.dataset.fishingView) {
+    fishingFilters.view = target.dataset.fishingView;
+    fishingFilters.profile =
+      fishingFilters.view === "rates"
+        ? fishingFilters.profile === "all"
+          ? "0"
+          : fishingFilters.profile
+        : "all";
+    if (
+      (fishingFilters.view === "rates" &&
+        fishingFilters.sort === "locations") ||
+      (fishingFilters.view === "locations" &&
+        fishingFilters.sort === "frequency")
+    )
+      fishingFilters.sort = "name";
+    render();
+    document
+      .getElementById(`fish-view-${fishingFilters.view}`)
+      ?.focus({ preventScroll: true });
+    return;
+  }
+  if (target.hasAttribute("data-fishing-reset")) {
+    fishingFilters = newFishingFilters();
+    render();
+    $("#fish-query")?.focus({ preventScroll: true });
+    return;
+  }
   if (target.dataset.specialPlan) {
     const plan = createSpecialTutorialPlan(
       craftingContext,

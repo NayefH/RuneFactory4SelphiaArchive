@@ -28,12 +28,24 @@ beim Sprachwechsel erhalten; die Suche versteht Begriffe aus beiden Sprachen.
   Ein doppelter Wiki-Eintrag wurde bereinigt, eine fehlende Pilzvariante anhand
   einer vollständigen Spiel-Liste ergänzt. Direktlink: `?tab=shipping`.
 - **Angeln:** 32 Fischarten und sechs weitere Fänge mit Bildern, Itemdetails und
-  30 im Wiki gelisteten Angelstellen. Suche und Filter für Angelstelle, Selphias
-  Jahreszeit, Fangart und Gewässerprofil. Häufigkeiten aus dem Wiki und getrennte
+  30 im Wiki gelisteten Angelstellen. Getrennte Ansichten für Fundortsuche und
+  Häufigkeitsvergleich verhindern, dass Angaben verschiedener Gewässer vermischt
+  werden. Fundortvorschau, Schattenmerkmale, aufklappbare weitere Orte und
+  Kennzeichnung widersprüchlicher Saisonangaben erleichtern den Vergleich.
+  Spielaufnahmen von Angelorten, Regionskarten und vergrößerte Fischschatten
+  lassen sich in einer Bildansicht öffnen. Schematische Schattenhelligkeit ist
+  ausdrücklich von echten Screenshots unterschieden.
+  Häufigkeiten aus dem Wiki und getrennte
   Spieldaten für 3DS und Switch; berechnete Tabellenanteile sind ausdrücklich keine
   garantierten Fangprozente. Filter lassen sich als Link teilen: `?tab=fishing`.
   Quellen: [Fishing (RF4)](<https://therunefactory.fandom.com/wiki/Fishing_(RF4)>)
   und [Omnigamers RF4-Spieldaten](https://docs.google.com/spreadsheets/d/1UPdNZGUyHLMOTYWqz5KJYCnR0ZnsMENifPi4UAVZeV8/edit).
+- **Animationen:** Anime.js 5 mit 60-fps-Zielrate für Seitenwechsel, sichtbare
+  Karten, Dialoge, aufklappbare Inhalte und Schaltflächen. Transform/Opacity,
+  begrenzte gleichzeitige Animationen und pausierte Hintergrund-Tabs vermeiden
+  unnötige Arbeit. `prefers-reduced-motion` wird berücksichtigt; Inhalte bleiben
+  auch ohne Bewegung sichtbar und bedienbar. Die tatsächliche Bildrate hängt von
+  Gerät, Display und Browser ab. Das Animationsmodul wird separat geladen.
 - **Item-Datenbank:** deutsche oder englische Namen, Bilder, Preise, Attribute und
   Verwendung in Rezepten. Deutsche Fanübersetzungen sind mit **DE*** gekennzeichnet;
   der englische Originalname bleibt zum Nachschlagen sichtbar.

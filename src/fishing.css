@@ -2,6 +2,288 @@
   max-width: 1500px;
   margin: 0 auto;
 }
+.fishing-visual-guide {
+  margin: 1.2rem 0;
+}
+.fishing-location-gallery,
+.fishing-shadow-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.fishing-photo-card {
+  margin: 0;
+  border: 1px solid #d5cfb8;
+  border-radius: 10px;
+  background: #fffdf6;
+  overflow: hidden;
+  min-width: 0;
+}
+.fishing-photo-card > button {
+  display: block;
+  padding: 0;
+  width: 100%;
+  overflow: hidden;
+  background: #e8f0df;
+}
+.fishing-photo-card img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+.fishing-photo-card.is-map img {
+  object-fit: contain;
+  background: #f3f2e7;
+}
+.fishing-photo-card figcaption {
+  padding: 0.65rem 0.8rem;
+  font-size: 1rem;
+}
+.fishing-photo-card strong,
+.fishing-photo-card small,
+.fishing-photo-card figcaption a {
+  display: block;
+}
+.fishing-photo-card small {
+  font-size: 1rem;
+  color: #58674d;
+}
+.fishing-shadow-guide {
+  border: 1px solid #b9cbb0;
+  border-radius: 10px;
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  background: #f0f5eb;
+  font-size: 1rem;
+}
+.fishing-shadow-guide > summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.3rem 0;
+}
+.fishing-shadow-detail {
+  margin: 0;
+  min-width: 0;
+}
+.fishing-shadow-detail > button {
+  display: block;
+  padding: 0;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.fishing-shadow-crop {
+  display: block;
+  position: relative;
+  height: 200px;
+  width: 100%;
+  overflow: hidden;
+}
+.fishing-shadow-crop img {
+  position: absolute;
+  width: 270%;
+  max-width: none;
+  height: auto;
+  left: -82%;
+  top: -135%;
+}
+.fishing-shadow-detail figcaption {
+  padding: 0.6rem 0;
+}
+.fishing-shadow-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.fishing-shadow-legend > span {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.fish-shadow {
+  width: 64px;
+  height: 32px;
+  color: #285563;
+  flex-shrink: 0;
+}
+.fish-shadow.is-faint {
+  opacity: 0.28;
+}
+.fishing-shadow-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.fishing-shadow-label .fish-shadow {
+  width: 38px;
+  height: 20px;
+}
+.fishing-photo-dialog {
+  width: min(1100px, 94vw);
+  max-width: 94vw;
+  max-height: 94dvh;
+  padding: 1rem;
+  border: 1px solid #aeb99b;
+  border-radius: 12px;
+  background: #fffdf6;
+  color: #234637;
+}
+.fishing-photo-dialog::backdrop {
+  background: #102a24cc;
+}
+.fishing-photo-dialog > img {
+  display: block;
+  width: 100%;
+  max-height: 73dvh;
+  object-fit: contain;
+}
+.fishing-photo-dialog > button {
+  display: block;
+  margin: 0 0 0.7rem auto;
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+  background: #e8ebdb;
+  min-height: 44px;
+}
+.fishing-photo-dialog > p {
+  font-size: 1rem;
+  margin: 0.6rem 0 0;
+}
+@media (max-width: 700px) {
+  .fishing-shadow-photos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fishing-location-gallery {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(240px, 85%);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 0.5rem;
+  }
+  .fishing-location-gallery .fishing-photo-card {
+    scroll-snap-align: start;
+  }
+  .fishing-location-gallery .fishing-photo-card img {
+    height: 160px;
+  }
+  .fishing-shadow-crop {
+    height: 220px;
+  }
+}
+.fishing-totals,
+.fishing-mode,
+.fishing-facts,
+.fishing-result-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+.fishing-totals span,
+.fishing-facts span {
+  border-radius: 6px;
+  background: #edf2e5;
+  color: #40563a;
+  padding: 0.3rem 0.6rem;
+  font-size: 1rem;
+}
+.fishing-mode {
+  margin: 1.5rem 0 0;
+}
+.fishing-mode button {
+  padding: 0.65rem 1rem;
+  min-height: 48px;
+  border: 1px solid #b5c5af;
+  border-radius: 9px;
+  background: #fffdf6;
+  font: inherit;
+}
+.fishing-mode button[aria-pressed="true"] {
+  background: #315940;
+  color: #fffdf6;
+  border-color: #315940;
+}
+.fishing-context {
+  padding: 0.85rem 1rem;
+  background: #eff3e8;
+  border-left: 3px solid #a2b48a;
+  font-size: 1rem;
+}
+.fishing-result-heading {
+  justify-content: space-between;
+  margin-block: 1rem;
+}
+.fishing-result-heading p {
+  margin: 0;
+}
+.fishing-result-heading button,
+.fishing-results .empty button {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #b5c5af;
+  border-radius: 8px;
+  background: #fffdf6;
+  font-size: 1rem;
+  min-height: 44px;
+}
+.fishing-facts {
+  margin: 0.75rem 0;
+  gap: 0.4rem;
+}
+.fishing-facts span {
+  padding: 0.2rem 0.5rem;
+}
+.fishing-location-count {
+  font-size: 1rem;
+  color: #58674d;
+}
+.fishing-location-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+}
+.fishing-location-list li {
+  padding: 0.65rem 0;
+  border-top: 1px solid #e3dec9;
+  overflow-wrap: anywhere;
+}
+.fishing-location-list small {
+  display: block;
+  font-size: 1rem;
+  color: #58674d;
+}
+.fishing-conflict {
+  display: block;
+  padding: 0.45rem 0.6rem;
+  margin: 0.35rem 0;
+  color: #755026;
+  background: #faf0dd;
+  font-size: 1rem;
+  border-left: 3px solid #b08a48;
+}
+.fishing-bycatch {
+  font-size: 1rem;
+  margin: 0.5rem 0 0;
+}
+.fishing-model {
+  margin-top: 0.8rem;
+  font-size: 1rem;
+}
+.fishing-model summary {
+  cursor: pointer;
+  padding: 0.5rem 0;
+  font-weight: 700;
+}
+.fishing-rate small {
+  display: block;
+  font-size: 1rem;
+  color: #58674d;
+}
+.fishing-explanation {
+  margin-top: 1.5rem;
+}
 .fishing-controls {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -110,7 +392,7 @@
   margin-top: 0.3rem;
 }
 .fishing-spots ul {
-  padding-left: 1.3rem;
+  padding-left: 0;
   margin: 0.5rem 0;
 }
 .fishing-spots li {
@@ -141,5 +423,8 @@
   }
   .fishing-item strong {
     font-size: 1.25rem;
+  }
+  .fishing-mode button {
+    flex: 1 1 100%;
   }
 }

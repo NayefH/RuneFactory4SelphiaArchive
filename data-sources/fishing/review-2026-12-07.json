@@ -1,0 +1,59 @@
+{
+  "reviewedOn": "2026-12-07",
+  "wikiRevision": 103489,
+  "wikiDataTablesUnchanged": true,
+  "nsWeightsUnchanged": true,
+  "threeDsWeightsUnchanged": true,
+  "fishSpecies": 32,
+  "otherCatches": 6,
+  "listedSpots": 30,
+  "townSeasonConflicts": [
+    {
+      "spot": "Selphia: Dragon Lake",
+      "season": "Summer",
+      "catch": "Cherry Salmon"
+    },
+    {
+      "spot": "Selphia: Dragon Lake",
+      "season": "Summer",
+      "catch": "Masu Trout"
+    },
+    {
+      "spot": "Selphia: Dragon Lake",
+      "season": "Summer",
+      "catch": "Needlefish"
+    },
+    {
+      "spot": "Selphia: Dragon Lake",
+      "season": "Autumn",
+      "catch": "Char"
+    },
+    {
+      "spot": "Selphia: Dragon Lake",
+      "season": "Autumn",
+      "catch": "Rainbow Trout"
+    },
+    {
+      "spot": "Selphia: Dragon Lake",
+      "season": "Autumn",
+      "catch": "Shrimp"
+    },
+    {
+      "spot": "Selphia: Housing Area",
+      "season": "Winter",
+      "catch": "Pike"
+    },
+    {
+      "spot": "Selphia: Housing Area",
+      "season": "Winter",
+      "catch": "Salmon"
+    }
+  ],
+  "changes": [
+    "Separate location lookup from profile comparison; hidden filters do not constrain the other view.",
+    "Flag contradictions in town-season observations without silently deleting source reports.",
+    "General bycatch is distinguished from individual location evidence.",
+    "Move normalized model percentages behind an explicit game-data disclosure.",
+    "Show source shadow observations and clarify numeric room vs. map-grid coordinates."
+  ]
+}

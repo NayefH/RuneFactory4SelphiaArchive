@@ -1,0 +1,39 @@
+{
+  "retrieved": "2026-12-07",
+  "images": [
+    {
+      "file": "fishing/dragon-lake.jpg",
+      "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1580240/ss_509178b0fe95e87876e2fe774cd3e55b3bb3a6ec.1920x1080.jpg",
+      "page": "https://store.steampowered.com/app/1580240/Rune_Factory_4_Special/",
+      "place": "Selphia: Dragon Lake; named in visible minimap",
+      "type": "RF4 Special screenshot"
+    },
+    {
+      "file": "fishing/keeno-lake.jpg",
+      "image": "https://images.squarespace-cdn.com/content/v1/55ef0e29e4b099e22cdc9eea/1582841375666-54QQ9LKT3Z3ML0U16PTZ/2020022713312100-AA47CFF0F3DDF5F96CA7A1EA6C4DCF0A.jpg",
+      "page": "https://gametyrant.com/news/rune-factory-4-special-review",
+      "place": "Keeno Lake; named in visible minimap",
+      "type": "RF4 Special screenshot"
+    },
+    {
+      "file": "fishing/fishing-shadows.jpg",
+      "image": "https://images.igdb.com/igdb/image/upload/t_1080p/sc6365.jpg",
+      "page": "https://www.igdb.com/games/rune-factory-4-special",
+      "place": "Not identified in UI; used only as a fish-shadow example",
+      "type": "RF4 Special screenshot"
+    },
+    {
+      "file": "fishing/dragon-lake-shadows.png",
+      "image": "https://images.rpgsite.net/image/da49c9a1/84557/original/Rune-Factory-4-Special_20200123_02.png",
+      "page": "https://www.rpgsite.net/news/9376-rune-factory-4-special-to-release-on-february-28-in-europe-update-february-25-in-north-america",
+      "place": "Selphia: Dragon Lake; named in visible minimap",
+      "type": "RF4 Special publisher screenshot"
+    }
+  ],
+  "notes": [
+    "Wiki static CDN returned HTTP 403 for canonical and alternate addresses; no failed downloads are served.",
+    "Original screenshots are preserved. Shadow enlargement uses a CSS viewport, not a purported species-specific photograph.",
+    "Region-map images already in public/maps are sourced separately in public/maps/sources.json.",
+    "Normal/faint SVG indicators are schematic and explicitly labelled; no fish identity is inferred from screenshots."
+  ]
+}

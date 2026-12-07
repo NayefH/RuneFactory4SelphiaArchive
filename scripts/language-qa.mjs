@@ -565,44 +565,77 @@ try {
     await viewport(1440);
     await language(selected);
     await click('.nav[data-tab="fishing"]');
-    await evaluate(
-      "document.querySelector('#fish-profile').value='all';document.querySelector('#fish-profile').dispatchEvent(new Event('change',{bubbles:true}))",
+    await click("[data-fishing-reset]");
+    await check(
+      `${selected} location view lists all pictured catches without a profile filter`,
+      "document.querySelectorAll('.fishing-card').length===38 && !document.querySelector('#fish-profile') && document.querySelectorAll('.fishing-item img').length===38",
     );
     await check(
-      `${selected} fishing lists 38 pictured catches`,
-      "document.querySelectorAll('.fishing-card').length===38 && document.querySelectorAll('.fishing-item img').length===38 && !document.querySelector('#guide').textContent.includes('undefined')",
+      `${selected} fishing has location photos and schematic shadow graphics`,
+      "document.querySelectorAll('.fishing-location-gallery img').length===3 && document.querySelector('.fishing-card .fish-shadow') && document.querySelector('.fishing-shadow-guide')",
     );
+    await click(".fishing-location-gallery [data-fishing-photo]");
+    await wait(
+      "document.querySelector('#fishing-photo-dialog').open && document.querySelector('#fishing-photo-dialog > img').naturalWidth>0",
+    );
+    await check(
+      `${selected} fishing photos enlarge in an accessible dialog`,
+      "document.querySelector('#fishing-photo-dialog').getAttribute('aria-label').length>0 && document.querySelector('#fishing-photo-dialog > img').naturalWidth===1920",
+    );
+    await click("[data-photo-close]");
+    await evaluate(
+      "document.querySelector('#fish-spot').value='spot-16';document.querySelector('#fish-spot').dispatchEvent(new Event('change',{bubbles:true}))",
+    );
+    await check(
+      `${selected} field locations disable the calendar-season filter`,
+      "document.querySelector('#fish-season').disabled && document.querySelectorAll('.fishing-card').length===5",
+    );
+    await click('[data-fishing-view="rates"]');
     await evaluate(
       "document.querySelector('#fish-profile').value='11';document.querySelector('#fish-profile').dispatchEvent(new Event('change',{bubbles:true}))",
-    );
-    await check(
-      `${selected} fishing profile displays model shares`,
-      "document.querySelector('.fishing-rate').textContent.includes('%') && location.search.includes('fish-profile=11')",
     );
     await evaluate(
       "document.querySelector('#fish-query').focus();document.querySelector('#fish-query').value='Round Stone';document.querySelector('#fish-query').dispatchEvent(new Event('input',{bubbles:true}))",
     );
     await check(
-      `${selected} fishing search retains focus and finds waterfall stone`,
-      "document.querySelectorAll('.fishing-card').length===1 && document.activeElement.id==='fish-query' && document.querySelector('.fishing-spots').textContent.includes('Yokmir')",
+      `${selected} profile view ignores the hidden Sand Pond location and preserves search focus`,
+      "document.querySelectorAll('.fishing-card').length===1 && document.activeElement.id==='fish-query' && !document.querySelector('#fish-spot') && document.querySelector('#fishing-context').textContent.includes('Yokmir')",
     );
+    await check(
+      `${selected} numerical model is collapsed and distinguished from catch probability`,
+      "!document.querySelector('.fishing-model').open && document.querySelector('.fishing-model').textContent.includes('%') && location.search.includes('fish-view=rates')",
+    );
+    await evaluate("document.querySelector('.fishing-model').open=true");
     await click(".fishing-item");
     await check(
-      `${selected} fishing item opens existing details`,
+      `${selected} fishing item details work`,
       "document.querySelector('#detail').open",
     );
     await click(".close");
-    await evaluate(
-      "document.querySelector('#fish-query').value='';document.querySelector('#fish-query').dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('.fishing-spots').open=true",
-    );
     for (const width of [320, 390, 768, 820, 1440]) {
       await viewport(width);
       await check(
-        `${selected} fishing responsive at ${width}px`,
-        "document.documentElement.scrollWidth<=innerWidth && [...document.querySelectorAll('.fishing-controls select, .fishing-card')].every(e=>e.getBoundingClientRect().right<=innerWidth)",
+        `${selected} profile view responsive at ${width}px`,
+        "document.documentElement.scrollWidth<=innerWidth && [...document.querySelectorAll('.fishing-controls select,.fishing-card')].every(e=>e.getBoundingClientRect().right<=innerWidth)",
+      );
+    }
+    await click("[data-fishing-reset]");
+    await evaluate(
+      "document.querySelector('#fish-spot').value='spot-1';document.querySelector('#fish-spot').dispatchEvent(new Event('change',{bubbles:true}));document.querySelector('#fish-season').value='1';document.querySelector('#fish-season').dispatchEvent(new Event('change',{bubbles:true}));document.querySelector('#fish-query').value='Cherry Salmon';document.querySelector('#fish-query').dispatchEvent(new Event('input',{bubbles:true}))",
+    );
+    await check(
+      `${selected} contradictory town-season report is flagged`,
+      "document.querySelectorAll('.fishing-card').length===1 && document.querySelector('.fishing-conflict')",
+    );
+    await click("[data-fishing-reset]");
+    for (const width of [320, 390, 768, 820, 1440]) {
+      await viewport(width);
+      await check(
+        `${selected} location view responsive at ${width}px`,
+        "document.documentElement.scrollWidth<=innerWidth && [...document.querySelectorAll('.fishing-controls select,.fishing-card')].every(e=>e.getBoundingClientRect().right<=innerWidth)",
       );
       if (selected === "de" && [390, 1440].includes(width))
-        await screenshot(`fishing-${width}`);
+        await screenshot(`fishing-reviewed-${width}`);
     }
   }
   await navigate(
@@ -736,6 +769,29 @@ try {
     );
     await click(".close");
   }
+  await wait("document.querySelector('#app').dataset.motionFps==='60'");
+  await send("Emulation.setEmulatedMedia", {
+    features: [{ name: "prefers-reduced-motion", value: "reduce" }],
+  });
+  await wait("document.querySelector('#app').dataset.motion==='reduced'");
+  await click('.nav[data-tab="item"]');
+  await check(
+    "reduced motion keeps content usable without active animation styles",
+    "document.querySelectorAll('#app [style*=will-change]').length===0 && document.querySelector('.entry')",
+  );
+  await send("Emulation.setEmulatedMedia", {
+    features: [{ name: "prefers-reduced-motion", value: "no-preference" }],
+  });
+  await wait("document.querySelector('#app').dataset.motion==='full'");
+  await click('.nav[data-tab="home"]');
+  await wait("document.querySelectorAll('#app [style*=will-change]').length>0");
+  await check(
+    "Anime.js uses a 60-fps target with bounded concurrent transitions",
+    "document.querySelector('#app').dataset.motionFps==='60' && document.querySelectorAll('#app [style*=will-change]').length<=16",
+  );
+  await wait(
+    "document.querySelectorAll('#app [style*=will-change]').length===0",
+  );
   await send("Network.setBlockedURLs", { urls: ["*data.json*"] });
   await navigate(
     "?lang=en",

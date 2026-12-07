@@ -25,3 +25,23 @@ The wiki's individual spot lists and broad frequency matrix sometimes disagree.
 Both are preserved as separate evidence rather than filling gaps by inference.
 Its missing comma in `Rainbow Trout Sardine` is corrected by the generator.
 Town lists depend on season; field lists do not change with calendar season.
+
+## Review on 2026-12-07
+
+The live wiki revision is still 103489; all nine relevant tables are unchanged.
+Fresh exports of both datamined rate sheets also match the retained snapshots.
+`review-2026-12-07.json` records the review and every town-season entry that
+contradicts the wiki's own general frequency matrix.
+
+Location lookup and profile comparison now use independent **views**, rather
+than intersecting unrelated hidden filters. Location cards do not imply a
+probability from a different water profile. Town-season contradictions remain
+visible as source reports and carry a warning. A missing observation is not
+treated as proof of absence. Can, Boot and Rare Can are labelled as a general
+bycatch statement, not as 30 individual location confirmations.
+
+The wiki frequency matrix has no explicit version, so it remains distinct from
+Switch/3DS data. Model shares appear inside a disclosure rather than as the main
+catch-chance figure. Profile sorting uses table weights. The generator now also
+imports the named-fish tables' shadow observations. Numeric map markers are
+labelled as rooms; alphanumeric markers remain map-grid references.
