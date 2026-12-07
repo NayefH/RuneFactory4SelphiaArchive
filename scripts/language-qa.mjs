@@ -786,12 +786,36 @@ try {
   await click('.nav[data-tab="home"]');
   await wait("document.querySelectorAll('#app [style*=will-change]').length>0");
   await check(
-    "Anime.js uses a 60-fps target with bounded concurrent transitions",
-    "document.querySelector('#app').dataset.motionFps==='60' && document.querySelectorAll('#app [style*=will-change]').length<=16",
+    "Anime.js uses one native transition for the clicked content surface",
+    "document.querySelector('#app').dataset.motionFps==='60' && document.querySelectorAll('#app [style*=will-change]').length===1 && document.getAnimations().some(animation => animation.effect?.target===document.querySelector('#home'))",
   );
   await check(
-    "transitions fade without moving or scaling content",
-    "[...document.querySelectorAll('#app [style*=will-change]')].every(element => element.style.willChange==='opacity' && !element.style.transform)",
+    "content slides only from left to right without fading or scaling",
+    "document.getAnimations().filter(animation => animation.effect?.target===document.querySelector('#home')).some(animation => { const frames=animation.effect.getKeyframes(); return frames[0].transform==='translateX(-24px)' && frames.at(-1).transform==='translateX(0px)' && frames.every(frame => frame.opacity===undefined); })",
+  );
+  await wait(
+    "document.querySelectorAll('#app [style*=will-change]').length===0",
+  );
+  await evaluate("window.scrollTo(0, document.body.scrollHeight)");
+  await evaluate(
+    "new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))",
+  );
+  await check(
+    "scrolling starts no card animations",
+    "document.querySelectorAll('#app [style*=will-change]').length===0",
+  );
+  await click('.nav[data-tab="item"]');
+  await wait(
+    "document.querySelector('#directory').style.willChange==='transform'",
+  );
+  await evaluate(
+    "window.__rf4QaSlide = document.getAnimations().find(animation => animation.effect?.target===document.querySelector('#directory'))",
+  );
+  await click('.nav[data-tab="recipe"]');
+  await evaluate("new Promise(resolve => requestAnimationFrame(resolve))");
+  await check(
+    "rapid clicks reuse the current content transition",
+    "document.getAnimations().includes(window.__rf4QaSlide) && document.querySelectorAll('#app [style*=will-change]').length===1",
   );
   await wait(
     "document.querySelectorAll('#app [style*=will-change]').length===0",

@@ -1,127 +1,97 @@
-import { animate } from "animejs/animation";
-import { engine } from "animejs/engine";
+import { waapi } from "animejs/waapi";
 
-const cards =
-  ".result-row,.fishing-card,.shipping-row,.boss-card,.character-card,.guide-box,.special-tutorial,.supply-card,.home-shortcut,.category-chip,.fishing-photo-card";
+const panes = "#home,#directory,#guide";
 
-/** Fade content without changing its position or size. */
+/** One browser-native horizontal transition per interaction; never per card. */
 export function installSiteMotion(root) {
-  engine.fps = 60;
-  engine.defaults.frameRate = 60;
-  engine.pauseOnDocumentHidden = true;
   const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const seen = new WeakSet();
-  const observed = new Set();
-  const active = new Map();
+  let active;
   let scheduled = 0;
-  let previousTab;
+  let changes = [];
 
-  function play(element, options = {}) {
-    if (preference.matches || !element?.isConnected || active.size >= 16)
-      return;
-    active.get(element)?.revert();
-    element.style.willChange = "opacity";
-    const animation = animate(element, {
-      opacity: [0.65, 1],
-      duration: 280,
+  function stop() {
+    if (!active) return;
+    active.animation.revert();
+    active.element.style.removeProperty("will-change");
+    active = undefined;
+  }
+
+  function slide(element) {
+    if (preference.matches || !element?.isConnected) return;
+    // Repeated clicks update content without restarting a running transition.
+    if (active?.element === element) return;
+    stop();
+    element.style.willChange = "transform";
+    const animation = waapi.animate(element, {
+      transform: ["translateX(-24px)", "translateX(0px)"],
+      duration: 360,
       ease: "outCubic",
-      frameRate: 60,
-      ...options,
-      onComplete: () => {
-        animation.revert();
-        element.style.removeProperty("will-change");
-        active.delete(element);
-      },
+      onComplete: stop,
     });
-    active.set(element, animation);
+    active = { element, animation };
   }
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        observer.unobserve(entry.target);
-        observed.delete(entry.target);
-        play(entry.target);
-      }
-    },
-    { threshold: 0.08 },
-  );
 
-  function scan() {
+  const observer = new MutationObserver((records) => changes.push(...records));
+
+  function finishInteraction(trigger) {
     scheduled = 0;
-    if (preference.matches) return;
-    for (const element of active.keys()) {
-      if (!element.isConnected) {
-        active.get(element).revert();
-        active.delete(element);
-      }
-    }
-    for (const element of observed) {
-      if (
-        !element.isConnected ||
-        element.closest("[hidden],details:not([open])")
-      ) {
-        observer.unobserve(element);
-        observed.delete(element);
-      }
-    }
-    const tab = root.querySelector('.nav[aria-pressed="true"]')?.dataset.tab;
-    if (tab && tab !== previousTab) {
-      previousTab = tab;
-      const pane = [...root.querySelectorAll("#home,#directory,#guide")].find(
-        (element) => !element.hidden,
+    changes.push(...observer.takeRecords());
+    observer.disconnect();
+    const changed = (element) =>
+      changes.some(
+        ({ target }) => target === element || element.contains(target),
       );
-      play(pane, { opacity: [0.8, 1], duration: 220 });
-    }
-    for (const element of root.querySelectorAll(cards)) {
-      if (seen.has(element) || element.closest("[hidden],details:not([open])"))
-        continue;
-      seen.add(element);
-      observer.observe(element);
-      observed.add(element);
-    }
+    // Animate the foremost changed surface, never its parent and children together.
+    const dialog = [...root.querySelectorAll("dialog[open]")]
+      .reverse()
+      .find(changed);
+    const details = trigger.closest("details[open]");
+    const pane = [...root.querySelectorAll(panes)].find(
+      (element) => !element.hidden && changed(element),
+    );
+    slide(
+      dialog || (details?.isConnected && changed(details) ? details : pane),
+    );
+    changes = [];
   }
-  function schedule() {
-    if (!scheduled) scheduled = requestAnimationFrame(scan);
+
+  function queueInteraction(event) {
+    if (preference.matches || document.hidden) return;
+    const trigger = event.target.closest("button,a,summary,select");
+    if (!trigger || !root.contains(trigger) || trigger.matches(":disabled"))
+      return;
+    if (trigger.matches("[data-save],[download]")) return;
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)
+      return;
+    if (event.type === "click" && trigger.tagName === "SELECT") return;
+    cancelAnimationFrame(scheduled);
+    observer.disconnect();
+    changes = [];
+    observer.observe(root, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["hidden", "open"],
+    });
+    scheduled = requestAnimationFrame(() => finishInteraction(trigger));
   }
-  const mutations = new MutationObserver(schedule);
-  mutations.observe(root, {
-    childList: true,
-    subtree: true,
-    attributes: true,
-    attributeFilter: ["hidden", "open"],
-  });
-  document.addEventListener(
-    "toggle",
-    (event) => {
-      const target = event.target;
-      if (!target.open) return;
-      if (target.tagName === "DIALOG")
-        play(target, { duration: 230 });
-      if (target.tagName === "DETAILS") {
-        for (const child of [...target.children]
-          .filter((child) => child.tagName !== "SUMMARY")
-          .slice(0, 3))
-          play(child, { duration: 220 });
-        schedule();
-      }
-    },
-    true,
-  );
+
+  root.addEventListener("click", queueInteraction, true);
+  root.addEventListener("change", queueInteraction, true);
+
   function updatePreference() {
     root.dataset.motion = preference.matches ? "reduced" : "full";
     root.dataset.motionFps = "60";
     if (preference.matches) {
-      for (const [element, animation] of active) {
-        animation.revert();
-        element.style.removeProperty("will-change");
-      }
-      active.clear();
+      cancelAnimationFrame(scheduled);
       observer.disconnect();
-      observed.clear();
-    } else schedule();
+      changes = [];
+      stop();
+    }
   }
   preference.addEventListener("change", updatePreference);
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) stop();
+  });
   updatePreference();
-  schedule();
 }

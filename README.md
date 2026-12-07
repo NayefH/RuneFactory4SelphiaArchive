@@ -40,10 +40,12 @@ beim Sprachwechsel erhalten; die Suche versteht Begriffe aus beiden Sprachen.
   garantierten Fangprozente. Filter lassen sich als Link teilen: `?tab=fishing`.
   Quellen: [Fishing (RF4)](<https://therunefactory.fandom.com/wiki/Fishing_(RF4)>)
   und [Omnigamers RF4-Spieldaten](https://docs.google.com/spreadsheets/d/1UPdNZGUyHLMOTYWqz5KJYCnR0ZnsMENifPi4UAVZeV8/edit).
-- **Animationen:** Anime.js 5 mit 60-fps-Zielrate für Seitenwechsel, sichtbare
-  Karten, Dialoge und aufklappbare Inhalte blenden ohne Bewegungs- oder
-  Skalierungseffekte ein. Begrenzte gleichzeitige Animationen und pausierte Hintergrund-Tabs vermeiden
-  unnötige Arbeit. `prefers-reduced-motion` wird berücksichtigt; Inhalte bleiben
+- **Animationen:** Nach einem Klick gleitet der geänderte Inhaltsbereich sanft
+  von links nach rechts an seinen Platz (24 px, 360 ms). Anime.js 5 nutzt dafür
+  die native Web Animation API des Browsers mit 60 fps als Ziel. Es läuft höchstens
+  ein Übergang gleichzeitig; Karten und Scrollen lösen keine Einzelanimationen aus.
+  Schnelle weitere Klicks starten denselben Übergang nicht erneut.
+  `prefers-reduced-motion` wird berücksichtigt; Inhalte bleiben
   auch ohne Bewegung sichtbar und bedienbar. Die tatsächliche Bildrate hängt von
   Gerät, Display und Browser ab. Das Animationsmodul wird separat geladen.
 - **Item-Datenbank:** deutsche oder englische Namen, Bilder, Preise, Attribute und
